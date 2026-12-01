@@ -1,0 +1,4 @@
+# Host-only dependency of n2a_studio/event_schedule_worker.py (external EventScheduleAgent).
+# Not part of the N2A service image (n2a_service/requirements.txt). The worker also needs the
+# n2a_service dependencies (jsonschema, PyYAML) and a logged-in Claude Code CLI on the host.
+claude-agent-sdk==0.2.184

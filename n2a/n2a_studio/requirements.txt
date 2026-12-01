@@ -1,0 +1,2 @@
+-r ../n2a_service/requirements.txt
+twilio>=9,<10

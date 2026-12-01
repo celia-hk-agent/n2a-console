@@ -1,0 +1,153 @@
+{
+  "defaultLocale": "zh-CN",
+  "reviewedAt": "2026-11-20",
+  "documents": [
+    {
+      "source": "n2a/design-system/MASTER.md",
+      "zhCN": "n2a/design-system/MASTER.zh-CN.md",
+      "sourceSha256": "8f2354d2fb4832a221bd730a17634ee73fccfd07ba85e8590f6396b721ce3224",
+      "translationSha256": "5e1bfcd35c0dfa269b7f9c10ec651d5817c4a34e22e48c245f2ba95b5d8801b3",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/api/ui-variants.md",
+      "zhCN": "n2a/docs/api/ui-variants.zh-CN.md",
+      "sourceSha256": "5efbc20c1e154c0646bd8b550ae5c32414387e07342ef769ddbd4393d349c9d2",
+      "translationSha256": "dd148342383a9571e215094a7fce789cacc25eb6172356cd44c51db045bd38d6",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/api/launcher-widgets.md",
+      "zhCN": "n2a/docs/api/launcher-widgets.zh-CN.md",
+      "sourceSha256": "f2206afcf725c939795e280f9e9586ecf16edc0815de7c5b96c2194ff5005f3c",
+      "translationSha256": "51d8ebb1ee60a5594f0c68d58320bc15ae5766a6f9dc37e9d4c6560184cfba0a",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/api/inline-command.md",
+      "zhCN": "n2a/docs/api/inline-command.zh-CN.md",
+      "sourceSha256": "62057526df43f8be6b678eba8088582e4ef6b9eea67fc9c36272b9d019cea086",
+      "translationSha256": "d6c4a1254ce0ba10922b1e2687dee5f72d9ac1a7509db8b04783dbc623cd1365",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/engineering/maintenance.md",
+      "zhCN": "n2a/docs/engineering/maintenance.zh-CN.md",
+      "sourceSha256": "e29099cff4889b61577b6791e900d73a81c566816662e06964322fbbe124d16f",
+      "translationSha256": "4b41fd0c060fcb932fd1c7475624b8c5481c9e269fac193427668957c5e85a36",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/engineering/local-operations.md",
+      "zhCN": "n2a/docs/engineering/local-operations.zh-CN.md",
+      "sourceSha256": "8034aadee6305a499edcfcee773395b3ae09ffa2b90e2e450989d9df9d54aaa1",
+      "translationSha256": "3d42055f10594ffdf03a7de5badeeb63b0ae2be4b25a7c3b5b80ad2e9ce231d9",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/engineering/change-template.md",
+      "zhCN": "n2a/docs/engineering/change-template.zh-CN.md",
+      "sourceSha256": "10ac35d0ad6fa059a93ca85292011f0033be65cd084595d3cc0f5a3b07dc8015",
+      "translationSha256": "c7bae114911ae4d7631fb3b01608aa4877dff2a8d9cade4ec0c2be09c2647790",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/engineering/decisions/README.md",
+      "zhCN": "n2a/docs/engineering/decisions/README.zh-CN.md",
+      "sourceSha256": "87e0f5dc8977c36632740941e0e8f0be446f60e434f5e6f176d424cf0cb2bcd8",
+      "translationSha256": "95106ca1629a9a76871e799b38524b9f57a4eef739cdc27e36c8de487f26c417",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/engineering/decisions/0007-action-request-approvals.md",
+      "zhCN": "n2a/docs/engineering/decisions/0007-action-request-approvals.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "ab76a2bce36ab81046d8a2b2cce823ab9f0a3efdb604c2eb56c789858bc0a2b3",
+      "translationSha256": "78a1b5d049131064363b1fe3c330115e931f34e267fc14aaa430e17aee15d128"
+    },
+    {
+      "source": "n2a/task_packages/luma-day-task/README.md",
+      "zhCN": "n2a/task_packages/luma-day-task/README.zh-CN.md",
+      "sourceSha256": "50a7d3d2cdd077ee058c061207855e39a2f19b824e0e4be0f9429616c06347e7",
+      "translationSha256": "2d8e736bc27175ae166949217c8e87212f2a0bdc52e3e5c54fb3019102703054",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/docs/api/personal-center-evolution.md",
+      "zhCN": "n2a/docs/api/personal-center-evolution.zh-CN.md",
+      "sourceSha256": "600b82b7c712eaba924c04a60b08517833defbc36aa1fd378afe10d9498278eb",
+      "translationSha256": "af5c2100f73a81813078b82ce0eff4e2fd0929d9d63f69dfe9364b2c928af828",
+      "originalLabel": "English"
+    },
+    {
+      "source": "n2a/infra/content/harbor.md",
+      "zhCN": "n2a/infra/content/harbor.zh-CN.md",
+      "sourceSha256": "01bfcf7b294ecfecea7ad24076fd7db254e661eb0c82e8438f20c758f2225509",
+      "translationSha256": "01bfcf7b294ecfecea7ad24076fd7db254e661eb0c82e8438f20c758f2225509",
+      "originalLabel": "原文"
+    },
+    {
+      "source": "n2a/docs/engineering/documentation-site.md",
+      "zhCN": "n2a/docs/engineering/documentation-site.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "a60de3149648a0a43f42135a145221891d61cf66d7ac8b8e40b6c7beaf981631",
+      "translationSha256": "663cdd542e739d046683b8f893797c0d6c623c5140a0f102da3c6ad30f2f583b"
+    },
+    {
+      "source": "n2a/infra/content/project.en.md",
+      "zhCN": "n2a/infra/content/project.md",
+      "originalLabel": "English",
+      "sourceSha256": "59f1c868b820273317861c8b4866d8f9f53a0515f3fc4929e35c4c690acc92ed",
+      "translationSha256": "404b82c2d6f4454f091a72481ebce53f5756b914e0be43445949c6ae2b6bf900"
+    },
+    {
+      "source": "n2a/infra/content/luma.en.md",
+      "zhCN": "n2a/infra/content/luma.md",
+      "originalLabel": "English",
+      "sourceSha256": "45a55a37fad7aeed504b6efb327854c7893699e2446fdf6eb49b42465e5df70f",
+      "translationSha256": "935d15367bfafe182eb4b9d5a79b30a5bae094829e12fba979b0ed7d133e2bbd"
+    },
+    {
+      "source": "n2a/docs/design/optional-ui-contracts.md",
+      "zhCN": "n2a/docs/design/optional-ui-contracts.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "b7b12ae0ff0e2edf6be1a25b6744530111e1f2c293a1535ff67cf069409bfb75",
+      "translationSha256": "e2656840c6a2fa4eeb3ca1b0ba39f991b2f3d61ea32ebebf4cc06fdf5e1c73e2"
+    },
+    {
+      "source": "n2a/docs/engineering/decisions/0009-optional-ui-native-state.md",
+      "zhCN": "n2a/docs/engineering/decisions/0009-optional-ui-native-state.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "1c775bce5a573ea8364b26f7ad781b406dbfafebdbecb7b8973c00b02729ce70",
+      "translationSha256": "d67f13f2ea745f15454065715e276e476d309899d94d93bce71b73ae95bbbc87"
+    },
+    {
+      "source": "n2a/docs/api/interaction-rollback.md",
+      "zhCN": "n2a/docs/api/interaction-rollback.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "6ef2b31876b361a4d5c3adb1736544b04e97c04fb0f1bf962f25d6cf28508e91",
+      "translationSha256": "cc44e75951ca9885e08f187ad43ac5872c3fb72eee569b1509b8474cf640f874"
+    },
+    {
+      "source": "n2a/docs/engineering/decisions/0011-followup-registration-lifetime.md",
+      "zhCN": "n2a/docs/engineering/decisions/0011-followup-registration-lifetime.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "47188b0c7576f9e798e868f596829ff7d951064179531930782d7da3f46b78ba",
+      "translationSha256": "cd3c2420d6aa5f28e9162d91af04a99a9ca271a53fdca7af18d7c59a26af5dee"
+    },
+    {
+      "source": "n2a/docs/engineering/decisions/0015-dynamic-demo-script.md",
+      "zhCN": "n2a/docs/engineering/decisions/0015-dynamic-demo-script.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "f3dcfd4c07c561cf9596ee950a05f3005d2d043ac5d59ea0cb30ebaca98616a3",
+      "translationSha256": "461c8b71c93aac5b7c67d336cd4cae7429ec123c57d8474351c1241923887240"
+    },
+    {
+      "source": "n2a/docs/engineering/decisions/0013-manual-step-planning.md",
+      "zhCN": "n2a/docs/engineering/decisions/0013-manual-step-planning.zh-CN.md",
+      "originalLabel": "English",
+      "sourceSha256": "2be97d7df0ad2f0ff002d79b188681b4ecdcdbf1edb03a1bbd0b6f0d0ea5a76a",
+      "translationSha256": "f8df3e8d6e72df389bedfcc7c95e3be1782179d8ef9e8c93fe28a2358c73093d"
+    }
+  ]
+}
