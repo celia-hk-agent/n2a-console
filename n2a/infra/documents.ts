@@ -12,7 +12,7 @@ const raw = import.meta.glob([
   './content/*.md', '../docs/**/*.md', '../bench_env/docs/**/*.md',
   '!../docs/archive/**', '!../docs/pending/**',
   '../design-system/*.md', '../../planning/**/*.md',
-  '../../README.md', '../../AGENTS.md', '../../UPSTREAM.md',
+  '../../modules/*.md', '../../README.md', '../../AGENTS.md', '../../UPSTREAM.md',
   '../README.md', '../README_zh.md', '../AGENTS.md', '../CONTRIBUTING.md',
   '../CHANGELOG.md', '../DISCLAIMER.md', '../bench_env/README.md',
   '../task_packages/luma-day-task/README.md', '../task_packages/luma-day-task/README.zh-CN.md',

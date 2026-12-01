@@ -1538,3 +1538,7 @@ Studio：启动参数 `--script-planner external`（或单次实验的启动参�
 编排模块含 Agent 轮次循环、27 个剧本调度方法、外部规划 worker 及进程监管。调度通过 `SchedulerHost` / `WorldOperations` 使用业务能力，服务仍持有事务：事件、回执、快照、审批及回退不拆成独立提交。这个边界是进程内接口，**不是新增五个跨机器微服务**。Agent 和控制台访问运行世界仍走 HTTP，工具可经 MCP。
 
 `scripts/split_modules.py` 按模块归属导出源码，并生成内容哈希锁；重新组装前验证所有内容。`scripts/assemble_frontend.py` 合并手机与控制台产物，对共同资源的冲突报错。完整路径与命令见根目录 `modules/README.md`。原 CLI、任务格式、HTTP 入口、旧 client 导入及 `build:n2a` 保持兼容；main、DSH 工作树和服务器均未更新。
+
+## MiuLifeBench Lite 生活剧本
+
+Studio 的内置任务可按 `Miu` 搜索 23 道生活委托。选中单题后，Agent 通过当前 N2A App 接口办理，评分器读取独立的运行快照和操作时间。Harbor 导出时冻结所选题的用户资料、事件、初始数据和评分器。使用本版本的服务镜像才能执行新增的商家、差旅和账户接口。[逐题索引及运行方式](../../task_packages/miu-life-bench-lite.md) · [下载整套 ZIP](../../public/infra/miu-life-bench-lite.zip)。

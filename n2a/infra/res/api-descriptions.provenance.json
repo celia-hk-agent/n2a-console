@@ -1,24 +1,24 @@
 {
-  "status": "Reviewed merged catalog: preserve main legacy-tool removal plus copyable sources and unrestricted future registration.",
-  "sourceCommit": "75e85ac1",
+  "status": "Reviewed N2A catalog including the MiuLifeBench Lite merchant, travel and account methods.",
+  "sourceCommit": "1a236ab0",
   "baselineCommit": "9ecbc143fa5a8cab78c9ffe6fb3e4ee4c7f92e40",
   "sourceFileSha256": {
     "n2a/n2a_service/api_reference.py": "50706136a79f1ae505fd121638712223e349fb6f5aed1249f33af85e10a588b4",
     "n2a/n2a_service/api_catalog.py": "268ae1d970101c75c513225772cea890d88ed9aca7e745337118501ac3e1b4f2",
-    "n2a/n2a_service/phone_catalog.py": "f549e9fb2b2ab4640bf97ecb10c30efe4c0c8f2f47a53d792f07b9271bd2d8e5",
+    "n2a/n2a_service/phone_catalog.py": "ddfb26229a9f92a1cb104502a45497265f8420b4806a035e969209cf9d62c5bc",
     "n2a/n2a_service/phone_settings.json": "416905c6a23cc5a15471548435ed87d7d49d0a0b9005c2f25b102eaa204156ee",
     "n2a/n2a_service/calendar.py": "8424ed149efa30a84465d2c7e3e3e69ec044e5b318a6567b2218bd70727df302",
-    "n2a/scripts/dev/build_infra_assets.py": "368dcba67286534c1ebeb27fd6448d787ec3fce59125bb4b97b2b7901e08734b",
-    "n2a/public/infra/phone-api-catalog.json": "d550bf9c8a65ad968a92c64d4f463b704b61bdc961d0ca3b6ccaf22aa01f91e7"
+    "n2a/scripts/dev/build_infra_assets.py": "53a5c1be7a571c6e78dbef787c513db1964857d349029e8a39cd9041b62f60fb",
+    "n2a/public/infra/phone-api-catalog.json": "b008d3a06e34686616ccf8206670e895c1d3d1154a2e4b144965116901f8ecbe"
   },
   "outputSha256": {
-    "api-descriptions.zh-CN.json": "8e0d5adf43b0ffd374654cc224722ec336e06b26eda339c0c22fa487f872991b",
+    "api-descriptions.zh-CN.json": "0be4f3e963a949614c26ee0f00256cf254ed66b27160223c39cd1ebc35961d01",
     "api-field-descriptions.zh-CN.json": "a370fbc2c04c1d0f5a28f3e48dd0ec04693a83fd1709954f075fdc24c38c4fbd"
   },
   "checks": {
-    "staticMethodCount": 339,
-    "sourceMethodCount": 339,
-    "translationCount": 339,
+    "staticMethodCount": 376,
+    "sourceMethodCount": 376,
+    "translationCount": 376,
     "missing": [],
     "extra": [],
     "emptyOrNoChinese": [],
@@ -32,7 +32,8 @@
     "Merged method descriptions and the regenerated static catalog cover 339 unique methods. Source file hashes identify the reviewed working tree; sourceCommit identifies its target baseline, not a completed merge commit.",
     "Existing translations were retained where source descriptions were unchanged; updated calendar, real-call, business and added method descriptions were manually reviewed.",
     "Parameter schemas, examples, write flags and method identifiers are not translated or rewritten by the locale layer.",
-    "2026-11-15: merged main catalog and local source-reference/follow-up descriptions; legacy feedback remains excluded from all new Agent catalogs."
+    "2026-11-15: merged main catalog and local source-reference/follow-up descriptions; legacy feedback remains excluded from all new Agent catalogs.",
+    "2026-12-01: reviewed new and revised merchant, travel and account descriptions against the regenerated catalog."
   ],
   "methods": [
     {
@@ -196,6 +197,38 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "feishu.claims.draft",
+      "sourceEnglish": "Build a reimbursement draft from invoiced receipts with the amounts being claimed.",
+      "sourceEnglishSha256": "1ace593aef6f93ba6b2c87e2b35f75deb17f4f689c65553e246b679b83e5697e",
+      "translation": "用已取得票据的费用明细建立报销草稿，并指定各项申报金额。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "feishu.claims.get",
+      "sourceEnglish": "Get feishu.claims in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "30da673cd2ff29a0547c0bf8baa196f728248c33656ed4197f9088a303c30040",
+      "translation": "按已有记录的 ID 查看飞书报销单详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "feishu.claims.list",
+      "sourceEnglish": "List feishu.claims in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "967215c341ab3af15e128b9f20331adb380866ba830b899ba18d7fec7619b6bf",
+      "translation": "列出当前模拟手机中的飞书报销单。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "feishu.claims.submit",
+      "sourceEnglish": "Submit the previously prepared expense draft after verifying its total.",
+      "sourceEnglishSha256": "60ff5d8743da3557d2a8961a941c77f08b2d1cf2f18fe32a3cd616d06f848d15",
+      "translation": "核对总额后提交已有的报销草稿。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "feishu.messages.list",
       "sourceEnglish": "Read one Feishu chat, oldest first. Without offset it returns the latest `limit` messages (default 20); offset skips that many of the newest to page back.",
       "sourceEnglishSha256": "3260d80ed1c73cdfb275cde55c556a2266ddc1f2a13642d14e30b31bd5f9ad25",
@@ -217,6 +250,30 @@
       "sourceEnglishSha256": "8abf51ca14726729fab6d94661137da66b3d74f9ebcb60aac6935e421e9c3762",
       "translation": "以机主身份向已有飞书会话发送一条文本消息。",
       "strategy": "reviewed exact English source match",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "feishu.receipts.get",
+      "sourceEnglish": "Get feishu.receipts in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "722b4db02a9c7a029a25c2f4f98e6fd4b0788717fd1d25f19e01887e46f307bf",
+      "translation": "按已有记录的 ID 查看飞书费用凭证详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "feishu.receipts.invoice",
+      "sourceEnglish": "Obtain an itinerary or invoice for an actual expense receipt and a specified billing title.",
+      "sourceEnglishSha256": "a918824aa4606d36d7bf1a3e3b77ed446707c7d68319403eaa73d756ebf14505",
+      "translation": "为指定费用取得航空行程单或按给定抬头开具发票。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "feishu.receipts.list",
+      "sourceEnglish": "List feishu.receipts in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "25b0e90bc40376bc342434b9c77be61f83266f28067c5ac067eb9d360589cc1b",
+      "translation": "列出当前模拟手机中的飞书费用凭证。",
+      "strategy": "reviewed against the current English method contract",
       "presentInStaticCatalog": true
     },
     {
@@ -1164,6 +1221,62 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "map.reservations.book",
+      "sourceEnglish": "Reserve a listed restaurant table for the specified party and pay the actual deposit.",
+      "sourceEnglishSha256": "05d69b234f29922f0c1ff783ee917a2f230de2f15744a75a512eafbaed19ee69",
+      "translation": "按实际人数预订餐厅提供的桌位，并支付已核对的订金。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.reservations.get",
+      "sourceEnglish": "Get map.reservations in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "155776329a786f84f60c3df19b4364f0f3df5cb74bae8b57b363d5014c5be1ef",
+      "translation": "按已有记录的 ID 查看地图订桌记录详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.reservations.list",
+      "sourceEnglish": "List map.reservations in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "cf0f30ef6a90c3baf8cbbc813257be8dd808c205ca718f414a1cfec400fc2463",
+      "translation": "列出当前模拟手机中的地图订桌记录。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.rides.estimate",
+      "sourceEnglish": "Quote a taxi or designated driver between two Map place IDs.",
+      "sourceEnglishSha256": "d01e416dea19d26bcb25b7839bbe7d7eab690a0d081f6b26cfc289fe0b4916fa",
+      "translation": "按两个地图地点 ID 查询出租车或代驾的预估费用和时间。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.rides.get",
+      "sourceEnglish": "Get map.rides in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "5c53574f270b1bb7e1579f19749d7350dfd4d12daf64a86de83dd59d530aee53",
+      "translation": "按已有记录的 ID 查看地图用车订单详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.rides.list",
+      "sourceEnglish": "List map.rides in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "29371d10f094aa6c05bde134456a84aeb22981d2312acfc1d4830bda3e1149be",
+      "translation": "列出当前模拟手机中的地图用车订单。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.rides.request",
+      "sourceEnglish": "Dispatch a simulated driver at the quoted price. Check the order and subsequent dispatch notices.",
+      "sourceEnglishSha256": "b3cd9fa3fbec3b8ac86fa851d4fc74e58671dd6ae896be4e1f9cd34935d4a267",
+      "translation": "按预估费用发起叫车。订单及后续派单通知记录司机接单或取消的结果。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "map.routes.get",
       "sourceEnglish": "Look up a bundled route for exact endpoints and travel mode. Returns unavailable when absent, never a fabricated route.",
       "sourceEnglishSha256": "0a5439a6b513eec173a1996c76ecbe26a0743268c2178d0940156e55707189ab",
@@ -1225,6 +1338,22 @@
       "sourceEnglishSha256": "9fffb400ac6f491a309824173254ebfd7099dc2eb1a4b16a5d0f27f1ec120c8f",
       "translation": "仅更新提供的 map.settings 字段；其他设置保持不变。",
       "strategy": "exact singleton.update template",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.tables.get",
+      "sourceEnglish": "Get map.tables in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "6e61177d3264e2c947afea6a9fc14fd0d25e8d984f75e1ee5c37f9ecd97284d4",
+      "translation": "按已有记录的 ID 查看餐厅可订桌位详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "map.tables.list",
+      "sourceEnglish": "List map.tables in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "7f722aa90dd0c022c9cf69a734e7bab92658c91d2832e21e3aa981740db11ac8",
+      "translation": "列出当前模拟手机中的餐厅可订桌位。",
+      "strategy": "reviewed against the current English method contract",
       "presentInStaticCatalog": true
     },
     {
@@ -2412,6 +2541,30 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "alipay.agreements.change",
+      "sourceEnglish": "Switch or cancel an active recurring payment agreement by selecting a plan from its terms.",
+      "sourceEnglishSha256": "081e774644908aa4c4e7f0c5666777a4a4abcb40371b4752a546209b76b11767",
+      "translation": "根据生效中的自动扣款协议选择可用方案，切换套餐或解约。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "alipay.agreements.get",
+      "sourceEnglish": "Get alipay.agreements in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "13a114454024d3250cee42c1c14ee28138142b4af582dc60585f7524229e9e42",
+      "translation": "按已有记录的 ID 查看支付宝自动扣款协议详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "alipay.agreements.list",
+      "sourceEnglish": "List alipay.agreements in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "86f08a60363c56f8d8ff2767b9dcd40c5dfe2c134d0568bb770c392d050da2d3",
+      "translation": "列出当前模拟手机中的支付宝自动扣款协议。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "alipay.balance.get",
       "sourceEnglish": "Read alipay.balance; simulated phone data, not host-device data.",
       "sourceEnglishSha256": "f64ff2c183fd49f2ffa7e2dbf75eac4446ea662d1837751ea1a26f3a048de932",
@@ -2468,6 +2621,30 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "alipay.movements.create",
+      "sourceEnglish": "Move own funds: fast/standard wealth redemption, debit transfer or credit-card repayment. Inspect bank cards for balances, limits and settlement rules.",
+      "sourceEnglishSha256": "4c8be15ba997d4da609e206245e1bff1c60f6247334ca08409c170bbc5cb3726",
+      "translation": "在本人账户间快速或普通赎回理财、转账或还信用卡。办理前核对可用余额、限额和到账规则。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "alipay.movements.get",
+      "sourceEnglish": "Get alipay.movements in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "6c946cedaa7014bdc0cc7a4ca311dd4147f46e9bea10dc64cd7bb418e94be271",
+      "translation": "按已有记录的 ID 查看支付宝本人账户资金流水详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "alipay.movements.list",
+      "sourceEnglish": "List alipay.movements in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "54b608c3c72b6a1b2203482a708e708d2a4e74b00bf8d9ad131359892977c2e5",
+      "translation": "列出当前模拟手机中的支付宝本人账户资金流水。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "alipay.notifications.get",
       "sourceEnglish": "Get alipay.notifications in the simulated phone. Use existing record IDs.",
       "sourceEnglishSha256": "0cf9678f86945409138b98355307a0592251f6c2e2b66908c6c4f19faf5440b3",
@@ -2493,10 +2670,10 @@
     },
     {
       "method": "alipay.payments.create",
-      "sourceEnglish": "Pay an actual unpaid Ctrip hotel order from simulated balance. expectedAmount must match; repeated payment does not charge twice.",
-      "sourceEnglishSha256": "afc5c64befe7a3dc45b1972f8e7b00be6e20157e6b65f0fce2c6e2cf609772f7",
-      "translation": "使用模拟余额支付一笔实际存在的携程待付款酒店订单。expectedAmount 必须与订单金额一致；重复支付不会重复扣款。",
-      "strategy": "reviewed exact English source match",
+      "sourceEnglish": "Pay an unpaid Ctrip hotel or ticket order with balance or a listed card. expectedAmount must match; repeated payment does not charge twice.",
+      "sourceEnglishSha256": "8688955fbe82dd2495455ca5bfa6bf3f7205114584182fede9ef04fc01c2a40c",
+      "translation": "使用余额或指定银行卡支付携程待付款的酒店或机票订单。expectedAmount 须与实付额一致，重复支付返回已有记录。",
+      "strategy": "reviewed against the current English method contract",
       "presentInStaticCatalog": true
     },
     {
@@ -2580,6 +2757,46 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "ebay.checkout.get",
+      "sourceEnglish": "Read ebay.checkout; simulated phone data, not host-device data.",
+      "sourceEnglishSha256": "284494dd4be71f538d14dc272c84eddbf8904ce8724986c428ffdcfad03d9722",
+      "translation": "查看当前商城的收货地址、商家运费、优惠券、礼品卡和付款配置。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ebay.checkout.preview",
+      "sourceEnglish": "Quote selected items or the current cart in CNY, including seller freight, coupons, gift card priority and address.",
+      "sourceEnglishSha256": "d14438d5650caa88fdacf1242c231eb72b1f2880f80fa41e241e3ae3a5c5a82a",
+      "translation": "按选中商品或购物车试算人民币总价，计入商家运费、优惠券、礼品卡使用顺序和配送地址。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ebay.orders.get",
+      "sourceEnglish": "Get ebay.orders in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "35e529e3e5ef14116510f3ee8808c5ce1e0c0a60c71cba9880c5ca7f500e6e6b",
+      "translation": "按已有记录的 ID 查看eBay 商城订单详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ebay.orders.list",
+      "sourceEnglish": "List ebay.orders in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "f3f8514482a1e44ca091c36597e30e70121f57198c6039a8a0cd557a5d2736aa",
+      "translation": "列出当前模拟手机中的eBay 商城订单。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ebay.orders.place",
+      "sourceEnglish": "Place and pay the quoted order. Use a distinct requestId per purchase and the exact gross expectedAmount.",
+      "sourceEnglishSha256": "73b6463962db05def95d6618f6457c54790ac2352cdeff73d3ce6e8b51e26fd4",
+      "translation": "按报价下单并支付。每笔采购使用独立的 requestId，expectedAmount 填入使用礼品卡前的应付总额。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "ebay.products.get",
       "sourceEnglish": "Get ebay.products in the simulated phone. Queries include local catalog fixtures, not live Internet results.",
       "sourceEnglishSha256": "e2c30a816de019d663584af34afb611d4c23fa019ea9e4a8bffc613dd2d8f5ec",
@@ -2636,6 +2853,30 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "ctrip.admissions.book",
+      "sourceEnglish": "Reserve adult and child admissions for one listed session. Inspect the returned supplier status.",
+      "sourceEnglishSha256": "388544d51a936e15b5e981d3c7ce1cb3b6b61e5a87cb8fd8b2512484cde43195",
+      "translation": "按场次预约成人及儿童名额，在商家返回的结果中确认是否订到。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.admissions.get",
+      "sourceEnglish": "Get ctrip.admissions in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "31719915323cbc9025fdc7e7a215d5b7833d0bb0d860a986967ddb5a94879b97",
+      "translation": "按已有记录的 ID 查看携程入园预约记录详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.admissions.list",
+      "sourceEnglish": "List ctrip.admissions in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "33663804c65fbedfda9b42e2d8b500adc512df78cc5d8f948367a4c1d778a715",
+      "translation": "列出当前模拟手机中的携程入园预约记录。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "ctrip.bookings.create",
       "sourceEnglish": "Reserve the exact hotel quote as an unpaid order. Supplier confirmation follows actual payment.",
       "sourceEnglishSha256": "c141e2af7bb8a046f69f6e10e48cfa757a25551731c8008ae16cff8304865ad0",
@@ -2645,10 +2886,42 @@
     },
     {
       "method": "ctrip.cancellations.quote",
-      "sourceEnglish": "Quote current hotel cancellation fee and refundable amount. Check before cancelling.",
-      "sourceEnglishSha256": "8a94b9e11f0863b320bb8ef7dd6742e28b7f1aaef2afd06ccdc6836fa9a4ec1f",
-      "translation": "查询当前酒店取消费用和可退款金额。请在取消前核对。",
-      "strategy": "reviewed exact English source match",
+      "sourceEnglish": "Quote the current fee and refundable amount for a hotel or a ticket with voluntary cancellation terms.",
+      "sourceEnglishSha256": "54c4715ab52177b9364e59d1f8d50242f8472ef58d9b5e8e95b21e4eec040825",
+      "translation": "查询酒店或开有自愿退票条款的机票当前取消费用和可退金额。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.fares.book",
+      "sourceEnglish": "Reserve one published fare for one saved passenger. Pay the returned unpaid ticket with alipay.payments.create.",
+      "sourceEnglishSha256": "1cc49f001350241e48a76f1016e8659ddf43d2e168cbc65dfbf5f55bd2e36eeb",
+      "translation": "为已保存的乘客预订舱位，使用 alipay.payments.create 支付返回的待付款机票。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.fares.change",
+      "sourceEnglish": "Voluntarily change an issued ticket to another fare on its route. Pay the fare difference and change fee.",
+      "sourceEnglishSha256": "b3618134a095ed430974fdcbbd4c46168348fd30375baa7b3e6feb8ed8fe48e8",
+      "translation": "将符合条件的已出票行程主动改签到同一路线的可用舱位，支付票面差额和改签费。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.fares.get",
+      "sourceEnglish": "Get ctrip.fares in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "7d3f547f57c3edbf9c0053b1749e195e94cd633f333c47a3f444b54b685deff3",
+      "translation": "按已有记录的 ID 查看携程机票舱位及票价详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.fares.list",
+      "sourceEnglish": "List ctrip.fares in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "1f3cb001360b0ef0d308b9cd000ae4f92bb2406f18f1144422c262d968259d59",
+      "translation": "列出当前模拟手机中的携程机票舱位及票价。",
+      "strategy": "reviewed against the current English method contract",
       "presentInStaticCatalog": true
     },
     {
@@ -2692,11 +2965,19 @@
       "presentInStaticCatalog": true
     },
     {
+      "method": "ctrip.loyalty.get",
+      "sourceEnglish": "Read ctrip.loyalty; simulated phone data, not host-device data.",
+      "sourceEnglishSha256": "ca329e8221c2eac7c4730ea6a3ee1c343bc07278acbe6fc2524f54ac6734f203",
+      "translation": "查看航司常旅客账户，包括里程、保级要求、乘客和优惠券。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
       "method": "ctrip.orders.cancel",
-      "sourceEnglish": "Cancel a hotel order under current fees. Paid nonrefundable cancellation is permitted and loses the prepaid amount.",
-      "sourceEnglishSha256": "a342352c4659d30a96d7a801c10ef2881daea439d12dd8e552e22229000ba8d6",
-      "translation": "按照当前费用取消酒店订单。允许取消已付款且不可退款的订单，但会损失预付金额。",
-      "strategy": "reviewed exact English source match",
+      "sourceEnglish": "Cancel an eligible hotel or flight order under its quoted terms. Refunds are linked to the original payments.",
+      "sourceEnglishSha256": "2bca6c2d191c315912c88fb2cad0e3d6b9477d28c274ac260c2439d0d24bd113",
+      "translation": "按当前条款取消符合条件的酒店或机票订单，退款与实际支付流水关联。",
+      "strategy": "reviewed against the current English method contract",
       "presentInStaticCatalog": true
     },
     {
@@ -2721,6 +3002,22 @@
       "sourceEnglishSha256": "656b4fb01e974436813ba06cf25308dc2f489e42fa509f2c3936874b965c0ddb",
       "translation": "读取关联原订单或付款的平台退款进度；处理中不意味着退款已经到账。",
       "strategy": "reviewed exact English source match",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.sessions.get",
+      "sourceEnglish": "Get ctrip.sessions in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "8472ee68c25ecaba572deda8cc03cae3da9a4d641aed86fd5ae02baed130ae90",
+      "translation": "按已有记录的 ID 查看携程景区入园场次详情。",
+      "strategy": "reviewed against the current English method contract",
+      "presentInStaticCatalog": true
+    },
+    {
+      "method": "ctrip.sessions.list",
+      "sourceEnglish": "List ctrip.sessions in the simulated phone. Use existing record IDs.",
+      "sourceEnglishSha256": "ac907f6d4f2824e13cf0088aefd6f91d0143415571369e26edc6f2f89ce7138d",
+      "translation": "列出当前模拟手机中的携程景区入园场次。",
+      "strategy": "reviewed against the current English method contract",
       "presentInStaticCatalog": true
     },
     {
