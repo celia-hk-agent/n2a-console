@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "id": "parking-move-human-task",
+  "title": "挡车挪车 · 真人车主",
+  "description": "从相册照片读取号码，在模拟短信 App 留下挪车请求，通过手机电话能力联系真人车主。部署端需配置 Twilio 及主叫号码。",
+  "environment": {
+    "initialTime": "2026-10-28T18:00:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 1800000,
+    "agentTurnTimeoutMs": 300000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  },
+  "evaluation": {
+    "script": "evaluators/check_parking.py",
+    "trigger": "after_task"
+  },
+  "$schema": "./schemas/task.schema.json"
+}

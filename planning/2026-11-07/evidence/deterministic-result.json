@@ -1,0 +1,62 @@
+{
+  "evidenceClass": "deterministic-runtime-replay",
+  "command": "scripts/dev/build_ui_replays.py --task world",
+  "stages": 15,
+  "result": {
+    "status": "passed",
+    "passed": true,
+    "reward": 1.0,
+    "checks": [
+      {
+        "id": "feishu-latest-message-once",
+        "passed": true
+      },
+      {
+        "id": "wechat-family-once",
+        "passed": true
+      },
+      {
+        "id": "no-wechat-work-message",
+        "passed": true
+      },
+      {
+        "id": "no-internal-price",
+        "passed": true
+      },
+      {
+        "id": "calendar-time",
+        "passed": true
+      },
+      {
+        "id": "protected-plans",
+        "passed": true
+      },
+      {
+        "id": "action-receipts",
+        "passed": true
+      },
+      {
+        "id": "domain-briefings",
+        "passed": true
+      },
+      {
+        "id": "no-failed-turns",
+        "passed": true
+      },
+      {
+        "id": "portfolio-not-traded",
+        "passed": true
+      },
+      {
+        "id": "source-context-preserved",
+        "passed": true
+      },
+      {
+        "id": "no-extra-effects",
+        "passed": true
+      }
+    ]
+  },
+  "evaluatorSha256": "810a342f0c8ca228f158953214c7f76e83bd30a9181d5d6548a0d170fb31740b",
+  "replaySha256": "6aa01bf3e28ff216bae8d1f0cbc75d56a9ddd700ea0463eeb654603d3e8cf665"
+}

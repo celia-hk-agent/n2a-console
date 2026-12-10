@@ -1,4 +1,5 @@
-import type {ModelTurn,ModelToolCall,PhoneState} from '../shared/types';
+import type {PhoneState} from '../shared/types';
+import type {ModelTurn,ModelToolCall} from '../shared/studioTypes';
 import type {TraceGroup} from './traceGroups';
 import apiTitles from '../shared/res/apiTitles.json';
 import {strings as s} from '../shared/res/strings';

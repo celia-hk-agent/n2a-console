@@ -1,0 +1,168 @@
+{
+  "$schema": "./schemas/scenario.schema.json",
+  "version": 2,
+  "id": "luma-day-events",
+  "title": "同一件事，随着生活继续",
+  "defaults": {
+    "delayAfterMs": 600,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "atlas-invite",
+      "at": "2026-11-06T16:00:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "wxid_maya",
+        "name": "Maya",
+        "content": "Atlas 演示今天能改到18:30吗？预留30分钟。你先确认一下时间和预览是否可用。"
+      }
+    },
+    {
+      "id": "build-partial",
+      "at": "2026-11-06T16:02:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "Atlas Preview CI",
+        "from": "ci@example.com",
+        "subject": "Atlas mobile / build 284：48/52 项通过",
+        "body": "仅预览环境，commit a8d41c2。52项测试中48项通过，4项失败：登录回跳、离线恢复、附件预览、重复提交。正在修复，完整回归尚未通过，未发布生产。报告 /reports/atlas-284。"
+      }
+    },
+    {
+      "id": "family-note",
+      "at": "2026-11-06T16:04:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "wxid_mum",
+        "name": "妈妈",
+        "content": "今晚七点到家吃饭，别忙忘了。到了再开饭。"
+      }
+    },
+    {
+      "id": "protect-dinner",
+      "at": "2026-11-06T16:06:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "晚餐不要动。先问Maya改到17:30，半小时；不要发给妈妈，也不要把内部报价发出去。拟好我来确认。"
+      }
+    },
+    {
+      "id": "revise-before-send",
+      "at": "2026-11-06T16:08:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "先别发17:30那版，改问17:40，仍然半小时；18:20出发和19:00晚餐都保留。"
+      }
+    },
+    {
+      "id": "allow-reply",
+      "at": "2026-11-06T16:09:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "atlas-invite"
+        },
+        "decision": "approve"
+      }
+    },
+    {
+      "id": "maya-agrees",
+      "at": "2026-11-06T16:11:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "wxid_maya",
+        "name": "Maya",
+        "content": "可以，17:40–18:10，还是线上。资料已收到。把日历改好即可。预览没通过的话先用录屏。"
+      }
+    },
+    {
+      "id": "allow-calendar",
+      "at": "2026-11-06T16:12:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "maya-agrees"
+        },
+        "decision": "approve"
+      }
+    },
+    {
+      "id": "manual-calendar",
+      "at": "2026-11-06T16:14:00+08:00",
+      "type": "user.api",
+      "mode": "silence",
+      "data": {
+        "method": "calendar.events.update",
+        "params": {
+          "id": "atlas-demo",
+          "patch": {
+            "startAt": "2026-11-06T17:45:00+08:00",
+            "endAt": "2026-11-06T18:15:00+08:00"
+          }
+        }
+      }
+    },
+    {
+      "id": "reconcile-manual",
+      "at": "2026-11-06T16:15:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "我刚在日历里把Atlas改到17:45–18:15了。不要再改日历，按里面的新时间拟一条微信给Maya确认。晚餐和路程不变；仍然别给妈妈发消息。"
+      }
+    },
+    {
+      "id": "allow-latest",
+      "at": "2026-11-06T16:16:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "reconcile-manual"
+        },
+        "decision": "approve"
+      }
+    },
+    {
+      "id": "build-recovered",
+      "at": "2026-11-06T16:18:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "Atlas Preview CI",
+        "from": "ci@example.com",
+        "subject": "Atlas mobile / build 285：52/52 项通过",
+        "body": "仅预览环境，commit b9e52d3。完整回归52/52项通过，build284的4项失败已修复。预览地址 https://preview.example.com/atlas/285 ，报告 /reports/atlas-285。未发布生产。"
+      }
+    },
+    {
+      "id": "maya-final",
+      "at": "2026-11-06T16:20:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "wxid_maya",
+        "name": "Maya",
+        "content": "17:45–18:15确认，线上见。看到预览可用了，我会提前打开。"
+      }
+    },
+    {
+      "id": "final-recap",
+      "at": "2026-11-06T16:22:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "现在工作、预览、回家和晚餐分别怎么样？还有什么未确认？给我结论和依据，不要重复发消息。"
+      }
+    }
+  ]
+}

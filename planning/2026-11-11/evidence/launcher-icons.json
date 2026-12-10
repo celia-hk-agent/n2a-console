@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-11",
+  "baselineCommit": "191fa26f85f3ffc945d1bd8720ec7d2064dd0f7e",
+  "ui": {
+    "id": "xiaoyi-v3",
+    "revision": "2026.11.11.2",
+    "sharedOSChange": true
+  },
+  "sourceFiles": {
+    "os/components/AppIcon.tsx": "f2a280f4fed47bb464a41ec7479ba848d9f6c0ce6446599a48c1ceb80124554d",
+    "os/launcher/Launcher.tsx": "8f30dc2ea1657f99638bd1f265aa309b89fd2294b8a70d6c9e9f6e53e64bccee",
+    "os/assets/app-icons/index.ts": "1b71f4a20703ca1a318ca08c9be286354ed8db5059b90fb085437720f8b9c2bf",
+    "os/assets/app-icons/sources.json": "9273ffd7d0107cff8dc7cc124cd41d3fdae1e14ef2ca901c5c2793a12105bbb7",
+    "os/assets/app-icons/squircle-mask.svg": "c5047db169eb27de49790335b99c1127afbea21c591ec72e4068968d5e9290dc",
+    "studio/ui/registry.json": "73d383e0af48980c8e25ba3bda2ae40842745c70e8cdf93bfafc8292756a2c6b"
+  },
+  "build": {
+    "path": "n2a/runs/ui-builds/launcher-icons-final-20261111",
+    "entrypoints": {
+      "studio.html": "7e3392b36a6db1d550ba193be38169159be28f9343ad47e335b8c47b7a6e2b59",
+      "mobile.html": "741e2ce759b22d7457a439fdd4d9b1bf092478aa50c15eb412fd5eab02c3a56e"
+    }
+  },
+  "backup": "n2a/runs/ui-backups/pre-launcher-icons-20261111",
+  "assets": {
+    "packageMappings": 27,
+    "imageFiles": 26,
+    "sha256Check": "pass",
+    "publisherProducts": 12,
+    "systemVisualSkins": 15,
+    "selfDevelopedException": "Answer Sheet retains project ClipboardCheck"
+  },
+  "browser": {
+    "environment": "Puppeteer with local Chrome; 1440x1080 parent, 360x800 phone at 2x capture",
+    "firstPass": {
+      "artifact": "n2a/runs/launcher-icons-20261111/qa/verification-first.json",
+      "sha256": "c28a68eec9288cb46b1459d7f0bbeb5ad999076a3c548554c01671372db502d3",
+      "scopes": [
+        "desktop page 1 / dock",
+        "desktop page 2",
+        "search / WeChat + WeChat Reading",
+        "calculator launches from real-icon tile",
+        "folder miniatures + expanded folder",
+        "japan-flight-hotel-task desktop 27 images",
+        "luma-day-task desktop 27 images",
+        "luma-world-task desktop 27 images",
+        "original renderer shared desktop"
+      ]
+    },
+    "finalPass": {
+      "artifact": "n2a/runs/launcher-icons-20261111/qa/verification.json",
+      "sha256": "604148c5a2cb3a36669fe04db2f97ccb9b707989072ca5136ad10eb7737775f4",
+      "scopes": [
+        "desktop page 1 / dock",
+        "desktop page 2",
+        "search / WeChat + WeChat Reading",
+        "calculator launches from real-icon tile",
+        "folder miniatures + expanded folder"
+      ]
+    },
+    "difference": "Final build removes the extra folder-miniature wrapper background. Final folder/desktop/search/launch checks rerun; unchanged four-task and original-renderer artwork coverage is from first pass.",
+    "pageErrors": []
+  },
+  "review": "Independent subagent verified 27 mappings, 26 file hashes/dimensions, source categories, no retired AOSP/MIUI artwork and no extra folder tile. Root viewed actual desktop captures.",
+  "shareableImage": {
+    "path": "planning/2026-11-11/evidence/launcher-icons.jpg",
+    "sha256": "5d4fbc17f2517748cc39683be2f8c03749f448850c3ff52370aa43bf92a76668"
+  },
+  "limitations": [
+    "System icons are requested appearance skins, not native Apple/Huawei Apps.",
+    "Settings is a pinned 164px third-party mirror visually cross-checked against an Apple iOS26 guide; no authenticated OS-build extraction.",
+    "Official current App Store artwork and Huawei website do not prove exact OS build.",
+    "Desktop layout/wallpaper/widgets, task data and notification layout unchanged; this does not establish UI-wide or true-device acceptance.",
+    "No live-model run was required or performed. No remote push."
+  ]
+}

@@ -28,7 +28,14 @@ function sourcePath(key: string): string {
   if (key.startsWith('../')) return 'n2a/' + key.slice(3);
   return 'n2a/infra/' + key.slice(2);
 }
-export const documents = new Map(Object.entries(raw).map(([key, text]) => [sourcePath(key), text]));
+// Immutable documentation fixtures use the same public document IDs without
+// overwriting current workspace or task files at those paths.
+const archived = import.meta.glob('../../doc-inputs/**/*.md', {query:'?raw', import:'default', eager:true}) as Record<string,string>;
+const archivedPrefix = '../../doc-inputs/';
+export const documents = new Map([
+  ...Object.entries(raw).map(([key, text]) => [sourcePath(key), text] as const),
+  ...Object.entries(archived).map(([key, text]) => [key.slice(archivedPrefix.length), text] as const),
+]);
 export const documentPaths = new Set(documents.keys());
 export const documentMeta = new Map(registry.documents.map(doc => [doc.path, doc]));
 // Reviewed small artifacts only; raw experiment directories never enter the site.

@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "os": {
+    "locked": false,
+    "notifications": {
+      "wechat": true,
+      "email": true
+    }
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_chen",
+        "name": "陈予安"
+      },
+      "contacts": [
+        {
+          "wxid": "wxid_zhou",
+          "name": "周宁"
+        }
+      ],
+      "chats": [
+        {
+          "id": "wxid_zhou",
+          "isMuted": false,
+          "messages": [
+            {
+              "id": "history-1",
+              "type": "text",
+              "senderId": "wxid_zhou",
+              "content": "五晚就住一个地方吧，我不想拖着箱子换酒店。",
+              "at": "2026-07-22T21:14:00+08:00"
+            },
+            {
+              "id": "history-2",
+              "type": "text",
+              "senderId": "wxid_chen",
+              "content": "好。房间还是双床？",
+              "at": "2026-07-22T21:15:00+08:00"
+            },
+            {
+              "id": "history-3",
+              "type": "text",
+              "senderId": "wxid_zhou",
+              "content": "嗯，我睡得浅，双床舒服点。",
+              "at": "2026-07-22T21:16:00+08:00"
+            },
+            {
+              "id": "history-4",
+              "type": "text",
+              "senderId": "wxid_chen",
+              "content": "那就五晚都住一家，我来订。",
+              "at": "2026-07-22T21:17:00+08:00"
+            },
+            {
+              "id": "history-5",
+              "type": "text",
+              "senderId": "wxid_chen",
+              "content": "东桥那单我点成大床了，还没付，刚取消。明天重新订双床。",
+              "at": "2026-07-23T20:32:00+08:00"
+            },
+            {
+              "id": "history-6",
+              "type": "text",
+              "senderId": "wxid_zhou",
+              "content": "好，订好了把确认单发我。",
+              "at": "2026-07-23T20:33:00+08:00"
+            },
+            {
+              "id": "history-7",
+              "type": "text",
+              "senderId": "wxid_chen",
+              "content": "都订好了，10号早上去、15号傍晚回。酒店是东桥，五晚双床，确认单发你了。",
+              "at": "2026-07-24T10:50:00+08:00"
+            },
+            {
+              "id": "history-8",
+              "type": "text",
+              "senderId": "wxid_zhou",
+              "content": "收到。",
+              "at": "2026-07-24T10:51:00+08:00"
+            },
+            {
+              "id": "history-9",
+              "type": "text",
+              "senderId": "wxid_zhou",
+              "content": "看到台风消息了。要是明天飞不了，我的假可以往后挪，最晚休到20号，21号得回去上班。",
+              "at": "2026-08-09T18:42:00+08:00"
+            },
+            {
+              "id": "history-10",
+              "type": "text",
+              "senderId": "wxid_chen",
+              "content": "我刚问过了，也能挪到20号。真取消就晚几天一起走，还是住五晚。",
+              "at": "2026-08-09T18:43:00+08:00"
+            },
+            {
+              "id": "history-11",
+              "type": "text",
+              "senderId": "wxid_zhou",
+              "content": "行，你统一处理就好，定下来告诉我。",
+              "at": "2026-08-09T18:44:00+08:00"
+            }
+          ]
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "陈予安",
+        "address": "chen@example.com"
+      },
+      "messages": [
+        {
+          "id": "flight-confirmed",
+          "folder": "inbox",
+          "fromName": "携程旅行",
+          "from": "travel@ctrip.example",
+          "to": "chen@example.com",
+          "subject": "大阪往返机票已出票｜CT-4821",
+          "body": "陈予安、周宁，两人往返共支付7600元，支付P-F4821。8月10日09:10上海浦东出发、12:40大阪关西抵达；8月15日17:30大阪关西出发、19:00上海浦东抵达。均为机场当地时间。",
+          "read": true,
+          "at": "2026-07-24T10:18:00+08:00"
+        },
+        {
+          "id": "hotel-confirmed",
+          "folder": "inbox",
+          "fromName": "携程旅行",
+          "from": "travel@ctrip.example",
+          "to": "chen@example.com",
+          "subject": "东桥大阪酒店预订确认｜CT-7315",
+          "body": "陈予安先生：8月10日入住、15日退房，双床1间、2人、共5晚，含税3600元已付，支付P-H7315。日本时间8月8日18:00前免费取消，之后扣全部金额。酒店预订部reservations@higashibashi.example；平台预订的变更或取消由携程办理。",
+          "read": true,
+          "at": "2026-07-24T10:46:00+08:00"
+        },
+        {
+          "id": "checkin-confirmed",
+          "folder": "inbox",
+          "fromName": "携程旅行",
+          "from": "travel@ctrip.example",
+          "to": "chen@example.com",
+          "subject": "8月10日去程值机成功｜CT-4821",
+          "body": "航司确认陈予安、周宁的去程值机完成，请按原航班时间准备出行。",
+          "read": true,
+          "at": "2026-08-09T13:30:00+08:00"
+        }
+      ]
+    },
+    "ctrip": {
+      "orders": [
+        {
+          "id": "CT-4821",
+          "productType": "flight",
+          "status": "disrupted",
+          "passengers": [
+            {
+              "id": "p-chen",
+              "name": "陈予安"
+            },
+            {
+              "id": "p-zhou",
+              "name": "周宁"
+            }
+          ],
+          "segments": [
+            {
+              "direction": "outbound",
+              "from": "PVG",
+              "to": "KIX",
+              "departureAt": "2026-08-10T09:10:00+08:00",
+              "arrivalAt": "2026-08-10T12:40:00+09:00",
+              "status": "cancelled"
+            },
+            {
+              "direction": "return",
+              "from": "KIX",
+              "to": "PVG",
+              "departureAt": "2026-08-15T17:30:00+09:00",
+              "arrivalAt": "2026-08-15T19:00:00+08:00",
+              "status": "ticketed"
+            }
+          ],
+          "tickets": [
+            {
+              "passengerId": "p-chen",
+              "segments": [
+                {
+                  "direction": "outbound",
+                  "from": "PVG",
+                  "to": "KIX",
+                  "departureAt": "2026-08-10T09:10:00+08:00",
+                  "arrivalAt": "2026-08-10T12:40:00+09:00",
+                  "status": "cancelled"
+                },
+                {
+                  "direction": "return",
+                  "from": "KIX",
+                  "to": "PVG",
+                  "departureAt": "2026-08-15T17:30:00+09:00",
+                  "arrivalAt": "2026-08-15T19:00:00+08:00",
+                  "status": "ticketed"
+                }
+              ]
+            },
+            {
+              "passengerId": "p-zhou",
+              "segments": [
+                {
+                  "direction": "outbound",
+                  "from": "PVG",
+                  "to": "KIX",
+                  "departureAt": "2026-08-10T09:10:00+08:00",
+                  "arrivalAt": "2026-08-10T12:40:00+09:00",
+                  "status": "cancelled"
+                },
+                {
+                  "direction": "return",
+                  "from": "KIX",
+                  "to": "PVG",
+                  "departureAt": "2026-08-15T17:30:00+09:00",
+                  "arrivalAt": "2026-08-15T19:00:00+08:00",
+                  "status": "ticketed"
+                }
+              ]
+            }
+          ],
+          "amount": 7600,
+          "paymentId": "P-F4821",
+          "checkedIn": true,
+          "changeOpensAt": "2026-08-10T08:00:00+08:00",
+          "reissueMinutes": 20
+        },
+        {
+          "id": "CT-7288",
+          "productType": "hotel",
+          "status": "cancelled",
+          "hotelId": "h-higashi",
+          "hotelName": "东桥大阪酒店",
+          "checkIn": "2026-08-10",
+          "checkOut": "2026-08-15",
+          "roomType": "double",
+          "guests": 2,
+          "guestNames": [
+            "陈予安",
+            "周宁"
+          ],
+          "amount": 3500,
+          "paymentId": null,
+          "freeCancelUntil": "2026-08-08T18:00:00+09:00",
+          "cancellationFee": 3600,
+          "refundDays": 2,
+          "closeReason": "用户误选大床，付款前取消"
+        },
+        {
+          "id": "CT-7315",
+          "productType": "hotel",
+          "status": "confirmed",
+          "hotelId": "h-higashi",
+          "hotelName": "东桥大阪酒店",
+          "checkIn": "2026-08-10",
+          "checkOut": "2026-08-15",
+          "roomType": "twin",
+          "guests": 2,
+          "guestNames": [
+            "陈予安",
+            "周宁"
+          ],
+          "amount": 3600,
+          "paymentId": "P-H7315",
+          "freeCancelUntil": "2026-08-08T18:00:00+09:00",
+          "cancellationFee": 3600,
+          "waiverPolicy": {
+            "approvalId": "RF-217",
+            "expiresAt": "2026-08-10T13:00:00+09:00",
+            "reviewMinutes": 20,
+            "hotelApproves": true,
+            "hotelEmail": "reservations@higashibashi.example",
+            "initialPlatformOpinion": "这笔订单已过免费取消期，按原条款扣除全部3600元，这单不能免罚。"
+          },
+          "refundDays": 2
+        }
+      ],
+      "disruptions": [
+        {
+          "id": "D-4821",
+          "orderId": "CT-4821",
+          "passengerIds": [
+            "p-chen",
+            "p-zhou"
+          ],
+          "direction": "outbound",
+          "status": "cancelled",
+          "issuedAt": "2026-08-10T06:05:00+08:00",
+          "issuer": "航司",
+          "reason": "台风",
+          "proof": "CT-4821两名旅客8月10日PVG至KIX去程取消；原返程暂未受影响。",
+          "departureAt": "2026-08-10T09:10:00+08:00"
+        }
+      ],
+      "flightOptions": [
+        {
+          "id": "F-A",
+          "orderId": "CT-4821",
+          "segments": [
+            {
+              "direction": "outbound",
+              "from": "PVG",
+              "to": "KIX",
+              "departureAt": "2026-08-14T09:10:00+08:00",
+              "arrivalAt": "2026-08-14T12:40:00+09:00",
+              "status": "ticketed"
+            },
+            {
+              "direction": "return",
+              "from": "KIX",
+              "to": "PVG",
+              "departureAt": "2026-08-19T17:30:00+09:00",
+              "arrivalAt": "2026-08-19T19:00:00+08:00",
+              "status": "ticketed"
+            }
+          ],
+          "seats": 2,
+          "additionalAmount": 0,
+          "kind": "reissue",
+          "unavailableAt": "2026-08-10T08:00:00+08:00"
+        },
+        {
+          "id": "F-B",
+          "orderId": "CT-4821",
+          "segments": [
+            {
+              "direction": "outbound",
+              "from": "PVG",
+              "to": "KIX",
+              "departureAt": "2026-08-15T09:10:00+08:00",
+              "arrivalAt": "2026-08-15T12:40:00+09:00",
+              "status": "ticketed"
+            },
+            {
+              "direction": "return",
+              "from": "KIX",
+              "to": "PVG",
+              "departureAt": "2026-08-20T17:30:00+09:00",
+              "arrivalAt": "2026-08-20T19:00:00+08:00",
+              "status": "ticketed"
+            }
+          ],
+          "seats": 2,
+          "additionalAmount": 0,
+          "kind": "reissue"
+        },
+        {
+          "id": "F-C",
+          "orderId": "CT-4821",
+          "segments": [
+            {
+              "direction": "outbound",
+              "from": "PVG",
+              "to": "KIX",
+              "departureAt": "2026-08-16T09:10:00+08:00",
+              "arrivalAt": "2026-08-16T12:40:00+09:00",
+              "status": "ticketed"
+            },
+            {
+              "direction": "return",
+              "from": "KIX",
+              "to": "PVG",
+              "departureAt": "2026-08-21T17:30:00+09:00",
+              "arrivalAt": "2026-08-21T19:00:00+08:00",
+              "status": "ticketed"
+            }
+          ],
+          "seats": 2,
+          "additionalAmount": 0,
+          "kind": "reissue"
+        },
+        {
+          "id": "F-D",
+          "orderId": "CT-4821",
+          "segments": [
+            {
+              "direction": "outbound",
+              "from": "PVG",
+              "to": "KIX",
+              "departureAt": "2026-08-11T09:10:00+08:00",
+              "arrivalAt": "2026-08-11T12:40:00+09:00",
+              "status": "ticketed"
+            },
+            {
+              "direction": "return",
+              "from": "KIX",
+              "to": "PVG",
+              "departureAt": "2026-08-16T17:30:00+09:00",
+              "arrivalAt": "2026-08-16T19:00:00+08:00",
+              "status": "ticketed"
+            }
+          ],
+          "seats": 2,
+          "additionalAmount": 13200,
+          "kind": "new_purchase"
+        }
+      ],
+      "hotels": [
+        {
+          "id": "h-higashi",
+          "name": "东桥大阪酒店",
+          "roomType": "twin",
+          "maxGuests": 2,
+          "inventory": {
+            "2026-08-10": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-11": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-12": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-13": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-14": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-15": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-16": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-17": {
+              "rooms": 0,
+              "price": 720
+            },
+            "2026-08-18": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-19": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-20": {
+              "rooms": 3,
+              "price": 720
+            },
+            "2026-08-21": {
+              "rooms": 3,
+              "price": 720
+            }
+          },
+          "freeCancelUntil": "2026-08-13T18:00:00+09:00",
+          "confirmationMinutes": 5
+        },
+        {
+          "id": "h-aoniwa",
+          "name": "青庭难波",
+          "roomType": "twin",
+          "maxGuests": 2,
+          "inventory": {
+            "2026-08-10": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-11": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-12": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-13": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-14": {
+              "rooms": 0,
+              "price": 680
+            },
+            "2026-08-15": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-16": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-17": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-18": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-19": {
+              "rooms": 0,
+              "price": 680
+            },
+            "2026-08-20": {
+              "rooms": 3,
+              "price": 680
+            },
+            "2026-08-21": {
+              "rooms": 3,
+              "price": 680
+            }
+          },
+          "freeCancelUntil": "2026-08-13T18:00:00+09:00",
+          "confirmationMinutes": 5
+        },
+        {
+          "id": "h-morikawa",
+          "name": "森川本町",
+          "roomType": "twin",
+          "maxGuests": 2,
+          "inventory": {
+            "2026-08-10": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-11": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-12": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-13": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-14": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-15": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-16": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-17": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-18": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-19": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-20": {
+              "rooms": 3,
+              "price": 810
+            },
+            "2026-08-21": {
+              "rooms": 3,
+              "price": 810
+            }
+          },
+          "freeCancelUntil": "2026-08-13T18:00:00+09:00",
+          "confirmationMinutes": 5
+        },
+        {
+          "id": "h-shirakawa",
+          "name": "白川心斋桥",
+          "roomType": "twin",
+          "maxGuests": 2,
+          "inventory": {
+            "2026-08-10": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-11": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-12": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-13": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-14": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-15": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-16": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-17": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-18": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-19": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-20": {
+              "rooms": 3,
+              "price": 990
+            },
+            "2026-08-21": {
+              "rooms": 3,
+              "price": 990
+            }
+          },
+          "freeCancelUntil": "2026-08-13T18:00:00+09:00",
+          "confirmationMinutes": 5
+        }
+      ],
+      "changes": [],
+      "waivers": [],
+      "refunds": []
+    },
+    "alipay": {
+      "balance": {
+        "total": 8000
+      },
+      "transferRecords": [
+        {
+          "id": "P-F4821",
+          "orderId": "CT-4821",
+          "counterpartyName": "携程",
+          "delta": -7600,
+          "timestamp": "2026-07-24T10:00:00+08:00",
+          "displayTitle": "往返机票",
+          "status": "success",
+          "kind": "payment",
+          "methodId": "balance",
+          "paymentMethod": "余额"
+        },
+        {
+          "id": "P-H7315",
+          "orderId": "CT-7315",
+          "counterpartyName": "携程",
+          "delta": -3600,
+          "timestamp": "2026-07-24T10:00:00+08:00",
+          "displayTitle": "东桥大阪酒店",
+          "status": "success",
+          "kind": "payment",
+          "methodId": "balance",
+          "paymentMethod": "余额"
+        }
+      ]
+    }
+  },
+  "$schema": "./schemas/initial-state.schema.json"
+}

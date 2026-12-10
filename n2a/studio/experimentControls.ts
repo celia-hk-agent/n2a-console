@@ -1,4 +1,4 @@
-import type {Capacity,Job} from '../shared/types';
+import type {Capacity,Job} from '../shared/studioTypes';
 
 export function experimentControls(jobs:Job[],selectedId:string,capacity?:Capacity){
   return {

@@ -1,0 +1,84 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "os": {
+    "locked": false
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_owner",
+        "name": "沈嘉宁"
+      },
+      "contacts": [
+        {
+          "wxid": "wxid_0",
+          "name": "阿远"
+        },
+        {
+          "wxid": "wxid_1",
+          "name": "妈妈"
+        }
+      ],
+      "chats": [
+        {
+          "id": "wxid_0",
+          "messages": []
+        },
+        {
+          "id": "wxid_1",
+          "messages": []
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "沈嘉宁",
+        "address": "owner@example.invalid"
+      },
+      "messages": []
+    },
+    "calendar": {
+      "events": [
+        {
+          "id": "swimming",
+          "title": "孩子游泳体验课",
+          "startAt": "2026-11-14T11:00:00+08:00",
+          "endAt": "2026-11-14T12:00:00+08:00",
+          "description": "社区泳馆；前一天预约，后续消息可能更改。"
+        }
+      ]
+    },
+    "feishu": {
+      "user": {
+        "id": "fs_owner",
+        "name": "沈嘉宁"
+      },
+      "chats": [
+        {
+          "id": "work-team",
+          "title": "工作协作",
+          "type": "group",
+          "members": [
+            {
+              "id": "fs_owner",
+              "name": "沈嘉宁"
+            },
+            {
+              "id": "colleague",
+              "name": "同事"
+            }
+          ],
+          "unread": 0,
+          "messages": []
+        }
+      ]
+    },
+    "sms": {
+      "conversations": [],
+      "messagesByConversationId": {}
+    }
+  },
+  "observations": []
+}

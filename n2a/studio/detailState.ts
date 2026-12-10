@@ -1,4 +1,4 @@
-import type {Detail,PhoneUpdate} from '../shared/types';
+import type {Detail,PhoneUpdate} from '../shared/studioTypes';
 
 /** Action feedback updates only the phone; existing evidence stays visible. */
 export function mergePhoneUpdate(previous:Detail|undefined,phone:PhoneUpdate):Detail|undefined {

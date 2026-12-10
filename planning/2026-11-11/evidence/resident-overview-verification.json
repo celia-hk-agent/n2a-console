@@ -1,0 +1,318 @@
+{
+  "recordedAt": "2026-11-11T09:14:18.494829+00:00",
+  "source": {
+    "baseline": "b8becf0f1ffc43feae1c76959011526d4e5ead7d",
+    "patchScope": [
+      "n2a/os",
+      "n2a/studio"
+    ],
+    "stagedPatchSha256": "a155f25e9cfca41f827a0f801bff69aa23c5eadf4bb4692831b7790e4cd90e62",
+    "ui": "xiaoyi-v3",
+    "revision": "2026.11.11.4"
+  },
+  "behavior": [
+    "Overview stays mounted/subscribed offscreen; inert with no active composer, detail, or status ownership",
+    "Primary desktop left swipe opens; right swipe returns, preserving DOM and scroll position",
+    "Existing notification/lock right-swipe entry and inverse return remain",
+    "Home capsule has one border-box width and no nested CSS zoom"
+  ],
+  "checks": {
+    "build": {
+      "command": "npx vite build --config runs/widgets-modern-20261111/vite.ui.config.ts --outDir runs/ui-builds/resident-overview-final-20261111",
+      "result": "pass",
+      "warning": "Existing chunks over 500 kB; UI-only candidate depends on installed static assets"
+    },
+    "typecheck": {
+      "command": "npx tsc --noEmit",
+      "result": "pass",
+      "scope": "After main integration; before final gesture-origin refinement. Final build/browser checks cover later refinement."
+    },
+    "unit": {
+      "command": "npx vitest run tests/uiVariants.test.ts tests/inlineCommand.test.ts tests/launcherWorkspaceGesture.test.ts",
+      "passed": 21
+    },
+    "browserNavigation": {
+      "checks": [
+        "overview mounted while desktop is active, inert/offscreen",
+        "left desktop swipe enters resident overview",
+        "right returns home; same overview DOM/reading position retained",
+        "other app pages remain accessible through page controls",
+        "capsule centered with equal insets and no nested zoom",
+        "in-place typing remains contained above keyboard",
+        "actual touch left/right swipes passed",
+        "existing notification-right entry and reverse return preserved"
+      ],
+      "errors": [],
+      "geometry": {
+        "left": 13.300000190734863,
+        "right": 13.300005912780762,
+        "width": 315.3999938964844,
+        "phoneWidth": 342,
+        "zoom": "1"
+      },
+      "result": "pass"
+    },
+    "geometry": {
+      "engine": "Chrome 157 via Puppeteer",
+      "passed": 16,
+      "errors": [],
+      "largeText": "Xiaoyi actual settings switch plus OS maximum font preference",
+      "matrix": [
+        {
+          "width": 320,
+          "largeTextAndOsMax": false,
+          "surface": "desktop",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": false,
+          "surface": "desktop",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": false,
+          "surface": "overview",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 1.1444091796875e-05
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": false,
+          "surface": "overview",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 1.1444091796875e-05
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": true,
+          "surface": "desktop",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": true,
+          "surface": "desktop",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": true,
+          "surface": "overview",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 1.1444091796875e-05
+        },
+        {
+          "width": 320,
+          "largeTextAndOsMax": true,
+          "surface": "overview",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 1.1444091796875e-05
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": false,
+          "surface": "desktop",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 0
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": false,
+          "surface": "desktop",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 0
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": false,
+          "surface": "overview",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": false,
+          "surface": "overview",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": true,
+          "surface": "desktop",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 0
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": true,
+          "surface": "desktop",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 0
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": true,
+          "surface": "overview",
+          "mode": "idle",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        },
+        {
+          "width": 360,
+          "largeTextAndOsMax": true,
+          "surface": "overview",
+          "mode": "typing",
+          "inBounds": true,
+          "micContained": true,
+          "formWithinHost": true,
+          "marginDifference": 9.5367431640625e-06
+        }
+      ]
+    },
+    "transport": {
+      "mode": "isolated synthetic parent transport; no server/model/actions invoked",
+      "checks": [
+        "one in-place submission",
+        "empty visible-notification context on desktop",
+        "exact queued-turn feedback",
+        "follow-up retains parent turn",
+        "no chat navigation",
+        "explicit proposal opens existing detail"
+      ],
+      "result": "pass"
+    }
+  },
+  "deployedEntrypoints": {
+    "studio.html": "0d1daf823270d4d575ea2ada40f807b6c5e44e0945e8650528da837507e3ad2d",
+    "mobile.html": "09cb90fcae16604e639661f6c8214800854b3b0d78511855d1fff5607ee1a65f"
+  },
+  "artifacts": {
+    "n2a/runs/resident-overview-20261111/build-final.log": {
+      "sha256": "8218f022c6235eae0e285ef06b9ebe7ffe0422e2de9dd1a40c78ba4e7fdd3373",
+      "bytes": 41199,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/typecheck.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/tests.log": {
+      "sha256": "d00404c61e90b8d64437715d4b07c88730abfad424f77b5fee395f8e7b3c92b7",
+      "bytes": 389,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/check.mjs": {
+      "sha256": "a5570a39886520a6adf902192c34c53b8964afea94909521263679a8f0228b5a",
+      "bytes": 5051,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/verification.json": {
+      "sha256": "ba63f71ce99543c25cf96b2dedfc4b65c028a37e6b4f1290249daffb021f947e",
+      "bytes": 695,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/capsule-audit.mjs": {
+      "sha256": "05d31eb1e53f05c72bc81403fafc602b348990274382708dc0288d4c22dc7c79",
+      "bytes": 5650,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/capsule-audit.json": {
+      "sha256": "12d504553c3f371ba2ceded5d4edbf3138d30769f7f7b399709c01d784088114",
+      "bytes": 64726,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/capsule-audit-summary.json": {
+      "sha256": "a117562651a60b9fb1c5fd21436b69e2dffd407624cedb9295bf55f0c15270cb",
+      "bytes": 825,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/transport.mjs": {
+      "sha256": "a674bfbc8ac72849f2bd586d41d84958693908b885e24946754b3962adbb5734",
+      "bytes": 4577,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/home.png": {
+      "sha256": "40ef33ae88ee416df2ada76b2a64353706dd421279ff1c3b7d741079f6adb22e",
+      "bytes": 1439364,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/overview.png": {
+      "sha256": "cec1b8c83dc946f45de14c4a6a0db3e3a933197498db61cdea59000499657921",
+      "bytes": 1257185,
+      "storage": "ignored local evidence"
+    },
+    "n2a/runs/resident-overview-20261111/typing.png": {
+      "sha256": "16fd54b3c50a5f8d6a87a785b10efd286b18b9db09521c9948d424d1e002f8d2",
+      "bytes": 904588,
+      "storage": "ignored local evidence"
+    }
+  },
+  "sharedPreview": {
+    "path": "planning/2026-11-11/evidence/resident-overview-preview.jpg",
+    "sha256": "792dcf1fc8c07d21d7b1f6a8f9cdda8771b3c4c45f7c4adfd0f7582ec6560f2d"
+  },
+  "rollback": {
+    "previousEntrypoints": "n2a/runs/ui-backups/pre-resident-overview-20261111",
+    "candidate": "n2a/runs/ui-builds/resident-overview-final-20261111",
+    "procedure": "Restore saved studio/mobile/infra HTML entrypoints atomically; all prior hashed assets retained"
+  },
+  "limitations": [
+    "Chromium browser evidence; original user IAB/WebView overflow root cause was not reproduced",
+    "No native device, real voice recognition or live-model execution in this UI change",
+    "Reading DOM/position are volatile; refresh is a separate lifecycle",
+    "UI-only candidate relies on installed static baseline and is not a standalone distribution",
+    "No backend/service/model restart; no remote push; historical notification layout unchanged"
+  ]
+}

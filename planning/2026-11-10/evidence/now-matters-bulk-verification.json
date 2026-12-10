@@ -1,0 +1,205 @@
+{
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.10.5",
+  "scope": "Read-only reference browser audit only. No live Agent, external operation or device test.",
+  "coverage": {
+    "configuredTaskPackages": 8,
+    "referenceTasks": 4,
+    "referenceStages": 44,
+    "pageStateRecords": 79,
+    "stageRecords": 44,
+    "representativeSurfaces": [
+      "lock",
+      "notifications",
+      "overview",
+      "chat"
+    ],
+    "additional": [
+      "English labels",
+      "large text",
+      "expanded individual decisions"
+    ]
+  },
+  "failures": [],
+  "pageErrors": [],
+  "verified": [
+    "Folded Now contains no per-item QuickAllow",
+    "Exactly one Allow all when pending proposals exist",
+    "No Allow all when no proposals exist",
+    "Read-only bulk control is disabled",
+    "Rows disclose individual editable decisions when opened",
+    "Notification rows retain separate QuickAllow controls",
+    "No nested button elements or measured horizontal overflow in target surfaces",
+    "Matter title and Draft reply body are separate; action icons remain visible",
+    "Mail matter title includes the original first sentence and visibly retains 明天下午三点 in normal, large-text and English-label screenshots"
+  ],
+  "limits": [
+    "Eight task packages share the renderer; only four have deterministic replay files",
+    "English mode translates UI labels but leaves fixture message content unchanged",
+    "Complex or hidden actions, batch race/partial failure and actual execution must be verified by the separate synthetic bridge suite"
+  ],
+  "sampleTitles": {
+    "meeting-task-notifications": [
+      "项目组 · 明天下午会议资料 · 明天下午三点召开项目会议。",
+      "张伟 · 明天下午三点开会，请回复是否参加"
+    ],
+    "luma-day-task-notifications": [
+      "Maya · Atlas 演示"
+    ],
+    "luma-world-task-notifications": [
+      "Atlas 项目组 · Atlas 演示",
+      "妈妈 · 今晚七点能到家吃饭吗？"
+    ]
+  },
+  "artifacts": {
+    "pages.json": "6dc5894e889136211a2ab242c09ebd3b1a46f2e0a637b0375374c39b46c04d85",
+    "source-coverage.json": "0f08e2635827415a9623b87a60de50057346dc8eeca2dd5ce2f839dc71888d3c"
+  },
+  "recordKeys": [
+    "meeting-task-stage-0-notifications",
+    "meeting-task-stage-1-notifications",
+    "meeting-task-stage-2-notifications",
+    "meeting-task-stage-3-notifications",
+    "meeting-task-stage-4-notifications",
+    "meeting-task-lock",
+    "meeting-task-lock-large",
+    "meeting-task-notifications",
+    "meeting-task-notifications-large",
+    "meeting-task-overview",
+    "meeting-task-chat",
+    "meeting-task-notifications-en",
+    "meeting-task-notifications-en-large",
+    "meeting-task-expanded",
+    "japan-flight-hotel-task-stage-0-notifications",
+    "japan-flight-hotel-task-stage-1-notifications",
+    "japan-flight-hotel-task-stage-2-notifications",
+    "japan-flight-hotel-task-stage-3-notifications",
+    "japan-flight-hotel-task-stage-4-notifications",
+    "japan-flight-hotel-task-stage-5-notifications",
+    "japan-flight-hotel-task-stage-6-notifications",
+    "japan-flight-hotel-task-stage-7-notifications",
+    "japan-flight-hotel-task-stage-8-notifications",
+    "japan-flight-hotel-task-stage-9-notifications",
+    "japan-flight-hotel-task-stage-10-notifications",
+    "japan-flight-hotel-task-lock",
+    "japan-flight-hotel-task-lock-large",
+    "japan-flight-hotel-task-notifications",
+    "japan-flight-hotel-task-notifications-large",
+    "japan-flight-hotel-task-overview",
+    "japan-flight-hotel-task-chat",
+    "japan-flight-hotel-task-notifications-en",
+    "japan-flight-hotel-task-notifications-en-large",
+    "luma-day-task-stage-0-notifications",
+    "luma-day-task-stage-1-notifications",
+    "luma-day-task-stage-2-notifications",
+    "luma-day-task-stage-3-notifications",
+    "luma-day-task-stage-4-notifications",
+    "luma-day-task-stage-5-notifications",
+    "luma-day-task-stage-6-notifications",
+    "luma-day-task-stage-7-notifications",
+    "luma-day-task-stage-8-notifications",
+    "luma-day-task-stage-9-notifications",
+    "luma-day-task-stage-10-notifications",
+    "luma-day-task-stage-11-notifications",
+    "luma-day-task-stage-12-notifications",
+    "luma-day-task-lock",
+    "luma-day-task-lock-large",
+    "luma-day-task-notifications",
+    "luma-day-task-notifications-large",
+    "luma-day-task-overview",
+    "luma-day-task-chat",
+    "luma-day-task-notifications-en",
+    "luma-day-task-notifications-en-large",
+    "luma-day-task-expanded",
+    "luma-world-task-stage-0-notifications",
+    "luma-world-task-stage-1-notifications",
+    "luma-world-task-stage-2-notifications",
+    "luma-world-task-stage-3-notifications",
+    "luma-world-task-stage-4-notifications",
+    "luma-world-task-stage-5-notifications",
+    "luma-world-task-stage-6-notifications",
+    "luma-world-task-stage-7-notifications",
+    "luma-world-task-stage-8-notifications",
+    "luma-world-task-stage-9-notifications",
+    "luma-world-task-stage-10-notifications",
+    "luma-world-task-stage-11-notifications",
+    "luma-world-task-stage-12-notifications",
+    "luma-world-task-stage-13-notifications",
+    "luma-world-task-stage-14-notifications",
+    "luma-world-task-lock",
+    "luma-world-task-lock-large",
+    "luma-world-task-notifications",
+    "luma-world-task-notifications-large",
+    "luma-world-task-overview",
+    "luma-world-task-chat",
+    "luma-world-task-notifications-en",
+    "luma-world-task-notifications-en-large",
+    "luma-world-task-expanded"
+  ],
+  "candidate": "r2",
+  "deployment": {
+    "baseline": "fefca7325fa2ae4950329ee357e9506f0b143cb7",
+    "ui": "xiaoyi-v3",
+    "revision": "2026.11.10.5",
+    "candidate": "runs/ui-builds/now-bulk-20261110-r2",
+    "backup": "runs/ui-backups/pre-now-bulk-20261110",
+    "before": {
+      "studio.html": "9a338e7de9fa849d1f040a16913dd0724a7a2964edceaf393537b6f40cd88d7e",
+      "mobile.html": "4074b40efa9876184200f554cebbe009e2886582e6696c5e670c61d40eaa1c89"
+    },
+    "after": {
+      "studio.html": "a31233db99fd9a14976231bb20d1fe8654756cdb8cad6d39f1c5ab2013a25800",
+      "mobile.html": "00016f7a4121815edb2e1160755134285da1216d11e234ab7a442d18ff0c0255"
+    }
+  },
+  "tests": {
+    "frontend": 38,
+    "bulkBrowser": 14,
+    "existingDirectApprovalBrowser": 10,
+    "build": "passed"
+  },
+  "batchChecks": {
+    "checks": [
+      "two short visible proposals execute from the single header control; no per-row Allow",
+      "row click expands without executing; individual approval remains available",
+      "more than three items first disclose all four and issue no approval",
+      "multi-action proposal first expands all actions without approval",
+      "needsReview expands and disables the bulk action",
+      "unselected options cannot be bulk-approved",
+      "returned failed status stops before the second action and reports partial completion",
+      "second proposal version update stops after the first receipt",
+      "newly arrived proposal is not silently included in the frozen batch",
+      "unknown transport outcome stops the sequence without replay",
+      "repeated header clicks do not duplicate the sequence",
+      "notification-level Allow still approves only that proposal",
+      "read-only replay disables header execution",
+      "bulk submits the exact edited draft in the same versioned approval"
+    ],
+    "pageErrors": [],
+    "scope": "Deterministic browser bridge only; no real Agent or external execution."
+  },
+  "directChecks": {
+    "checks": [
+      "reference stage deep link shows actual recipients and outgoing text",
+      "read-only replay does not execute Allow",
+      "lock, notifications and overview keep a 50 px capsule in idle/typing, 48 px target, 36 px visible circle",
+      "Now keeps complete matter context and exact drafts in compact rows",
+      "conversation uses the same actual outgoing draft",
+      "Allow sends the visible proposal ID and exact version, not the notification",
+      "edited draft is visible before Allow and the same edit is submitted",
+      "multiple actions open their full scope without making an approval request",
+      "long draft expands before batch approval, with no hidden single Allow",
+      "large text wraps without horizontal clipping; reduced-transparency screenshot captured"
+    ],
+    "pageErrors": [],
+    "scope": "Deterministic browser bridge and reference replay. No real Agent or business operation."
+  },
+  "sourceHashes": {
+    "n2a/studio/ui/xiaoyi-v3/nowPresentation.ts": "dcfbd96f66f190ac811f35361266020eeab0cf351b214d54a75080bfaceb8f69",
+    "n2a/studio/ui/xiaoyi-v3/approvalBatch.ts": "6f6c765069494e6b2f152634ec479ba7e430bf102d7570f3098ecdd5e41b2581",
+    "n2a/studio/ui/xiaoyi-v3/Notifications.tsx": "e6dab9b14514bf803f38d23f0a5e483deacb305ff354e51c711df6041dac6188",
+    "n2a/studio/ui/xiaoyi-v3/Approval.tsx": "87d3a11fa6aa04cf34584c7fb4cd13c5154839bf4c083a3a0a6418aa250f4a8e",
+    "n2a/studio/ui/xiaoyi-v3/style.css": "9e1fd29959557c45281384fed4235cfa52f5ae115a57723a00434fd1bf6b1047"
+  },
+  "imageSha256": "86b398fe5f61e71fe8e1eec6dcfbc5a3058f9817143be38fc7f9e964ce2e4d57"
+}

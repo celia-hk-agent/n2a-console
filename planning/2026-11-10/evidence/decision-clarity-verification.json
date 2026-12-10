@@ -1,0 +1,67 @@
+{
+  "checks": [
+    "reference stage deep link shows actual recipients and outgoing text",
+    "read-only replay does not execute Allow",
+    "lock, notifications and overview keep a 50 px capsule in idle/typing, 48 px target, 36 px visible circle",
+    "Now two-item summary removes excess vertical padding without hiding the draft",
+    "conversation uses the same actual outgoing draft",
+    "Allow sends the visible proposal ID and exact version, not the notification",
+    "edited draft is visible before Allow and the same edit is submitted",
+    "multiple actions open their full scope without making an approval request",
+    "truncated long draft has Review, never direct Allow",
+    "large text wraps without horizontal clipping; reduced-transparency screenshot captured"
+  ],
+  "pageErrors": [],
+  "scope": "Deterministic browser bridge and reference replay. No real Agent or business operation.",
+  "baseline": "e22dc39009b54d08a024176ef20faafbd2642220",
+  "ui": {
+    "id": "xiaoyi-v3",
+    "revision": "2026.11.10.1"
+  },
+  "automated": {
+    "vitest": 35,
+    "decisionBrowser": 10,
+    "inlineBrowser": 14,
+    "build": "passed",
+    "fullTypecheck": "incomplete: default heap exhausted; enlarged-heap attempt stopped for resource pressure"
+  },
+  "commands": [
+    "npx vitest run tests/decisionPresentation.test.ts tests/uiVariants.test.ts tests/celiaV2.test.ts tests/inlineCommand.test.ts",
+    "node scripts/dev/verify_decision_clarity.mjs",
+    "node scripts/dev/verify_inline_commands.mjs",
+    "npx vite build --config vite.n2a.config.ts --outDir runs/ui-builds/decision-clarity-20261110-r2"
+  ],
+  "limits": [
+    "No new live model or real external execution validation",
+    "Inline regression ran before the final density-only pass; final browser verifies compact typing and surface continuity",
+    "Earlier typecheck failures and browser test-script/timeout logs preserved locally"
+  ],
+  "deployment": {
+    "baseline": "e22dc39009b54d08a024176ef20faafbd2642220",
+    "backup": "runs/ui-backups/pre-decision-clarity-20261110",
+    "before": {
+      "studio.html": "318d501a04795f521a35ca022632a1e01906f9f946e27938bf8bb1faad1e703f",
+      "mobile.html": "f6df71fb3074db1fd416d0405aa352b0d35f56247fc3d4531d346f69ea23998c",
+      "infra.html": "cd1afb2d6d806808241b7e41fffc3eebc6ad4d6ab623550c157a5ff86061d614",
+      "runtime.html": "2be60d0d72060a0a310969db9d636ac1e648d1d38a72cdcff869b78f9fd39da3"
+    },
+    "candidate": "runs/ui-builds/decision-clarity-20261110-r2",
+    "after": {
+      "studio.html": "a3eddebec096f26526229ae47a27973039c04c10008e189665f6abed101ffbbc",
+      "mobile.html": "0532918ba15315cf8485bec320ee31d37e6dd3f4a57188ee84c13175aa2f4d13",
+      "infra.html": "96526dfad60051dad6b1be133ae9ad7800e2e4d61323b80a272268668ee2e2f1",
+      "runtime.html": "2be60d0d72060a0a310969db9d636ac1e648d1d38a72cdcff869b78f9fd39da3"
+    }
+  },
+  "implementationHashes": {
+    "studio/ui/xiaoyi-v3/decisionPresentation.ts": "0b31d984d2adabae1b8788bf3d8e3a1ac6d23c9bba5ef45752e7cfef6498966a",
+    "studio/ui/xiaoyi-v3/Approval.tsx": "7e09efd678ee30da00244bfdbdc55199d41a9d6d8df3f0ccca70d5c4454751a1",
+    "studio/ui/xiaoyi-v3/Notifications.tsx": "1f12b060bb514a668a788d8c1d23519c3344ecd9e1a1f6af8b4f4170dabfbe1b",
+    "studio/ui/xiaoyi-v3/InlineComposer.tsx": "b24c3ee0cdf43d0780e21ed445e0c47aef5a6409b52ea3261fc4383710938bce",
+    "studio/ui/xiaoyi-v3/style.css": "65e7a74411dfcc63a17fd6e6360fd2ecd579200dccc95a26e12ce9838a531765",
+    "studio/ui/xiaoyi-v3/res/decision.ts": "e0094a25acc77497efeccc16c1fd796e2f50faa97d6e1280092a9efc98cbc337",
+    "studio/ui/Review.tsx": "07fb1d68d29c8a6d541bffd1b99c22e3f6dedc9230b608cfe78cb61153d2df7c",
+    "scripts/dev/verify_decision_clarity.mjs": "b96778fa94836efc57cbad086dd5a05c05fb5dffd0de66991758827fc22ab7bc",
+    "scripts/dev/verify_inline_commands.mjs": "2cbf8f635aa891ec3f92a53de2d555af49b23dcf08bfdbad70650aafd5fde737"
+  }
+}

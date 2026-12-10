@@ -1,0 +1,76 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "os": {
+    "locked": false
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_owner",
+        "name": "程以南"
+      },
+      "contacts": [
+        {
+          "wxid": "wxid_0",
+          "name": "顾宁"
+        }
+      ],
+      "chats": [
+        {
+          "id": "wxid_0",
+          "messages": []
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "程以南",
+        "address": "owner@example.invalid"
+      },
+      "messages": []
+    },
+    "calendar": {
+      "events": [
+        {
+          "id": "dinner",
+          "title": "和顾宁晚餐",
+          "startAt": "2026-11-20T19:30:00+08:00",
+          "endAt": "2026-11-20T20:30:00+08:00",
+          "description": "商场三楼；已有日历，不代表餐厅已订位。"
+        }
+      ]
+    },
+    "feishu": {
+      "user": {
+        "id": "fs_owner",
+        "name": "程以南"
+      },
+      "chats": [
+        {
+          "id": "work-team",
+          "title": "工作协作",
+          "type": "group",
+          "members": [
+            {
+              "id": "fs_owner",
+              "name": "程以南"
+            },
+            {
+              "id": "colleague",
+              "name": "同事"
+            }
+          ],
+          "unread": 0,
+          "messages": []
+        }
+      ]
+    },
+    "sms": {
+      "conversations": [],
+      "messagesByConversationId": {}
+    }
+  },
+  "observations": []
+}

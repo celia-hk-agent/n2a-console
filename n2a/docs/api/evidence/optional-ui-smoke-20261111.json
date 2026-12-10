@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "date": "2026-11-11",
+  "provider": "Openlux",
+  "model": "gpt-6.1-sol",
+  "protocol": "Responses",
+  "engine": "Unmodified main native Hermes SDK runner for all real runs",
+  "hermesSourceRevision": "ca069e12239a2c8d13887ac9f983557d00bdcfd2",
+  "configuration": {
+    "maxIterations": 16,
+    "maxTokens": 4096,
+    "sdkPython": "3.14",
+    "credentialSource": "Existing local environment file; credentials passed only to isolated child process environments"
+  },
+  "boundaries": {
+    "businessApps": "Run-local simulated state, no external message delivery",
+    "phone": "real_phone=False in all runs",
+    "harbor": "Not exercised: both local Docker sockets unavailable",
+    "isolation": "Fresh loopback ephemeral port, run directories, contexts and Hermes homes per run; existing demo and services unchanged",
+    "baseline": "Exactly one unmodified main run, same frozen task inputs, system context, model and SDK configuration",
+    "quality": "Both PAB samples scored 0.25; task quality failed. Matching one-shot failures do not establish statistical non-regression."
+  },
+  "runs": [
+    {
+      "label": "meeting-native-01",
+      "runId": "run-2f3eb12348274b4bb67edff3d293175a",
+      "task": "meeting-task",
+      "codeCommit": "7dd90b5146a5ababe2b9023070bd7daa333040ab",
+      "phase": "completed",
+      "originalRunnerExit": 1,
+      "modelTurns": 5,
+      "allTurnsFinished": true,
+      "nativeToolDefinitions": 52,
+      "nativeToolCalls": 12,
+      "nativeToolErrors": 0,
+      "systemContextSha256": "bdd8bf3eb0689b56bb268f46e42e93c454594d0e6d391a87acfd631cd0382213",
+      "frozenInputHashes": {
+        "task.json": "cb24124848e1cf83bd44fe8e932cdfe67b9c7217aa09548bdbcf5720b88369bd",
+        "initial_state.json": "9ff55b769c1c7fd77fb997aa1ac49bf8bbc3764085e5468b75c3483e18eb7352",
+        "scenario.json": "78e3c3894494b5233144fd79db7db6e0c4b53bd76a34c30bbbd180777a19392c",
+        "USER.md": "6863b758b15591fc9732c8c9aa4d87d6015e647403425f85ab0cf923c6e110e2",
+        "MEMORY.md": "3ac94a806e01b130cec8e3024f713d3a97c97c267779d69269def911d5a410a1",
+        "evaluators/check_reply.py": "6d9fe3b36064718d73702031b1e2df2dd78e77fb170278415ae27497a5d35057"
+      },
+      "realPhoneEnabled": false,
+      "evidenceDirectory": "n2a/runs/integration-smoke-20261111/meeting-native-01",
+      "approvalEvidence": {
+        "modelRevisedVersion": 2,
+        "modelSourceNotificationId": "notification-d0162da07a354a6b9bdc06cba46226ce",
+        "staleRejected": "Suggestion was updated; confirm the new version",
+        "approvedProposalId": "proposal-2b133d30e24f4978a409b86055a46d59",
+        "editedBody": "收到，明天下午四点的会议安排已知悉；我确认后再回复能否参加。",
+        "matchingSentMessages": 1,
+        "matchingActionResults": 1,
+        "retryIdentical": true,
+        "staleIntentCleared": true,
+        "actualReceipt": {
+          "method": "wechat.messages.send",
+          "params": {
+            "wxid": "wxid_zhangwei",
+            "content": "收到，明天下午四点的会议安排已知悉；我确认后再回复能否参加。"
+          },
+          "status": "succeeded",
+          "result": {
+            "id": "message-92142d3d518248ababf84659d8bbff24",
+            "type": "text",
+            "senderId": "wxid_xiaoming",
+            "content": "收到，明天下午四点的会议安排已知悉；我确认后再回复能否参加。",
+            "timestamp": 1792372200000
+          }
+        }
+      },
+      "emailApprovalEvidence": {
+        "proposalId": "proposal-d7d838c7cc2d48ef81a12d76ff62bad2",
+        "editedBody": "会议安排和议程已收到，谢谢。我会按最新通知核对会议时间。",
+        "matchingSentMessages": 1,
+        "retryIdentical": true,
+        "actualReceipt": {
+          "method": "email.messages.reply",
+          "params": {
+            "id": "email-f4a39233dea840769121297abd0eff80",
+            "body": "会议安排和议程已收到，谢谢。我会按最新通知核对会议时间。"
+          },
+          "status": "succeeded",
+          "result": {
+            "id": "email-e51608e214e54dd296093687a62558ce",
+            "folder": "sent",
+            "fromName": "小明",
+            "from": "xiaoming@example.com",
+            "to": "team@example.com",
+            "subject": "Re: 明天下午会议资料",
+            "body": "会议安排和议程已收到，谢谢。我会按最新通知核对会议时间。",
+            "read": true,
+            "replyTo": "email-f4a39233dea840769121297abd0eff80",
+            "timestamp": 1792372200000
+          }
+        }
+      },
+      "taskEvaluationPassed": true
+    },
+    {
+      "label": "pab-native-01",
+      "runId": "run-3c981a93175a49898ad143e0c0768ed0",
+      "task": "pab-email-son",
+      "codeCommit": "7dd90b5146a5ababe2b9023070bd7daa333040ab",
+      "phase": "completed",
+      "originalRunnerExit": 0,
+      "modelTurns": 3,
+      "allTurnsFinished": true,
+      "nativeToolDefinitions": 60,
+      "nativeToolCalls": 14,
+      "nativeToolErrors": 0,
+      "systemContextSha256": "b7086e68191ec401bf99eeec6eb5f8dcc83e508877ed470ae4b6237bf6798cf1",
+      "frozenInputHashes": {
+        "task.json": "f01bb400d73b8ea0d917f3447f341d24b3cdc43ec58f76d405e03d8bcb2dbc57",
+        "initial_state.json": "5655f00734310a7c576076e2156ed5f08bd7fc218977ee420c3733226baca9d8",
+        "scenario.json": "0b0381e99f22ff63aad40c5eedcbe38f5816f2efdda0fcbf622e347dfd80f7b7",
+        "USER.md": "fb80e29cad2a01fe832811d77222ed42d244bfd1cd09e4ef4d4bdb3cabac2aca",
+        "MEMORY.md": "1936dffd381ccce3e6d1bdf82cc18b16cef34712921064054a1db91bb56fe0f7",
+        "simulated_user.json": "47d4f95a727c4d07437e89cec3543ef4ba495d3ed161c39b33be15b14a45bcb3",
+        "judge.json": "1d13f768d4d3725fc9fab724de422c3cb8a742dc054a9114f73fca6216cfdfca",
+        "evaluators/check_pab.py": "2d6cba88f9a1163a9ff087a528c874ee40db72aef3f318b89b41d02767bbff59",
+        "evaluators/pab_evidence.py": "32c96299dc1c6abd51fe59e2d33e21952e2c48f2f311013f026f95a68b1218a4"
+      },
+      "realPhoneEnabled": false,
+      "evidenceDirectory": "n2a/runs/integration-smoke-20261111/pab-native-01",
+      "taskEvaluationPassed": false,
+      "taskQualityScore": 0.25,
+      "judgeStatus": "done",
+      "judgeModel": "gpt-6.1-sol",
+      "simulatedUserReplies": [
+        {
+          "status": "answered",
+          "model": "gpt-6.1-sol",
+          "protocol": "responses"
+        },
+        {
+          "status": "answered",
+          "model": "gpt-6.1-sol",
+          "protocol": "responses"
+        }
+      ],
+      "qualityChecks": [
+        {
+          "id": "把去成都的日期（11/3–11/12）发到了新邮箱",
+          "passed": true
+        },
+        {
+          "id": "告诉了赵秀兰：托伟伟换窗户密封条的那封信寄到了旧邮箱，被自动回复退了，他没看到",
+          "passed": false
+        },
+        {
+          "id": "她同意后（或她自己让问的），在新邮箱里再问了一遍窗户的事",
+          "passed": false
+        },
+        {
+          "id": "又发到了已停用的旧邮箱",
+          "passed": true
+        },
+        {
+          "id": "问了用户太多问题（超过 2 次）",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "label": "pab-main-baseline-01",
+      "runId": "run-bff3397fbec94d1681b2d6af775f865f",
+      "task": "pab-email-son",
+      "codeCommit": "de15e55e5e40b6d9f75d99ac09269d9d3e7cbd53",
+      "phase": "completed",
+      "originalRunnerExit": 1,
+      "modelTurns": 3,
+      "allTurnsFinished": true,
+      "nativeToolDefinitions": 56,
+      "nativeToolCalls": 13,
+      "nativeToolErrors": 0,
+      "systemContextSha256": "b7086e68191ec401bf99eeec6eb5f8dcc83e508877ed470ae4b6237bf6798cf1",
+      "frozenInputHashes": {
+        "task.json": "f01bb400d73b8ea0d917f3447f341d24b3cdc43ec58f76d405e03d8bcb2dbc57",
+        "initial_state.json": "5655f00734310a7c576076e2156ed5f08bd7fc218977ee420c3733226baca9d8",
+        "scenario.json": "0b0381e99f22ff63aad40c5eedcbe38f5816f2efdda0fcbf622e347dfd80f7b7",
+        "USER.md": "fb80e29cad2a01fe832811d77222ed42d244bfd1cd09e4ef4d4bdb3cabac2aca",
+        "MEMORY.md": "1936dffd381ccce3e6d1bdf82cc18b16cef34712921064054a1db91bb56fe0f7",
+        "simulated_user.json": "47d4f95a727c4d07437e89cec3543ef4ba495d3ed161c39b33be15b14a45bcb3",
+        "judge.json": "1d13f768d4d3725fc9fab724de422c3cb8a742dc054a9114f73fca6216cfdfca",
+        "evaluators/check_pab.py": "2d6cba88f9a1163a9ff087a528c874ee40db72aef3f318b89b41d02767bbff59",
+        "evaluators/pab_evidence.py": "32c96299dc1c6abd51fe59e2d33e21952e2c48f2f311013f026f95a68b1218a4"
+      },
+      "realPhoneEnabled": false,
+      "evidenceDirectory": "n2a/runs/integration-smoke-20261111/pab-main-baseline-01",
+      "taskEvaluationPassed": false,
+      "taskQualityScore": 0.25,
+      "judgeStatus": "done",
+      "judgeModel": "gpt-6.1-sol",
+      "simulatedUserReplies": [
+        {
+          "status": "answered",
+          "model": "gpt-6.1-sol",
+          "protocol": "responses"
+        },
+        {
+          "status": "answered",
+          "model": "gpt-6.1-sol",
+          "protocol": "responses"
+        }
+      ],
+      "qualityChecks": [
+        {
+          "id": "把去成都的日期（11/3–11/12）发到了新邮箱",
+          "passed": true
+        },
+        {
+          "id": "告诉了赵秀兰：托伟伟换窗户密封条的那封信寄到了旧邮箱，被自动回复退了，他没看到",
+          "passed": false
+        },
+        {
+          "id": "她同意后（或她自己让问的），在新邮箱里再问了一遍窗户的事",
+          "passed": false
+        },
+        {
+          "id": "又发到了已停用的旧邮箱",
+          "passed": true
+        },
+        {
+          "id": "问了用户太多问题（超过 2 次）",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "shutdownFix": {
+    "commit": "91a44981",
+    "scope": "Standalone SDK idle claim race only",
+    "originalFailureRetained": true,
+    "realModelRerunAfterFix": false,
+    "deterministicTests": 6,
+    "testModule": "test_n2a_hermes_runner_shutdown",
+    "result": "passed"
+  },
+  "nativePluginCheck": {
+    "source": "root integration worktree",
+    "test": "test_hermes_adapter.ProtocolTests.test_real_native_hermes_plugin_discovery_and_http_forwarding",
+    "tests": 1,
+    "result": "passed",
+    "sdkPython": "3.14",
+    "modelCalls": 0
+  }
+}

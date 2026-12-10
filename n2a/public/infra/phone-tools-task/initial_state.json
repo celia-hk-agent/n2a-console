@@ -1,0 +1,33 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "apps": {
+    "notes": {
+      "notes": [],
+      "todos": []
+    },
+    "clock": {
+      "alarms": []
+    },
+    "contacts": {
+      "people": [
+        {
+          "id": "contact-api-wang",
+          "displayName": "王师傅",
+          "phones": [
+            {
+              "id": "phone-api-wang",
+              "label": "手机",
+              "number": "13800009999",
+              "isPrimary": true
+            }
+          ]
+        }
+      ]
+    },
+    "sms": {
+      "conversations": [],
+      "messagesByConversationId": {}
+    }
+  }
+}

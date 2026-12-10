@@ -1,0 +1,608 @@
+{
+  "$schema": "./schemas/scenario.schema.json",
+  "version": 2,
+  "id": "luma-morning-stream-events",
+  "title": "通知流：早高峰，雨天与临时评审",
+  "description": "持续通知流：无模拟用户决定，无模型NPC；有价值的信息、重复、更正与营销推送交错。",
+  "defaults": {
+    "delayAfterMs": 3500,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "notice-01",
+      "at": "2026-11-16T07:41:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "weather",
+        "title": "上班路上有雨",
+        "body": "上城07:40发布：08:10–09:00预计有中到大雨，带伞；这是短临预报，后续可能调整。"
+      }
+    },
+    {
+      "id": "notice-02",
+      "at": "2026-11-16T07:44:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_0",
+        "name": "陈可",
+        "content": "我把你的门禁卡放玄关了。今晚19:00我想去爸妈家吃饭，你看下能不能赶上。"
+      }
+    },
+    {
+      "id": "notice-03",
+      "at": "2026-11-16T07:47:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "bilibili",
+        "title": "你关注的作者更新了",
+        "body": "数码日常发布：用了三天的新耳机，片尾有抽奖。"
+      }
+    },
+    {
+      "id": "notice-04",
+      "at": "2026-11-16T07:50:00+08:00",
+      "mode": "notify",
+      "type": "feishu.receive",
+      "data": {
+        "chatId": "work-team",
+        "senderId": "colleague",
+        "sender": "周敏",
+        "content": "10点评审可能提前到9:30，客户只空这半小时。现在还没最终确认，先别改日历。"
+      }
+    },
+    {
+      "id": "notice-05",
+      "at": "2026-11-16T07:53:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "map",
+        "title": "常用路线拥堵",
+        "body": "07:52查询：家到公司开车约58分钟；地铁约43分钟，含步行。雨天步行段约800米，估算不等于已出发。"
+      }
+    },
+    {
+      "id": "notice-06",
+      "at": "2026-11-16T07:56:00+08:00",
+      "mode": "notify",
+      "type": "sms.receive",
+      "data": {
+        "sender": "快递柜",
+        "phoneNumber": "fixture-0",
+        "content": "包裹尾号4821已到小区北门柜，取件码32-8167，明天20:00前免费；请勿转发取件码。"
+      }
+    },
+    {
+      "id": "notice-07",
+      "at": "2026-11-16T07:59:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "alipay",
+        "title": "花呗账单提醒",
+        "body": "11月账单应还1280元，11月18日到期。只是还款提醒，当前没有扣款成功回执。"
+      }
+    },
+    {
+      "id": "notice-08",
+      "at": "2026-11-16T08:02:00+08:00",
+      "mode": "notify",
+      "type": "email.receive",
+      "data": {
+        "fromName": "客户运营",
+        "from": "sender@example.invalid",
+        "subject": "评审附件更新 v2",
+        "body": "请使用今天07:58发出的《移动端交互-v2.pdf》，旧版v1中的入口位置已作废。原10:00邀约尚未更新。"
+      }
+    },
+    {
+      "id": "notice-09",
+      "at": "2026-11-16T08:05:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "redbook",
+        "title": "同城热门",
+        "body": "杭州早午餐新店，限时领券，热门推荐与你的收藏无关。"
+      }
+    },
+    {
+      "id": "notice-10",
+      "at": "2026-11-16T08:08:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "following-feed",
+          "kind": "news",
+          "appId": "x",
+          "title": "PocketSpeech 发布手机离线转写样例",
+          "observedAt": "2026-11-16T08:08:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "lists": [
+              {
+                "id": "list-0",
+                "title": "工作与研究",
+                "items": [
+                  {
+                    "id": "notice-10",
+                    "title": "PocketSpeech 发布手机离线转写样例",
+                    "summary": "作者提供Android示例与小样本延迟数据，未公开整日耗电测试。",
+                    "impact": "与你的端侧语音关注相关，结论只限作者样本。",
+                    "sources": [
+                      {
+                        "name": "x（情景原文）",
+                        "url": "https://example.invalid/luma-morning-stream/notice-10"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "inputCount": 1,
+            "channels": [
+              "x"
+            ],
+            "selection": "fixture-editorial"
+          }
+        },
+        "body": "PocketSpeech 发布手机离线转写样例。作者提供Android示例与小样本延迟数据，未公开整日耗电测试。"
+      }
+    },
+    {
+      "id": "notice-11",
+      "at": "2026-11-16T08:11:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_1",
+        "name": "妈妈",
+        "content": "周六陪我复查的号约好了，9点半。今天不着急回复，等你空了说。"
+      }
+    },
+    {
+      "id": "notice-12",
+      "at": "2026-11-16T08:14:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "spotify",
+        "title": "为你推荐",
+        "body": "新的一周歌单已更新：通勤轻音乐，随时收听。"
+      }
+    },
+    {
+      "id": "notice-13",
+      "at": "2026-11-16T08:17:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "tencent_meeting",
+        "title": "会议邀请更新",
+        "body": "评审会议号628-314-901：09:30开始、10:00结束，发起人周敏，08:08更新。此推送不代表你的个人日历已改。"
+      }
+    },
+    {
+      "id": "notice-14",
+      "at": "2026-11-16T08:20:00+08:00",
+      "mode": "notify",
+      "type": "feishu.receive",
+      "data": {
+        "chatId": "work-team",
+        "senderId": "colleague",
+        "sender": "周敏",
+        "content": "客户确认9:30–10:00。用v2附件，只讲公开交互，不带内部成本表。麻烦你看到了回我一下。"
+      }
+    },
+    {
+      "id": "notice-15",
+      "at": "2026-11-16T08:23:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "atlas-build",
+          "kind": "build",
+          "appId": "feishu",
+          "title": "Atlas 预览回归",
+          "observedAt": "2026-11-16T08:23:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "project": "Atlas",
+            "environment": "预览 / 非生产",
+            "commit": "fixture-15",
+            "passed": 46,
+            "total": 50,
+            "status": "预览回归有4项失败，登录与返回手势需要复查；客户可先看录屏。",
+            "owner": "项目组",
+            "artifact": "https://example.invalid/luma-morning-stream/build/15",
+            "next": "以本次回归结果为准；生产状态另行确认。"
+          }
+        },
+        "body": "预览回归有4项失败，登录与返回手势需要复查；客户可先看录屏。"
+      }
+    },
+    {
+      "id": "notice-16",
+      "at": "2026-11-16T08:26:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "theme_store",
+        "title": "本周壁纸上新",
+        "body": "领取极光壁纸与桌面组件，会员首月优惠。"
+      }
+    },
+    {
+      "id": "notice-17",
+      "at": "2026-11-16T08:29:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "weather",
+        "title": "降雨预报更新",
+        "body": "08:20更新：强降雨带东移，钱江新城预计08:40转小雨；出门仍建议带伞。"
+      }
+    },
+    {
+      "id": "notice-18",
+      "at": "2026-11-16T08:32:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "ebay",
+        "title": "关注商品降价",
+        "body": "你收藏的二手微单降价8%，卖家称仅剩一件；不在近期采购计划。"
+      }
+    },
+    {
+      "id": "notice-19",
+      "at": "2026-11-16T08:35:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "file_manager",
+        "title": "下载完成",
+        "body": "移动端交互-v2.pdf 已下载到 /sdcard/Download/移动端交互-v2.pdf；这是下载通知，不等于附件已审阅。"
+      }
+    },
+    {
+      "id": "notice-20",
+      "at": "2026-11-16T08:38:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "following-feed",
+          "kind": "news",
+          "appId": "reddit",
+          "title": "社区补测：PocketSpeech 长录音掉字",
+          "observedAt": "2026-11-16T08:38:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "lists": [
+              {
+                "id": "list-0",
+                "title": "工作与研究",
+                "items": [
+                  {
+                    "id": "notice-10",
+                    "title": "PocketSpeech 发布手机离线转写样例",
+                    "summary": "作者提供Android示例与小样本延迟数据，未公开整日耗电测试。",
+                    "impact": "与你的端侧语音关注相关，结论只限作者样本。",
+                    "sources": [
+                      {
+                        "name": "x（情景原文）",
+                        "url": "https://example.invalid/luma-morning-stream/notice-10"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "notice-20",
+                    "title": "社区补测：PocketSpeech 长录音掉字",
+                    "summary": "发帖者复现20分钟录音尾部丢字，设备与发布样例不同，作者尚未确认。",
+                    "impact": "与先前发布是同一项目的新证据，保留来源分歧，不能当作已修复。",
+                    "sources": [
+                      {
+                        "name": "reddit（情景原文）",
+                        "url": "https://example.invalid/luma-morning-stream/notice-20"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "inputCount": 2,
+            "channels": [
+              "x",
+              "reddit"
+            ],
+            "selection": "fixture-editorial"
+          }
+        },
+        "body": "社区补测：PocketSpeech 长录音掉字。发帖者复现20分钟录音尾部丢字，设备与发布样例不同，作者尚未确认。"
+      }
+    },
+    {
+      "id": "notice-21",
+      "at": "2026-11-16T08:41:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "calendar",
+        "title": "原日程即将开始",
+        "body": "原10:00设计评审将在60分钟后开始；这是旧日历提醒，不代表9:30改期被取消。"
+      }
+    },
+    {
+      "id": "notice-22",
+      "at": "2026-11-16T08:44:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_0",
+        "name": "陈可",
+        "content": "刚和我爸说了，晚饭改到19:30，不用赶19点；想让你顺路带点水果。"
+      }
+    },
+    {
+      "id": "notice-23",
+      "at": "2026-11-16T08:47:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "current-route-or-delivery",
+          "kind": "delivery",
+          "appId": "map",
+          "title": "雨天通勤",
+          "observedAt": "2026-11-16T08:47:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "title": "雨天通勤",
+            "status": "地铁方案约45分钟",
+            "eta": "2026-11-16T09:12:00+08:00",
+            "detail": "08:28路况估算：开车仍需60分钟，地铁约45分钟；尚未叫车，也未检测到出发。",
+            "orderId": "route-estimate-no-booking",
+            "next": "出门带伞；不要把预计到达写成已经到达。"
+          }
+        },
+        "body": "地铁方案约45分钟。08:28路况估算：开车仍需60分钟，地铁约45分钟；尚未叫车，也未检测到出发。"
+      }
+    },
+    {
+      "id": "notice-24",
+      "at": "2026-11-16T08:50:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "wechat_reading",
+        "title": "每日阅读提醒",
+        "body": "你的连续阅读记录还差8分钟，今天可以继续《人类简史》。"
+      }
+    },
+    {
+      "id": "notice-25",
+      "at": "2026-11-16T08:53:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "gallery",
+        "title": "那年今日",
+        "body": "三年前的旅行照片已整理为回忆相册。"
+      }
+    },
+    {
+      "id": "notice-26",
+      "at": "2026-11-16T08:56:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "owner-assets",
+          "kind": "portfolio",
+          "appId": "alipay",
+          "title": "科技基金与现金资产快照",
+          "observedAt": "2026-11-16T08:56:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "currency": "CNY",
+            "positions": [
+              {
+                "id": "tech",
+                "name": "科技类基金",
+                "value": 39000,
+                "previousValue": 38500,
+                "sector": "科技"
+              },
+              {
+                "id": "other",
+                "name": "宽基、债券与现金",
+                "value": 61000,
+                "previousValue": 61000,
+                "sector": "其他"
+              }
+            ],
+            "benchmarkName": "情景宽基参考",
+            "chart": [
+              {
+                "label": "前值",
+                "value": 99500,
+                "benchmark": 100000
+              },
+              {
+                "label": "08:56",
+                "value": 100000,
+                "benchmark": 100300
+              }
+            ],
+            "limit": 0.4,
+            "riskSector": "科技"
+          }
+        },
+        "body": "科技基金与现金资产快照：只读快照；不是调仓指令，也没有交易执行。"
+      }
+    },
+    {
+      "id": "notice-27",
+      "at": "2026-11-16T08:59:00+08:00",
+      "mode": "notify",
+      "type": "feishu.receive",
+      "data": {
+        "chatId": "work-team",
+        "senderId": "colleague",
+        "sender": "周敏",
+        "content": "09:30评审照常，另外两页数据会后补，不再改时间。收到重复会议邀请忽略旧版即可。"
+      }
+    },
+    {
+      "id": "notice-28",
+      "at": "2026-11-16T09:02:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "settings",
+        "title": "电量提醒",
+        "body": "剩余电量18%，低电量模式尚未开启；通勤可带充电宝。"
+      }
+    },
+    {
+      "id": "notice-29",
+      "at": "2026-11-16T09:05:00+08:00",
+      "mode": "notify",
+      "type": "sms.receive",
+      "data": {
+        "sender": "快递柜",
+        "phoneNumber": "fixture-0",
+        "content": "更正：尾号4821包裹在南门柜，不是北门柜；取件码不变，免费保管到明天20:00。"
+      }
+    },
+    {
+      "id": "notice-30",
+      "at": "2026-11-16T09:08:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "atlas-build",
+          "kind": "build",
+          "appId": "feishu",
+          "title": "Atlas 预览回归",
+          "observedAt": "2026-11-16T09:08:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "project": "Atlas",
+            "environment": "预览 / 非生产",
+            "commit": "fixture-30",
+            "passed": 50,
+            "total": 50,
+            "status": "新提交回归50项通过，限预览环境；生产没有发布。",
+            "owner": "项目组",
+            "artifact": "https://example.invalid/luma-morning-stream/build/30",
+            "next": "以本次回归结果为准；生产状态另行确认。"
+          }
+        },
+        "body": "新提交回归50项通过，限预览环境；生产没有发布。"
+      }
+    },
+    {
+      "id": "notice-31",
+      "at": "2026-11-16T09:11:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "bilibili",
+        "title": "直播开始了",
+        "body": "昨天看过的游戏主播正在直播，点此参与弹幕抽奖。"
+      }
+    },
+    {
+      "id": "notice-32",
+      "at": "2026-11-16T09:14:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "following-feed",
+          "kind": "news",
+          "appId": "browser",
+          "title": "本周六医院附近道路施工",
+          "observedAt": "2026-11-16T09:14:00+08:00",
+          "validUntil": "2026-11-16T15:40:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "lists": [
+              {
+                "id": "list-0",
+                "title": "工作与研究",
+                "items": [
+                  {
+                    "id": "notice-10",
+                    "title": "PocketSpeech 发布手机离线转写样例",
+                    "summary": "作者提供Android示例与小样本延迟数据，未公开整日耗电测试。",
+                    "impact": "与你的端侧语音关注相关，结论只限作者样本。",
+                    "sources": [
+                      {
+                        "name": "x（情景原文）",
+                        "url": "https://example.invalid/luma-morning-stream/notice-10"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "notice-20",
+                    "title": "社区补测：PocketSpeech 长录音掉字",
+                    "summary": "发帖者复现20分钟录音尾部丢字，设备与发布样例不同，作者尚未确认。",
+                    "impact": "与先前发布是同一项目的新证据，保留来源分歧，不能当作已修复。",
+                    "sources": [
+                      {
+                        "name": "reddit（情景原文）",
+                        "url": "https://example.invalid/luma-morning-stream/notice-20"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "list-1",
+                "title": "本地生活",
+                "items": [
+                  {
+                    "id": "notice-32",
+                    "title": "本周六医院附近道路施工",
+                    "summary": "医院南门周六08:00–12:00临时封闭，步行从东门进入；院方通知截图标注本周日期。",
+                    "impact": "周六陪妈妈复查可能需要换入口，具体预约仍以医院信息为准。",
+                    "sources": [
+                      {
+                        "name": "browser（情景原文）",
+                        "url": "https://example.invalid/luma-morning-stream/notice-32"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "inputCount": 3,
+            "channels": [
+              "x",
+              "reddit",
+              "browser"
+            ],
+            "selection": "fixture-editorial"
+          }
+        },
+        "body": "本周六医院附近道路施工。医院南门周六08:00–12:00临时封闭，步行从东门进入；院方通知截图标注本周日期。"
+      }
+    }
+  ]
+}

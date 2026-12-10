@@ -1,0 +1,4634 @@
+{
+  "date": "2026-11-11",
+  "sourceBaseline": "6abb26d93ba807678d306bc744c5e4abe4ae5510",
+  "sourcePatchScope": [
+    "n2a/os",
+    "n2a/studio",
+    "n2a/tests"
+  ],
+  "stagedSourcePatchSha256": "ce38fd7d2c1644e3567e91fd8763308a5845e38efb9c7f1f1f436a45ea454b23",
+  "ui": {
+    "id": "xiaoyi-v3",
+    "revision": "2026.11.11.3"
+  },
+  "deployment": {
+    "candidate": "n2a/runs/ui-builds/launcher-harmony-accepted-20261111",
+    "backup": "n2a/runs/ui-backups/pre-widgets-modern-20261111",
+    "entrySha256": {
+      "studio.html": "0777a3228f567a98a35c12cbe208fa046bb39b96e04f9805cfee9cd3c401100e",
+      "mobile.html": "2daa60d7f4b80b9d86768425a11f9b3a55e0d2d048f0b33171bdde73c9d9a026"
+    },
+    "mode": "UI-only; unchanged static resources reused from saved installed baseline",
+    "servicesRestarted": false,
+    "remotePush": false
+  },
+  "verification": {
+    "unitTests": {
+      "count": 35,
+      "result": "pass",
+      "command": "npx vitest run tests/uiVariants.test.ts tests/inlineCommand.test.ts tests/launcherWidgetData.test.ts tests/launcherThemeWallpaper.test.ts tests/launcherWorkspaceGesture.test.ts tests/launcherFolderName.test.ts",
+      "logSha256": "d61b557b7d6764bc497e2bee65e32c2085cb3819650f3899bf11327c6c9a8f55"
+    },
+    "typecheck": {
+      "result": "pass",
+      "command": "node --max-old-space-size=6144 node_modules/typescript/bin/tsc --noEmit",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "After major integration; subsequent surface-ready notification and header-count layout verified by build/browser"
+    },
+    "build": {
+      "result": "pass",
+      "logSha256": "bb80c6345e49d5fc7e4d015cb2d5354597a09d6f17d079066b0ec92bfc469e07"
+    },
+    "browser": {
+      "final-pages-audit.json": {
+        "date": "2026-11-11T08:43:24.941Z",
+        "result": "pass",
+        "checks": [
+          {
+            "name": "No Apple asset filename imported by shared app artwork registry",
+            "pass": true,
+            "details": {
+              "imports": [
+                "alipay.png",
+                "bilibili.png",
+                "railway12306.png",
+                "redbook.png",
+                "tencent_meeting.png",
+                "wechat.png",
+                "wechat_reading.png",
+                "amap.png",
+                "ebay.png",
+                "reddit.png",
+                "spotify.png",
+                "x.png",
+                "harmony7-calendar.png",
+                "harmony7-clock.png",
+                "harmony-reference-calculator.png",
+                "weather-harmony7.png",
+                "harmony-reference-compass.png",
+                "phone-user-reference.png",
+                "messages-user-reference.png",
+                "browser-harmony7.png",
+                "harmony7-gallery.png",
+                "harmony7-notes.png",
+                "harmony-reference-files.png",
+                "harmony-reference-settings.png",
+                "harmony7-email.png",
+                "harmony7-themes.png"
+              ]
+            }
+          },
+          {
+            "name": "meeting: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "meeting: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "meeting: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            }
+          },
+          {
+            "name": "meeting: footer app row above capsule",
+            "pass": true,
+            "details": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            }
+          },
+          {
+            "name": "meeting: footer stays within phone bounds",
+            "pass": true
+          },
+          {
+            "name": "meeting: all four row icons inside phone",
+            "pass": true
+          },
+          {
+            "name": "meeting: old search entry absent",
+            "pass": true
+          },
+          {
+            "name": "meeting: all launcher images decode",
+            "pass": true,
+            "details": {
+              "imageCount": 28
+            }
+          },
+          {
+            "name": "meeting: artwork equals selected source bytes",
+            "pass": true
+          },
+          {
+            "name": "meeting: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "japan: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "japan: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "japan: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            }
+          },
+          {
+            "name": "japan: footer app row above capsule",
+            "pass": true,
+            "details": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            }
+          },
+          {
+            "name": "japan: footer stays within phone bounds",
+            "pass": true
+          },
+          {
+            "name": "japan: all four row icons inside phone",
+            "pass": true
+          },
+          {
+            "name": "japan: old search entry absent",
+            "pass": true
+          },
+          {
+            "name": "japan: all launcher images decode",
+            "pass": true,
+            "details": {
+              "imageCount": 28
+            }
+          },
+          {
+            "name": "japan: artwork equals selected source bytes",
+            "pass": true
+          },
+          {
+            "name": "japan: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "luma-day: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "luma-day: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "luma-day: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            }
+          },
+          {
+            "name": "luma-day: footer app row above capsule",
+            "pass": true,
+            "details": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            }
+          },
+          {
+            "name": "luma-day: footer stays within phone bounds",
+            "pass": true
+          },
+          {
+            "name": "luma-day: all four row icons inside phone",
+            "pass": true
+          },
+          {
+            "name": "luma-day: old search entry absent",
+            "pass": true
+          },
+          {
+            "name": "luma-day: all launcher images decode",
+            "pass": true,
+            "details": {
+              "imageCount": 28
+            }
+          },
+          {
+            "name": "luma-day: artwork equals selected source bytes",
+            "pass": true
+          },
+          {
+            "name": "luma-day: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "luma-world: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "luma-world: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "luma-world: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            }
+          },
+          {
+            "name": "luma-world: footer app row above capsule",
+            "pass": true,
+            "details": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            }
+          },
+          {
+            "name": "luma-world: footer stays within phone bounds",
+            "pass": true
+          },
+          {
+            "name": "luma-world: all four row icons inside phone",
+            "pass": true
+          },
+          {
+            "name": "luma-world: old search entry absent",
+            "pass": true
+          },
+          {
+            "name": "luma-world: all launcher images decode",
+            "pass": true,
+            "details": {
+              "imageCount": 28
+            }
+          },
+          {
+            "name": "luma-world: artwork equals selected source bytes",
+            "pass": true
+          },
+          {
+            "name": "luma-world: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "celia-v1: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "celia-v1",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "celia-v1",
+                  "hidden": true,
+                  "disabled": true,
+                  "selected": true,
+                  "text": "Celia v1 · 保留版"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "celia-v1: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "celia-v1: explicit legacy option selected but hidden and disabled",
+            "pass": true
+          },
+          {
+            "name": "celia-v1: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "celia-v1"
+              ]
+            }
+          },
+          {
+            "name": "celia-v1: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "celia-v2: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "celia-v2",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "celia-v2",
+                  "hidden": true,
+                  "disabled": true,
+                  "selected": true,
+                  "text": "Celia v2 · 连续体验"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "celia-v2: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "celia-v2: explicit legacy option selected but hidden and disabled",
+            "pass": true
+          },
+          {
+            "name": "celia-v2: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "celia-v2"
+              ]
+            }
+          },
+          {
+            "name": "celia-v2: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "default-reference: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "default-reference: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "default-reference: iframe truthfully renders requested UI",
+            "pass": true,
+            "details": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            }
+          },
+          {
+            "name": "default-reference: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "ordinary-studio: selected UI matches URL/default",
+            "pass": true,
+            "details": {
+              "value": "original",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          },
+          {
+            "name": "ordinary-studio: only original and Xiaoyi are selectable",
+            "pass": true
+          },
+          {
+            "name": "ordinary-studio: no uncaught page errors",
+            "pass": true,
+            "details": []
+          },
+          {
+            "name": "Static active frontend sources do not reference retained Apple system image filenames",
+            "pass": true,
+            "details": {
+              "scanned": [
+                "os",
+                "studio",
+                "apps"
+              ],
+              "matchingFiles": [],
+              "note": "Retained ios-* image files exist for rollback; current frontend imports/references do not use them."
+            }
+          }
+        ],
+        "results": [
+          {
+            "id": "meeting",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&ui=xiaoyi-v3&task=meeting-task&surface=home&v=final-pages-audit",
+            "expectedUI": "xiaoyi-v3",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            },
+            "initialSurface": {
+              "launcher": true,
+              "inline": false,
+              "ui": [
+                "xiaoyi-v3"
+              ]
+            },
+            "geometry": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            },
+            "images": [
+              {
+                "alt": "计算器",
+                "package": "com.miui.calculator",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "指南针",
+                "package": "com.miui.compass",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-compass.png",
+                "sha256": "17bb3365e6479244997fae82e138f1d607be7a2b1abb0bf166327b320f2608c3",
+                "matchesSource": true
+              },
+              {
+                "alt": "笔记",
+                "package": "com.miui.notes",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-notes.png",
+                "sha256": "37ae5ad1344110909233617b34b4331af7b32dc940e96d1c597957b7d7c0f4a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "文件",
+                "package": "com.android.fileexplorer",
+                "loaded": true,
+                "natural": [
+                  92,
+                  93
+                ],
+                "asset": "harmony-reference-files.png",
+                "sha256": "6588068e682b81e3534e918c304c28b3ebc2bdeb412e89992c09225015ca2aba",
+                "matchesSource": true
+              },
+              {
+                "alt": "设置",
+                "package": "com.android.settings",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-settings.png",
+                "sha256": "7544b3d629dd88c2aa9895cee45ec771d385e4b7ae6379e4a5f6da1e820c96bc",
+                "matchesSource": true
+              },
+              {
+                "alt": "相册",
+                "package": "com.miui.gallery",
+                "loaded": true,
+                "natural": [
+                  301,
+                  302
+                ],
+                "asset": "harmony7-gallery.png",
+                "sha256": "41d04d2f50a858d6c2a8d621398c86ca39d9a3ff4979b102752fe861995ac47b",
+                "matchesSource": true
+              },
+              {
+                "alt": "日历",
+                "package": "com.android.calendar",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-calendar.png",
+                "sha256": "07a2f4e0512a49eb55ce270e559c6def49e699cfd10ae863bffa725589c2ef7a",
+                "matchesSource": true
+              },
+              {
+                "alt": "时钟",
+                "package": "com.android.deskclock",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-clock.png",
+                "sha256": "8e4d44c6c214d14fbeb5e217ac49845ea8caeac3011ddd944b0fb5328a97401b",
+                "matchesSource": true
+              },
+              {
+                "alt": "支付宝",
+                "package": "com.eg.android.AlipayGphone",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "alipay.png",
+                "sha256": "3ec78f2f5205bd1d9d76b1f211f537ab4bc18c3a1a5a5f0578b2a7c153d529a6",
+                "matchesSource": true
+              },
+              {
+                "alt": "哔哩哔哩",
+                "package": "com.bilibili.app.in",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "bilibili.png",
+                "sha256": "03f22a2892eb4324e36fb4f65ac266f08aa6c4c69d7e6d161a8388c1be70336c",
+                "matchesSource": true
+              },
+              {
+                "alt": "eBay",
+                "package": "com.ebay.mobile",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "ebay.png",
+                "sha256": "3132edca5f8da542c15252de2bc9063b68c46fa2c2a97d9d3678d1828e6e6ee5",
+                "matchesSource": true
+              },
+              {
+                "alt": "邮件",
+                "package": "dev.mobilegym.email",
+                "loaded": true,
+                "natural": [
+                  225,
+                  223
+                ],
+                "asset": "harmony7-email.png",
+                "sha256": "21f9445df0a0792d852bde753f21c1bfa280177838277610bc4a87c71306681d",
+                "matchesSource": true
+              },
+              {
+                "alt": "地图",
+                "package": "com.autonavi.minimap",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "amap.png",
+                "sha256": "88b16ff6d2e4b00876aa2b543c8142f576fd5a2554b34aa1e186882e722ac7d5",
+                "matchesSource": true
+              },
+              {
+                "alt": "铁路12306",
+                "package": "com.MobileTicket",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "railway12306.png",
+                "sha256": "f54b99c877276f63f908612dc65c74a298d01c3040e4c7c60cb2d5ac38618464",
+                "matchesSource": true
+              },
+              {
+                "alt": "小红书",
+                "package": "com.xingin.xhs",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "redbook.png",
+                "sha256": "f2d22875c6eb2171a8ae2312d0b15dbf305f56ced4e09d7fe00fad1a8bb5aac8",
+                "matchesSource": true
+              },
+              {
+                "alt": "Reddit",
+                "package": "com.reddit.frontpage",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "reddit.png",
+                "sha256": "269acd760e950585dffa9716e0b66d7efd4ee4b18a1cb7c82d39b87919f6aa45",
+                "matchesSource": true
+              },
+              {
+                "alt": "Spotify",
+                "package": "com.spotify.music",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "spotify.png",
+                "sha256": "e2587d6240367c520d0231ddabf21a1957f278271df71118f56f525cc892ed45",
+                "matchesSource": true
+              },
+              {
+                "alt": "腾讯会议",
+                "package": "com.tencent.wemeet.app",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "tencent_meeting.png",
+                "sha256": "4a3286c13e2ed15d4bcf36a31a7fb1bdea28bf8133e13245af0a3fa4f8f5d44b",
+                "matchesSource": true
+              },
+              {
+                "alt": "天气",
+                "package": "com.miui.weather2",
+                "loaded": true,
+                "natural": [
+                  273,
+                  271
+                ],
+                "asset": "weather-harmony7.png",
+                "sha256": "8ce24fbe60c866e26d6553adbba025939c07f32733a3ead43db50d0f9dc8c56b",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信读书",
+                "package": "com.tencent.weread",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat_reading.png",
+                "sha256": "97562854de04596a679e7c3caa5a3bc597b9c6e5d014085bb4a9785b32bc616f",
+                "matchesSource": true
+              },
+              {
+                "alt": "X",
+                "package": "com.twitter.android",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "x.png",
+                "sha256": "d4b117ef4cbc79e5e773e58ef93e6292f7f48eace78ede229bbb5c3af9313cc3",
+                "matchesSource": true
+              },
+              {
+                "alt": "计算器2",
+                "package": "com.android.calculator2",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "主题商店",
+                "package": "com.android.thememanager",
+                "loaded": true,
+                "natural": [
+                  301,
+                  303
+                ],
+                "asset": "harmony7-themes.png",
+                "sha256": "c22e73cf8fa285184e0f8201152baffe968eb5afb009bebad3d45a1e066e7c15",
+                "matchesSource": true
+              },
+              {
+                "alt": "电话",
+                "package": "com.android.contacts",
+                "loaded": true,
+                "natural": [
+                  131,
+                  136
+                ],
+                "asset": "phone-user-reference.png",
+                "sha256": "4f85468e46f4924485deb2a97f943a894ab8ef09574de70da35b2d36e573f311",
+                "matchesSource": true
+              },
+              {
+                "alt": "短信",
+                "package": "com.android.mms",
+                "loaded": true,
+                "natural": [
+                  132,
+                  130
+                ],
+                "asset": "messages-user-reference.png",
+                "sha256": "d5f1c9f0e78668c6746414c98f9b1cd7c31e903cd5ed70fb8994cdcb6e8257a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "浏览器",
+                "package": "com.miui.browser",
+                "loaded": true,
+                "natural": [
+                  271,
+                  271
+                ],
+                "asset": "browser-harmony7.png",
+                "sha256": "ca90f6da1b5106353ad06f90105a5819a82f118c0346dd3b6a9fd036ad71cf43",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信",
+                "package": "com.tencent.mm",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat.png",
+                "sha256": "c81d1a598078b7009b42ef856357924ff007170755956d4d7af527282b90c134",
+                "matchesSource": true
+              },
+              {
+                "alt": "",
+                "package": null,
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": null,
+                "sha256": null,
+                "matchesSource": null
+              }
+            ]
+          },
+          {
+            "id": "japan",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&ui=xiaoyi-v3&task=japan-flight-hotel-task&surface=home&v=final-pages-audit",
+            "expectedUI": "xiaoyi-v3",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            },
+            "initialSurface": {
+              "launcher": true,
+              "inline": false,
+              "ui": [
+                "xiaoyi-v3"
+              ]
+            },
+            "geometry": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            },
+            "images": [
+              {
+                "alt": "计算器",
+                "package": "com.miui.calculator",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "指南针",
+                "package": "com.miui.compass",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-compass.png",
+                "sha256": "17bb3365e6479244997fae82e138f1d607be7a2b1abb0bf166327b320f2608c3",
+                "matchesSource": true
+              },
+              {
+                "alt": "笔记",
+                "package": "com.miui.notes",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-notes.png",
+                "sha256": "37ae5ad1344110909233617b34b4331af7b32dc940e96d1c597957b7d7c0f4a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "文件",
+                "package": "com.android.fileexplorer",
+                "loaded": true,
+                "natural": [
+                  92,
+                  93
+                ],
+                "asset": "harmony-reference-files.png",
+                "sha256": "6588068e682b81e3534e918c304c28b3ebc2bdeb412e89992c09225015ca2aba",
+                "matchesSource": true
+              },
+              {
+                "alt": "设置",
+                "package": "com.android.settings",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-settings.png",
+                "sha256": "7544b3d629dd88c2aa9895cee45ec771d385e4b7ae6379e4a5f6da1e820c96bc",
+                "matchesSource": true
+              },
+              {
+                "alt": "相册",
+                "package": "com.miui.gallery",
+                "loaded": true,
+                "natural": [
+                  301,
+                  302
+                ],
+                "asset": "harmony7-gallery.png",
+                "sha256": "41d04d2f50a858d6c2a8d621398c86ca39d9a3ff4979b102752fe861995ac47b",
+                "matchesSource": true
+              },
+              {
+                "alt": "日历",
+                "package": "com.android.calendar",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-calendar.png",
+                "sha256": "07a2f4e0512a49eb55ce270e559c6def49e699cfd10ae863bffa725589c2ef7a",
+                "matchesSource": true
+              },
+              {
+                "alt": "时钟",
+                "package": "com.android.deskclock",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-clock.png",
+                "sha256": "8e4d44c6c214d14fbeb5e217ac49845ea8caeac3011ddd944b0fb5328a97401b",
+                "matchesSource": true
+              },
+              {
+                "alt": "支付宝",
+                "package": "com.eg.android.AlipayGphone",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "alipay.png",
+                "sha256": "3ec78f2f5205bd1d9d76b1f211f537ab4bc18c3a1a5a5f0578b2a7c153d529a6",
+                "matchesSource": true
+              },
+              {
+                "alt": "哔哩哔哩",
+                "package": "com.bilibili.app.in",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "bilibili.png",
+                "sha256": "03f22a2892eb4324e36fb4f65ac266f08aa6c4c69d7e6d161a8388c1be70336c",
+                "matchesSource": true
+              },
+              {
+                "alt": "eBay",
+                "package": "com.ebay.mobile",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "ebay.png",
+                "sha256": "3132edca5f8da542c15252de2bc9063b68c46fa2c2a97d9d3678d1828e6e6ee5",
+                "matchesSource": true
+              },
+              {
+                "alt": "邮件",
+                "package": "dev.mobilegym.email",
+                "loaded": true,
+                "natural": [
+                  225,
+                  223
+                ],
+                "asset": "harmony7-email.png",
+                "sha256": "21f9445df0a0792d852bde753f21c1bfa280177838277610bc4a87c71306681d",
+                "matchesSource": true
+              },
+              {
+                "alt": "地图",
+                "package": "com.autonavi.minimap",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "amap.png",
+                "sha256": "88b16ff6d2e4b00876aa2b543c8142f576fd5a2554b34aa1e186882e722ac7d5",
+                "matchesSource": true
+              },
+              {
+                "alt": "铁路12306",
+                "package": "com.MobileTicket",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "railway12306.png",
+                "sha256": "f54b99c877276f63f908612dc65c74a298d01c3040e4c7c60cb2d5ac38618464",
+                "matchesSource": true
+              },
+              {
+                "alt": "小红书",
+                "package": "com.xingin.xhs",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "redbook.png",
+                "sha256": "f2d22875c6eb2171a8ae2312d0b15dbf305f56ced4e09d7fe00fad1a8bb5aac8",
+                "matchesSource": true
+              },
+              {
+                "alt": "Reddit",
+                "package": "com.reddit.frontpage",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "reddit.png",
+                "sha256": "269acd760e950585dffa9716e0b66d7efd4ee4b18a1cb7c82d39b87919f6aa45",
+                "matchesSource": true
+              },
+              {
+                "alt": "Spotify",
+                "package": "com.spotify.music",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "spotify.png",
+                "sha256": "e2587d6240367c520d0231ddabf21a1957f278271df71118f56f525cc892ed45",
+                "matchesSource": true
+              },
+              {
+                "alt": "腾讯会议",
+                "package": "com.tencent.wemeet.app",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "tencent_meeting.png",
+                "sha256": "4a3286c13e2ed15d4bcf36a31a7fb1bdea28bf8133e13245af0a3fa4f8f5d44b",
+                "matchesSource": true
+              },
+              {
+                "alt": "天气",
+                "package": "com.miui.weather2",
+                "loaded": true,
+                "natural": [
+                  273,
+                  271
+                ],
+                "asset": "weather-harmony7.png",
+                "sha256": "8ce24fbe60c866e26d6553adbba025939c07f32733a3ead43db50d0f9dc8c56b",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信读书",
+                "package": "com.tencent.weread",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat_reading.png",
+                "sha256": "97562854de04596a679e7c3caa5a3bc597b9c6e5d014085bb4a9785b32bc616f",
+                "matchesSource": true
+              },
+              {
+                "alt": "X",
+                "package": "com.twitter.android",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "x.png",
+                "sha256": "d4b117ef4cbc79e5e773e58ef93e6292f7f48eace78ede229bbb5c3af9313cc3",
+                "matchesSource": true
+              },
+              {
+                "alt": "计算器2",
+                "package": "com.android.calculator2",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "主题商店",
+                "package": "com.android.thememanager",
+                "loaded": true,
+                "natural": [
+                  301,
+                  303
+                ],
+                "asset": "harmony7-themes.png",
+                "sha256": "c22e73cf8fa285184e0f8201152baffe968eb5afb009bebad3d45a1e066e7c15",
+                "matchesSource": true
+              },
+              {
+                "alt": "电话",
+                "package": "com.android.contacts",
+                "loaded": true,
+                "natural": [
+                  131,
+                  136
+                ],
+                "asset": "phone-user-reference.png",
+                "sha256": "4f85468e46f4924485deb2a97f943a894ab8ef09574de70da35b2d36e573f311",
+                "matchesSource": true
+              },
+              {
+                "alt": "短信",
+                "package": "com.android.mms",
+                "loaded": true,
+                "natural": [
+                  132,
+                  130
+                ],
+                "asset": "messages-user-reference.png",
+                "sha256": "d5f1c9f0e78668c6746414c98f9b1cd7c31e903cd5ed70fb8994cdcb6e8257a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "浏览器",
+                "package": "com.miui.browser",
+                "loaded": true,
+                "natural": [
+                  271,
+                  271
+                ],
+                "asset": "browser-harmony7.png",
+                "sha256": "ca90f6da1b5106353ad06f90105a5819a82f118c0346dd3b6a9fd036ad71cf43",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信",
+                "package": "com.tencent.mm",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat.png",
+                "sha256": "c81d1a598078b7009b42ef856357924ff007170755956d4d7af527282b90c134",
+                "matchesSource": true
+              },
+              {
+                "alt": "",
+                "package": null,
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": null,
+                "sha256": null,
+                "matchesSource": null
+              }
+            ]
+          },
+          {
+            "id": "luma-day",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&ui=xiaoyi-v3&task=luma-day-task&surface=home&v=final-pages-audit",
+            "expectedUI": "xiaoyi-v3",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            },
+            "initialSurface": {
+              "launcher": true,
+              "inline": false,
+              "ui": [
+                "xiaoyi-v3"
+              ]
+            },
+            "geometry": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            },
+            "images": [
+              {
+                "alt": "计算器",
+                "package": "com.miui.calculator",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "指南针",
+                "package": "com.miui.compass",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-compass.png",
+                "sha256": "17bb3365e6479244997fae82e138f1d607be7a2b1abb0bf166327b320f2608c3",
+                "matchesSource": true
+              },
+              {
+                "alt": "笔记",
+                "package": "com.miui.notes",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-notes.png",
+                "sha256": "37ae5ad1344110909233617b34b4331af7b32dc940e96d1c597957b7d7c0f4a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "文件",
+                "package": "com.android.fileexplorer",
+                "loaded": true,
+                "natural": [
+                  92,
+                  93
+                ],
+                "asset": "harmony-reference-files.png",
+                "sha256": "6588068e682b81e3534e918c304c28b3ebc2bdeb412e89992c09225015ca2aba",
+                "matchesSource": true
+              },
+              {
+                "alt": "设置",
+                "package": "com.android.settings",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-settings.png",
+                "sha256": "7544b3d629dd88c2aa9895cee45ec771d385e4b7ae6379e4a5f6da1e820c96bc",
+                "matchesSource": true
+              },
+              {
+                "alt": "相册",
+                "package": "com.miui.gallery",
+                "loaded": true,
+                "natural": [
+                  301,
+                  302
+                ],
+                "asset": "harmony7-gallery.png",
+                "sha256": "41d04d2f50a858d6c2a8d621398c86ca39d9a3ff4979b102752fe861995ac47b",
+                "matchesSource": true
+              },
+              {
+                "alt": "日历",
+                "package": "com.android.calendar",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-calendar.png",
+                "sha256": "07a2f4e0512a49eb55ce270e559c6def49e699cfd10ae863bffa725589c2ef7a",
+                "matchesSource": true
+              },
+              {
+                "alt": "时钟",
+                "package": "com.android.deskclock",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-clock.png",
+                "sha256": "8e4d44c6c214d14fbeb5e217ac49845ea8caeac3011ddd944b0fb5328a97401b",
+                "matchesSource": true
+              },
+              {
+                "alt": "支付宝",
+                "package": "com.eg.android.AlipayGphone",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "alipay.png",
+                "sha256": "3ec78f2f5205bd1d9d76b1f211f537ab4bc18c3a1a5a5f0578b2a7c153d529a6",
+                "matchesSource": true
+              },
+              {
+                "alt": "哔哩哔哩",
+                "package": "com.bilibili.app.in",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "bilibili.png",
+                "sha256": "03f22a2892eb4324e36fb4f65ac266f08aa6c4c69d7e6d161a8388c1be70336c",
+                "matchesSource": true
+              },
+              {
+                "alt": "eBay",
+                "package": "com.ebay.mobile",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "ebay.png",
+                "sha256": "3132edca5f8da542c15252de2bc9063b68c46fa2c2a97d9d3678d1828e6e6ee5",
+                "matchesSource": true
+              },
+              {
+                "alt": "邮件",
+                "package": "dev.mobilegym.email",
+                "loaded": true,
+                "natural": [
+                  225,
+                  223
+                ],
+                "asset": "harmony7-email.png",
+                "sha256": "21f9445df0a0792d852bde753f21c1bfa280177838277610bc4a87c71306681d",
+                "matchesSource": true
+              },
+              {
+                "alt": "地图",
+                "package": "com.autonavi.minimap",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "amap.png",
+                "sha256": "88b16ff6d2e4b00876aa2b543c8142f576fd5a2554b34aa1e186882e722ac7d5",
+                "matchesSource": true
+              },
+              {
+                "alt": "铁路12306",
+                "package": "com.MobileTicket",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "railway12306.png",
+                "sha256": "f54b99c877276f63f908612dc65c74a298d01c3040e4c7c60cb2d5ac38618464",
+                "matchesSource": true
+              },
+              {
+                "alt": "小红书",
+                "package": "com.xingin.xhs",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "redbook.png",
+                "sha256": "f2d22875c6eb2171a8ae2312d0b15dbf305f56ced4e09d7fe00fad1a8bb5aac8",
+                "matchesSource": true
+              },
+              {
+                "alt": "Reddit",
+                "package": "com.reddit.frontpage",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "reddit.png",
+                "sha256": "269acd760e950585dffa9716e0b66d7efd4ee4b18a1cb7c82d39b87919f6aa45",
+                "matchesSource": true
+              },
+              {
+                "alt": "Spotify",
+                "package": "com.spotify.music",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "spotify.png",
+                "sha256": "e2587d6240367c520d0231ddabf21a1957f278271df71118f56f525cc892ed45",
+                "matchesSource": true
+              },
+              {
+                "alt": "腾讯会议",
+                "package": "com.tencent.wemeet.app",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "tencent_meeting.png",
+                "sha256": "4a3286c13e2ed15d4bcf36a31a7fb1bdea28bf8133e13245af0a3fa4f8f5d44b",
+                "matchesSource": true
+              },
+              {
+                "alt": "天气",
+                "package": "com.miui.weather2",
+                "loaded": true,
+                "natural": [
+                  273,
+                  271
+                ],
+                "asset": "weather-harmony7.png",
+                "sha256": "8ce24fbe60c866e26d6553adbba025939c07f32733a3ead43db50d0f9dc8c56b",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信读书",
+                "package": "com.tencent.weread",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat_reading.png",
+                "sha256": "97562854de04596a679e7c3caa5a3bc597b9c6e5d014085bb4a9785b32bc616f",
+                "matchesSource": true
+              },
+              {
+                "alt": "X",
+                "package": "com.twitter.android",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "x.png",
+                "sha256": "d4b117ef4cbc79e5e773e58ef93e6292f7f48eace78ede229bbb5c3af9313cc3",
+                "matchesSource": true
+              },
+              {
+                "alt": "计算器2",
+                "package": "com.android.calculator2",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "主题商店",
+                "package": "com.android.thememanager",
+                "loaded": true,
+                "natural": [
+                  301,
+                  303
+                ],
+                "asset": "harmony7-themes.png",
+                "sha256": "c22e73cf8fa285184e0f8201152baffe968eb5afb009bebad3d45a1e066e7c15",
+                "matchesSource": true
+              },
+              {
+                "alt": "电话",
+                "package": "com.android.contacts",
+                "loaded": true,
+                "natural": [
+                  131,
+                  136
+                ],
+                "asset": "phone-user-reference.png",
+                "sha256": "4f85468e46f4924485deb2a97f943a894ab8ef09574de70da35b2d36e573f311",
+                "matchesSource": true
+              },
+              {
+                "alt": "短信",
+                "package": "com.android.mms",
+                "loaded": true,
+                "natural": [
+                  132,
+                  130
+                ],
+                "asset": "messages-user-reference.png",
+                "sha256": "d5f1c9f0e78668c6746414c98f9b1cd7c31e903cd5ed70fb8994cdcb6e8257a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "浏览器",
+                "package": "com.miui.browser",
+                "loaded": true,
+                "natural": [
+                  271,
+                  271
+                ],
+                "asset": "browser-harmony7.png",
+                "sha256": "ca90f6da1b5106353ad06f90105a5819a82f118c0346dd3b6a9fd036ad71cf43",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信",
+                "package": "com.tencent.mm",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat.png",
+                "sha256": "c81d1a598078b7009b42ef856357924ff007170755956d4d7af527282b90c134",
+                "matchesSource": true
+              },
+              {
+                "alt": "",
+                "package": null,
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": null,
+                "sha256": null,
+                "matchesSource": null
+              }
+            ]
+          },
+          {
+            "id": "luma-world",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&ui=xiaoyi-v3&task=luma-world-task&surface=home&v=final-pages-audit",
+            "expectedUI": "xiaoyi-v3",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            },
+            "initialSurface": {
+              "launcher": true,
+              "inline": false,
+              "ui": [
+                "xiaoyi-v3"
+              ]
+            },
+            "geometry": {
+              "viewport": {
+                "w": 342,
+                "h": 760
+              },
+              "launcher": {
+                "x": 0,
+                "y": 0,
+                "width": 342,
+                "height": 760,
+                "top": 0,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "footer": {
+                "x": 0,
+                "y": 604.8679809570312,
+                "width": 342,
+                "height": 155.13201904296875,
+                "top": 604.8679809570312,
+                "right": 342,
+                "bottom": 760,
+                "left": 0
+              },
+              "row": {
+                "x": 22.799999237060547,
+                "y": 625.7679443359375,
+                "width": 296.3999938964844,
+                "height": 52.25,
+                "top": 625.7679443359375,
+                "right": 319.1999931335449,
+                "bottom": 678.0179443359375,
+                "left": 22.799999237060547
+              },
+              "capsule": {
+                "x": 13.300000190734863,
+                "y": 690.3679809570312,
+                "width": 315.3999938964844,
+                "height": 43.98199462890625,
+                "top": 690.3679809570312,
+                "right": 328.69999408721924,
+                "bottom": 734.3499755859375,
+                "left": 13.300000190734863
+              },
+              "rowIcons": [
+                {
+                  "alt": "电话",
+                  "rect": {
+                    "x": 24.521875381469727,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 76.77187538146973,
+                    "bottom": 678.0179443359375,
+                    "left": 24.521875381469727
+                  }
+                },
+                {
+                  "alt": "短信",
+                  "rect": {
+                    "x": 104.7523422241211,
+                    "y": 625.7679443359375,
+                    "width": 52.24999237060547,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 157.00233459472656,
+                    "bottom": 678.0179443359375,
+                    "left": 104.7523422241211
+                  }
+                },
+                {
+                  "alt": "浏览器",
+                  "rect": {
+                    "x": 184.98280334472656,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 237.23280334472656,
+                    "bottom": 678.0179443359375,
+                    "left": 184.98280334472656
+                  }
+                },
+                {
+                  "alt": "微信",
+                  "rect": {
+                    "x": 265.2132873535156,
+                    "y": 625.7679443359375,
+                    "width": 52.25,
+                    "height": 52.25,
+                    "top": 625.7679443359375,
+                    "right": 317.4632873535156,
+                    "bottom": 678.0179443359375,
+                    "left": 265.2132873535156
+                  }
+                }
+              ],
+              "widgets": [
+                {
+                  "kind": "clock",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 62.50703048706055,
+                    "width": 309.34375,
+                    "height": 161.5,
+                    "top": 62.50703048706055,
+                    "right": 325.671875,
+                    "bottom": 224.00703048706055,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "weather",
+                  "rect": {
+                    "x": 16.328125,
+                    "y": 240.3351593017578,
+                    "width": 148.54139709472656,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 164.86952209472656,
+                    "bottom": 401.8500061035156,
+                    "left": 16.328125
+                  }
+                },
+                {
+                  "kind": "calendar",
+                  "rect": {
+                    "x": 177.11561584472656,
+                    "y": 240.3351593017578,
+                    "width": 148.55625915527344,
+                    "height": 161.5148468017578,
+                    "top": 240.3351593017578,
+                    "right": 325.671875,
+                    "bottom": 401.8500061035156,
+                    "left": 177.11561584472656
+                  }
+                }
+              ],
+              "searchButtons": 0
+            },
+            "images": [
+              {
+                "alt": "计算器",
+                "package": "com.miui.calculator",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "指南针",
+                "package": "com.miui.compass",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-compass.png",
+                "sha256": "17bb3365e6479244997fae82e138f1d607be7a2b1abb0bf166327b320f2608c3",
+                "matchesSource": true
+              },
+              {
+                "alt": "笔记",
+                "package": "com.miui.notes",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-notes.png",
+                "sha256": "37ae5ad1344110909233617b34b4331af7b32dc940e96d1c597957b7d7c0f4a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "文件",
+                "package": "com.android.fileexplorer",
+                "loaded": true,
+                "natural": [
+                  92,
+                  93
+                ],
+                "asset": "harmony-reference-files.png",
+                "sha256": "6588068e682b81e3534e918c304c28b3ebc2bdeb412e89992c09225015ca2aba",
+                "matchesSource": true
+              },
+              {
+                "alt": "设置",
+                "package": "com.android.settings",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-settings.png",
+                "sha256": "7544b3d629dd88c2aa9895cee45ec771d385e4b7ae6379e4a5f6da1e820c96bc",
+                "matchesSource": true
+              },
+              {
+                "alt": "相册",
+                "package": "com.miui.gallery",
+                "loaded": true,
+                "natural": [
+                  301,
+                  302
+                ],
+                "asset": "harmony7-gallery.png",
+                "sha256": "41d04d2f50a858d6c2a8d621398c86ca39d9a3ff4979b102752fe861995ac47b",
+                "matchesSource": true
+              },
+              {
+                "alt": "日历",
+                "package": "com.android.calendar",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-calendar.png",
+                "sha256": "07a2f4e0512a49eb55ce270e559c6def49e699cfd10ae863bffa725589c2ef7a",
+                "matchesSource": true
+              },
+              {
+                "alt": "时钟",
+                "package": "com.android.deskclock",
+                "loaded": true,
+                "natural": [
+                  225,
+                  224
+                ],
+                "asset": "harmony7-clock.png",
+                "sha256": "8e4d44c6c214d14fbeb5e217ac49845ea8caeac3011ddd944b0fb5328a97401b",
+                "matchesSource": true
+              },
+              {
+                "alt": "支付宝",
+                "package": "com.eg.android.AlipayGphone",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "alipay.png",
+                "sha256": "3ec78f2f5205bd1d9d76b1f211f537ab4bc18c3a1a5a5f0578b2a7c153d529a6",
+                "matchesSource": true
+              },
+              {
+                "alt": "哔哩哔哩",
+                "package": "com.bilibili.app.in",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "bilibili.png",
+                "sha256": "03f22a2892eb4324e36fb4f65ac266f08aa6c4c69d7e6d161a8388c1be70336c",
+                "matchesSource": true
+              },
+              {
+                "alt": "eBay",
+                "package": "com.ebay.mobile",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "ebay.png",
+                "sha256": "3132edca5f8da542c15252de2bc9063b68c46fa2c2a97d9d3678d1828e6e6ee5",
+                "matchesSource": true
+              },
+              {
+                "alt": "邮件",
+                "package": "dev.mobilegym.email",
+                "loaded": true,
+                "natural": [
+                  225,
+                  223
+                ],
+                "asset": "harmony7-email.png",
+                "sha256": "21f9445df0a0792d852bde753f21c1bfa280177838277610bc4a87c71306681d",
+                "matchesSource": true
+              },
+              {
+                "alt": "地图",
+                "package": "com.autonavi.minimap",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "amap.png",
+                "sha256": "88b16ff6d2e4b00876aa2b543c8142f576fd5a2554b34aa1e186882e722ac7d5",
+                "matchesSource": true
+              },
+              {
+                "alt": "铁路12306",
+                "package": "com.MobileTicket",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "railway12306.png",
+                "sha256": "f54b99c877276f63f908612dc65c74a298d01c3040e4c7c60cb2d5ac38618464",
+                "matchesSource": true
+              },
+              {
+                "alt": "小红书",
+                "package": "com.xingin.xhs",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "redbook.png",
+                "sha256": "f2d22875c6eb2171a8ae2312d0b15dbf305f56ced4e09d7fe00fad1a8bb5aac8",
+                "matchesSource": true
+              },
+              {
+                "alt": "Reddit",
+                "package": "com.reddit.frontpage",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "reddit.png",
+                "sha256": "269acd760e950585dffa9716e0b66d7efd4ee4b18a1cb7c82d39b87919f6aa45",
+                "matchesSource": true
+              },
+              {
+                "alt": "Spotify",
+                "package": "com.spotify.music",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "spotify.png",
+                "sha256": "e2587d6240367c520d0231ddabf21a1957f278271df71118f56f525cc892ed45",
+                "matchesSource": true
+              },
+              {
+                "alt": "腾讯会议",
+                "package": "com.tencent.wemeet.app",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "tencent_meeting.png",
+                "sha256": "4a3286c13e2ed15d4bcf36a31a7fb1bdea28bf8133e13245af0a3fa4f8f5d44b",
+                "matchesSource": true
+              },
+              {
+                "alt": "天气",
+                "package": "com.miui.weather2",
+                "loaded": true,
+                "natural": [
+                  273,
+                  271
+                ],
+                "asset": "weather-harmony7.png",
+                "sha256": "8ce24fbe60c866e26d6553adbba025939c07f32733a3ead43db50d0f9dc8c56b",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信读书",
+                "package": "com.tencent.weread",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat_reading.png",
+                "sha256": "97562854de04596a679e7c3caa5a3bc597b9c6e5d014085bb4a9785b32bc616f",
+                "matchesSource": true
+              },
+              {
+                "alt": "X",
+                "package": "com.twitter.android",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "x.png",
+                "sha256": "d4b117ef4cbc79e5e773e58ef93e6292f7f48eace78ede229bbb5c3af9313cc3",
+                "matchesSource": true
+              },
+              {
+                "alt": "计算器2",
+                "package": "com.android.calculator2",
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": "harmony-reference-calculator.png",
+                "sha256": "3fe8f8a0cd19696848619da8386d09751ca6a6afd06185b209b6fc1adbb6ef5c",
+                "matchesSource": true
+              },
+              {
+                "alt": "主题商店",
+                "package": "com.android.thememanager",
+                "loaded": true,
+                "natural": [
+                  301,
+                  303
+                ],
+                "asset": "harmony7-themes.png",
+                "sha256": "c22e73cf8fa285184e0f8201152baffe968eb5afb009bebad3d45a1e066e7c15",
+                "matchesSource": true
+              },
+              {
+                "alt": "电话",
+                "package": "com.android.contacts",
+                "loaded": true,
+                "natural": [
+                  131,
+                  136
+                ],
+                "asset": "phone-user-reference.png",
+                "sha256": "4f85468e46f4924485deb2a97f943a894ab8ef09574de70da35b2d36e573f311",
+                "matchesSource": true
+              },
+              {
+                "alt": "短信",
+                "package": "com.android.mms",
+                "loaded": true,
+                "natural": [
+                  132,
+                  130
+                ],
+                "asset": "messages-user-reference.png",
+                "sha256": "d5f1c9f0e78668c6746414c98f9b1cd7c31e903cd5ed70fb8994cdcb6e8257a2",
+                "matchesSource": true
+              },
+              {
+                "alt": "浏览器",
+                "package": "com.miui.browser",
+                "loaded": true,
+                "natural": [
+                  271,
+                  271
+                ],
+                "asset": "browser-harmony7.png",
+                "sha256": "ca90f6da1b5106353ad06f90105a5819a82f118c0346dd3b6a9fd036ad71cf43",
+                "matchesSource": true
+              },
+              {
+                "alt": "微信",
+                "package": "com.tencent.mm",
+                "loaded": true,
+                "natural": [
+                  512,
+                  512
+                ],
+                "asset": "wechat.png",
+                "sha256": "c81d1a598078b7009b42ef856357924ff007170755956d4d7af527282b90c134",
+                "matchesSource": true
+              },
+              {
+                "alt": "",
+                "package": null,
+                "loaded": true,
+                "natural": [
+                  128,
+                  128
+                ],
+                "asset": null,
+                "sha256": null,
+                "matchesSource": null
+              }
+            ]
+          },
+          {
+            "id": "celia-v1",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&ui=celia-v1&task=meeting-task&v=final-pages-audit",
+            "expectedUI": "celia-v1",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "celia-v1",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "celia-v1",
+                  "hidden": true,
+                  "disabled": true,
+                  "selected": true,
+                  "text": "Celia v1 · 保留版"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "celia-v1"
+              ]
+            }
+          },
+          {
+            "id": "celia-v2",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&ui=celia-v2&task=meeting-task&v=final-pages-audit",
+            "expectedUI": "celia-v2",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "celia-v2",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "celia-v2",
+                  "hidden": true,
+                  "disabled": true,
+                  "selected": true,
+                  "text": "Celia v2 · 连续体验"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "celia-v2"
+              ]
+            }
+          },
+          {
+            "id": "default-reference",
+            "url": "http://127.0.0.1:9360/studio.html?review=reference&task=meeting-task&v=final-pages-audit",
+            "expectedUI": "xiaoyi-v3",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "xiaoyi-v3",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            },
+            "renderedUI": {
+              "values": [
+                "xiaoyi-v3"
+              ]
+            }
+          },
+          {
+            "id": "ordinary-studio",
+            "url": "http://127.0.0.1:9360/studio.html?v=final-pages-audit",
+            "expectedUI": "original",
+            "errors": [],
+            "failedRequests": [],
+            "selector": {
+              "value": "original",
+              "options": [
+                {
+                  "value": "original",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": true,
+                  "text": "原版 · MobileGym"
+                },
+                {
+                  "value": "xiaoyi-v3",
+                  "hidden": false,
+                  "disabled": false,
+                  "selected": false,
+                  "text": "小艺 · Luma V9"
+                }
+              ]
+            }
+          }
+        ],
+        "scope": "Four Xiaoyi reference task desktops entered by explicit Desktop control; reference/default/legacy UI selection and selected app artwork registry. This report does not accept the surface=home bootstrap before the parent fix.",
+        "testExpectationCorrection": "Ordinary live Studio defaults to original; only reference mode was required to default to Xiaoyi. Corrected the test expectation using the recorded selector value; no production source change.",
+        "knownOutsideScope": "surface=home initially remained in notifications in this served candidate; parent is applying a bootstrap-ready fix and verifying that explicit entry independently."
+      },
+      "final-widgets-verification.json": {
+        "checks": [
+          "three native widgets and honest unknown weather",
+          "Weather widget opens actual App and returns with its cache",
+          "zero/Fahrenheit, overcast glyph and upcoming event",
+          "English labels/city",
+          "maximum OS text grows typography and outer card bounds stay contained",
+          "maximum text: two full calendar title lines and 100F temperature/artwork contained",
+          "frozen midnight jump and previous-day weather flagged",
+          "long-press/remove; fake resize absent",
+          "picker displays and adds modern Calendar",
+          "Calendar widget opens actual App",
+          "loading a legacy saved layout renders modern widgets and exactly preserves items/screens/hotseat",
+          "reduced transparency/motion rendered"
+        ],
+        "errors": [],
+        "limitations": [
+          "Deterministic replay with isolated browser state injection; not live model or device testing.",
+          "Static Harmony launcher artwork is intentional and is not tested for clock/calendar live changes.",
+          "Embedded mobile localStorage is intentionally ephemeral; legacy layout fixture is seeded at document initialization to test import/render compatibility, not refresh persistence."
+        ],
+        "build": {
+          "mobileHtmlSha256": "bc117c656e8f04c316ae3cd9bf40f0a5dd1ffdefad5a42779a85e6fdfb67a8c9",
+          "studioHtmlSha256": "4ea7e073be0c536a5a89831c774d410a16cdd2c223a03ae4cfbafffac1014173",
+          "mobileScripts": [
+            "http://127.0.0.1:9360/assets/mobile-lFon_YWb.js"
+          ],
+          "studioScripts": [
+            "http://127.0.0.1:9360/assets/studio-Cks_in84.js"
+          ]
+        },
+        "weatherAfterOpen": "海淀区 中关村街道21°晴高 26°  低 7°更新于 16:43",
+        "weatherSymbol": {
+          "inline": true,
+          "naturalWidth": 96,
+          "verifiedSource": "os/assets/weather-icons/ICt_Cloudy.png"
+        },
+        "largeSize": 16.9,
+        "largeBounds": [
+          {
+            "kind": "clock",
+            "h": 164,
+            "content": 164,
+            "w": 318,
+            "contentW": 318
+          },
+          {
+            "kind": "weather",
+            "h": 164,
+            "content": 164,
+            "w": 151,
+            "contentW": 151
+          },
+          {
+            "kind": "calendar",
+            "h": 164,
+            "content": 164,
+            "w": 151,
+            "contentW": 151
+          }
+        ],
+        "maxFontGeometry": {
+          "calendar": {
+            "widget": {
+              "left": 178.4070281982422,
+              "top": 243.18515014648438,
+              "width": 143.83592224121094,
+              "height": 155.81484985351562,
+              "bottom": 399,
+              "right": 322.2429504394531
+            },
+            "event": {
+              "left": 190.7570343017578,
+              "top": 319.30389404296875,
+              "width": 119.13594055175781,
+              "height": 59.538299560546875,
+              "bottom": 378.8421936035156,
+              "right": 309.8929748535156
+            },
+            "title": {
+              "left": 200.2570343017578,
+              "top": 338.8531188964844,
+              "width": 109.63594055175781,
+              "height": 39.98907470703125,
+              "bottom": 378.8421936035156,
+              "right": 309.8929748535156
+            },
+            "titleClientHeight": 42,
+            "titleScrollHeight": 84,
+            "lineHeight": "21.06px",
+            "lineClamp": "2",
+            "lineRects": [
+              {
+                "left": 200.2570343017578,
+                "top": 339.8031311035156,
+                "right": 306.078125,
+                "bottom": 356.9031066894531,
+                "height": 17.0999755859375
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 359.7976379394531,
+                "right": 290.9671936035156,
+                "bottom": 376.89764404296875,
+                "height": 17.100006103515625
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 379.79217529296875,
+                "right": 306.078125,
+                "bottom": 396.8921813964844,
+                "height": 17.100006103515625
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 399.7867126464844,
+                "right": 275.8414001464844,
+                "bottom": 416.88671875,
+                "height": 17.100006103515625
+              }
+            ],
+            "uniqueLines": [
+              {
+                "left": 200.2570343017578,
+                "top": 339.8031311035156,
+                "right": 306.078125,
+                "bottom": 356.9031066894531,
+                "height": 17.0999755859375
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 359.7976379394531,
+                "right": 290.9671936035156,
+                "bottom": 376.89764404296875,
+                "height": 17.100006103515625
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 379.79217529296875,
+                "right": 306.078125,
+                "bottom": 396.8921813964844,
+                "height": 17.100006103515625
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 399.7867126464844,
+                "right": 275.8414001464844,
+                "bottom": 416.88671875,
+                "height": 17.100006103515625
+              }
+            ],
+            "text": "产品会议：确认资料与演示方案，并检查交付版本和反馈"
+          },
+          "weather": {
+            "widget": {
+              "left": 19.757030487060547,
+              "top": 243.18515014648438,
+              "width": 143.8359375,
+              "height": 155.81484985351562,
+              "bottom": 399,
+              "right": 163.59296798706055
+            },
+            "temperature": {
+              "left": 32.10702896118164,
+              "top": 280.4281311035156,
+              "width": 103.43125915527344,
+              "height": 42.883575439453125,
+              "bottom": 323.31170654296875,
+              "right": 135.53828811645508
+            },
+            "symbol": {
+              "left": 125.59296417236328,
+              "top": 253.63514709472656,
+              "width": 26.599998474121094,
+              "height": 26.599990844726562,
+              "bottom": 280.2351379394531,
+              "right": 152.19296264648438
+            },
+            "label": {
+              "left": 32.10702896118164,
+              "top": 255.53515625,
+              "width": 50.839847564697266,
+              "height": 19.192962646484375,
+              "bottom": 274.7281188964844,
+              "right": 82.9468765258789
+            },
+            "clientWidth": 151,
+            "scrollWidth": 151,
+            "text": "Beijing100°FOvercastH 100°  L 79°Updated 16:43"
+          }
+        },
+        "legacyFixture": {
+          "version": 1,
+          "grid": {
+            "columns": 4,
+            "rows": 6
+          },
+          "screens": [
+            {
+              "id": "screen_1",
+              "placements": [
+                {
+                  "itemId": "widget_clock_6fb32902-d2c9-43d3-a6b2-ce90bce65cca",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 0,
+                  "spanX": 4,
+                  "spanY": 2,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "widget_weather_a9306a9e-102b-47c0-9a51-19c023e1fbe4",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 2,
+                  "spanX": 2,
+                  "spanY": 2,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "widget_calendar_8d7a63c3-9662-4a88-be6a-28a119ffdc1e",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 2,
+                  "spanX": 2,
+                  "spanY": 2,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_calculator_fa1461c3-ce8e-4329-87c2-6c97ad92a16c",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_compass_46cb9c75-486f-460a-88cb-439852f6f4a7",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_notes_00f60adb-3ba4-47d7-925f-28acb05d0358",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_file_manager_e5224aa2-d5fb-4e3b-b652-56375c401411",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_settings_1f4773f9-8dfd-4f81-890e-198ae03cfbfb",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_gallery_ee8f5de6-1e87-4ff7-acad-00f7c80ab815",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_calendar_71afc98a-055c-4187-b4a4-575e603d4a52",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_clock_093def0a-6b46-47b7-87f0-d2e71e40126f",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                }
+              ]
+            },
+            {
+              "id": "screen_2",
+              "placements": [
+                {
+                  "itemId": "app_alipay_8bf4c330-c5e5-4857-a5cb-bfd93bdf0c59",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_bilibili_e270f917-08f3-41ab-bf7e-c15c0637dca3",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_ebay_351d0e30-c647-4183-b30d-e5f93a8a3efa",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_email_38aaf590-568a-4cb4-850c-55e94b99bb23",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_map_4835754e-0715-4718-a831-c1a77291de86",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_railway12306_371c55ba-26de-486e-af75-20801cd5ae1f",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_redbook_328464a1-d2e7-480c-8dba-25abcd937b5c",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_reddit_a3eddc2d-f5ca-4155-b3c1-41a0c604cc36",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_spotify_6abc4a22-085b-4a6b-aa40-8ee928f2dc3a",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_tencent_meeting_44dcce3b-925d-475f-a147-a6642f03e729",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_weather_eea7b6c1-ff16-4b31-a352-c518663573b6",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_wechat_reading_5a7f0a34-8c04-4464-bc39-4870480ff94e",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_x_074fbadc-fb81-4e22-8852-3ea8a182824b",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_answer_sheet_837a5879-27fc-4e73-92c1-3afe1878e8bc",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_calculator2_b05026d2-7b76-430e-b87b-37653030baf3",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_theme_store_df3eca2a-4c89-4976-9c33-3d290413ce1f",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                }
+              ]
+            }
+          ],
+          "hotseat": [
+            {
+              "itemId": "app_contacts_3e94baec-41cb-4ce2-bc74-35a84edec54a",
+              "container": "hotseat",
+              "cellX": 0,
+              "cellY": 0,
+              "spanX": 1,
+              "spanY": 1
+            },
+            {
+              "itemId": "app_sms_6205934a-7a4f-46cd-82f9-5dc66c6d4c33",
+              "container": "hotseat",
+              "cellX": 1,
+              "cellY": 0,
+              "spanX": 1,
+              "spanY": 1
+            },
+            {
+              "itemId": "app_browser_e286436a-816d-47db-9bd0-3c05d851f9e6",
+              "container": "hotseat",
+              "cellX": 2,
+              "cellY": 0,
+              "spanX": 1,
+              "spanY": 1
+            },
+            {
+              "itemId": "app_wechat_bf184439-bb76-4acf-aca1-5b8a05550bec",
+              "container": "hotseat",
+              "cellX": 3,
+              "cellY": 0,
+              "spanX": 1,
+              "spanY": 1
+            }
+          ],
+          "items": {
+            "widget_clock_6fb32902-d2c9-43d3-a6b2-ce90bce65cca": {
+              "id": "widget_clock_6fb32902-d2c9-43d3-a6b2-ce90bce65cca",
+              "kind": "widget",
+              "widgetType": "clock"
+            },
+            "widget_weather_a9306a9e-102b-47c0-9a51-19c023e1fbe4": {
+              "id": "widget_weather_a9306a9e-102b-47c0-9a51-19c023e1fbe4",
+              "kind": "widget",
+              "widgetType": "wmr",
+              "widgetId": "b8006e83-c497-4642-9815-f674b82842b0",
+              "variant": "widget_2x2",
+              "previewUrl": ""
+            },
+            "app_calculator_fa1461c3-ce8e-4329-87c2-6c97ad92a16c": {
+              "id": "app_calculator_fa1461c3-ce8e-4329-87c2-6c97ad92a16c",
+              "kind": "app",
+              "appId": "calculator"
+            },
+            "app_compass_46cb9c75-486f-460a-88cb-439852f6f4a7": {
+              "id": "app_compass_46cb9c75-486f-460a-88cb-439852f6f4a7",
+              "kind": "app",
+              "appId": "compass"
+            },
+            "app_notes_00f60adb-3ba4-47d7-925f-28acb05d0358": {
+              "id": "app_notes_00f60adb-3ba4-47d7-925f-28acb05d0358",
+              "kind": "app",
+              "appId": "notes"
+            },
+            "app_file_manager_e5224aa2-d5fb-4e3b-b652-56375c401411": {
+              "id": "app_file_manager_e5224aa2-d5fb-4e3b-b652-56375c401411",
+              "kind": "app",
+              "appId": "file_manager"
+            },
+            "app_settings_1f4773f9-8dfd-4f81-890e-198ae03cfbfb": {
+              "id": "app_settings_1f4773f9-8dfd-4f81-890e-198ae03cfbfb",
+              "kind": "app",
+              "appId": "settings"
+            },
+            "app_gallery_ee8f5de6-1e87-4ff7-acad-00f7c80ab815": {
+              "id": "app_gallery_ee8f5de6-1e87-4ff7-acad-00f7c80ab815",
+              "kind": "app",
+              "appId": "gallery"
+            },
+            "app_calendar_71afc98a-055c-4187-b4a4-575e603d4a52": {
+              "id": "app_calendar_71afc98a-055c-4187-b4a4-575e603d4a52",
+              "kind": "app",
+              "appId": "calendar"
+            },
+            "app_clock_093def0a-6b46-47b7-87f0-d2e71e40126f": {
+              "id": "app_clock_093def0a-6b46-47b7-87f0-d2e71e40126f",
+              "kind": "app",
+              "appId": "clock"
+            },
+            "app_alipay_8bf4c330-c5e5-4857-a5cb-bfd93bdf0c59": {
+              "id": "app_alipay_8bf4c330-c5e5-4857-a5cb-bfd93bdf0c59",
+              "kind": "app",
+              "appId": "alipay"
+            },
+            "app_bilibili_e270f917-08f3-41ab-bf7e-c15c0637dca3": {
+              "id": "app_bilibili_e270f917-08f3-41ab-bf7e-c15c0637dca3",
+              "kind": "app",
+              "appId": "bilibili"
+            },
+            "app_ebay_351d0e30-c647-4183-b30d-e5f93a8a3efa": {
+              "id": "app_ebay_351d0e30-c647-4183-b30d-e5f93a8a3efa",
+              "kind": "app",
+              "appId": "ebay"
+            },
+            "app_email_38aaf590-568a-4cb4-850c-55e94b99bb23": {
+              "id": "app_email_38aaf590-568a-4cb4-850c-55e94b99bb23",
+              "kind": "app",
+              "appId": "email"
+            },
+            "app_map_4835754e-0715-4718-a831-c1a77291de86": {
+              "id": "app_map_4835754e-0715-4718-a831-c1a77291de86",
+              "kind": "app",
+              "appId": "map"
+            },
+            "app_railway12306_371c55ba-26de-486e-af75-20801cd5ae1f": {
+              "id": "app_railway12306_371c55ba-26de-486e-af75-20801cd5ae1f",
+              "kind": "app",
+              "appId": "railway12306"
+            },
+            "app_redbook_328464a1-d2e7-480c-8dba-25abcd937b5c": {
+              "id": "app_redbook_328464a1-d2e7-480c-8dba-25abcd937b5c",
+              "kind": "app",
+              "appId": "redbook"
+            },
+            "app_reddit_a3eddc2d-f5ca-4155-b3c1-41a0c604cc36": {
+              "id": "app_reddit_a3eddc2d-f5ca-4155-b3c1-41a0c604cc36",
+              "kind": "app",
+              "appId": "reddit"
+            },
+            "app_spotify_6abc4a22-085b-4a6b-aa40-8ee928f2dc3a": {
+              "id": "app_spotify_6abc4a22-085b-4a6b-aa40-8ee928f2dc3a",
+              "kind": "app",
+              "appId": "spotify"
+            },
+            "app_tencent_meeting_44dcce3b-925d-475f-a147-a6642f03e729": {
+              "id": "app_tencent_meeting_44dcce3b-925d-475f-a147-a6642f03e729",
+              "kind": "app",
+              "appId": "tencent_meeting"
+            },
+            "app_weather_eea7b6c1-ff16-4b31-a352-c518663573b6": {
+              "id": "app_weather_eea7b6c1-ff16-4b31-a352-c518663573b6",
+              "kind": "app",
+              "appId": "weather"
+            },
+            "app_wechat_reading_5a7f0a34-8c04-4464-bc39-4870480ff94e": {
+              "id": "app_wechat_reading_5a7f0a34-8c04-4464-bc39-4870480ff94e",
+              "kind": "app",
+              "appId": "wechat_reading"
+            },
+            "app_x_074fbadc-fb81-4e22-8852-3ea8a182824b": {
+              "id": "app_x_074fbadc-fb81-4e22-8852-3ea8a182824b",
+              "kind": "app",
+              "appId": "x"
+            },
+            "app_answer_sheet_837a5879-27fc-4e73-92c1-3afe1878e8bc": {
+              "id": "app_answer_sheet_837a5879-27fc-4e73-92c1-3afe1878e8bc",
+              "kind": "app",
+              "appId": "answer_sheet"
+            },
+            "app_calculator2_b05026d2-7b76-430e-b87b-37653030baf3": {
+              "id": "app_calculator2_b05026d2-7b76-430e-b87b-37653030baf3",
+              "kind": "app",
+              "appId": "calculator2"
+            },
+            "app_theme_store_df3eca2a-4c89-4976-9c33-3d290413ce1f": {
+              "id": "app_theme_store_df3eca2a-4c89-4976-9c33-3d290413ce1f",
+              "kind": "app",
+              "appId": "theme_store"
+            },
+            "app_contacts_3e94baec-41cb-4ce2-bc74-35a84edec54a": {
+              "id": "app_contacts_3e94baec-41cb-4ce2-bc74-35a84edec54a",
+              "kind": "app",
+              "appId": "contacts"
+            },
+            "app_sms_6205934a-7a4f-46cd-82f9-5dc66c6d4c33": {
+              "id": "app_sms_6205934a-7a4f-46cd-82f9-5dc66c6d4c33",
+              "kind": "app",
+              "appId": "sms"
+            },
+            "app_browser_e286436a-816d-47db-9bd0-3c05d851f9e6": {
+              "id": "app_browser_e286436a-816d-47db-9bd0-3c05d851f9e6",
+              "kind": "app",
+              "appId": "browser"
+            },
+            "app_wechat_bf184439-bb76-4acf-aca1-5b8a05550bec": {
+              "id": "app_wechat_bf184439-bb76-4acf-aca1-5b8a05550bec",
+              "kind": "app",
+              "appId": "wechat"
+            },
+            "widget_calendar_8d7a63c3-9662-4a88-be6a-28a119ffdc1e": {
+              "id": "widget_calendar_8d7a63c3-9662-4a88-be6a-28a119ffdc1e",
+              "kind": "widget",
+              "widgetType": "wmr",
+              "widgetId": "5a6b76c4-cefa-45d7-8f2d-e39d3c4639f5",
+              "variant": "widget_2x2",
+              "previewUrl": ""
+            }
+          },
+          "folders": {},
+          "wallpaper": {
+            "kind": "image",
+            "imageUrl": "/cdn/themes/af0f7f90-04fb-417b-941e-ae7b549fe5e5/wallpaper/default.jpg"
+          },
+          "hiddenApps": []
+        },
+        "legacyPreserved": {
+          "itemIds": [
+            "widget_clock_6fb32902-d2c9-43d3-a6b2-ce90bce65cca",
+            "widget_weather_a9306a9e-102b-47c0-9a51-19c023e1fbe4",
+            "app_calculator_fa1461c3-ce8e-4329-87c2-6c97ad92a16c",
+            "app_compass_46cb9c75-486f-460a-88cb-439852f6f4a7",
+            "app_notes_00f60adb-3ba4-47d7-925f-28acb05d0358",
+            "app_file_manager_e5224aa2-d5fb-4e3b-b652-56375c401411",
+            "app_settings_1f4773f9-8dfd-4f81-890e-198ae03cfbfb",
+            "app_gallery_ee8f5de6-1e87-4ff7-acad-00f7c80ab815",
+            "app_calendar_71afc98a-055c-4187-b4a4-575e603d4a52",
+            "app_clock_093def0a-6b46-47b7-87f0-d2e71e40126f",
+            "app_alipay_8bf4c330-c5e5-4857-a5cb-bfd93bdf0c59",
+            "app_bilibili_e270f917-08f3-41ab-bf7e-c15c0637dca3",
+            "app_ebay_351d0e30-c647-4183-b30d-e5f93a8a3efa",
+            "app_email_38aaf590-568a-4cb4-850c-55e94b99bb23",
+            "app_map_4835754e-0715-4718-a831-c1a77291de86",
+            "app_railway12306_371c55ba-26de-486e-af75-20801cd5ae1f",
+            "app_redbook_328464a1-d2e7-480c-8dba-25abcd937b5c",
+            "app_reddit_a3eddc2d-f5ca-4155-b3c1-41a0c604cc36",
+            "app_spotify_6abc4a22-085b-4a6b-aa40-8ee928f2dc3a",
+            "app_tencent_meeting_44dcce3b-925d-475f-a147-a6642f03e729",
+            "app_weather_eea7b6c1-ff16-4b31-a352-c518663573b6",
+            "app_wechat_reading_5a7f0a34-8c04-4464-bc39-4870480ff94e",
+            "app_x_074fbadc-fb81-4e22-8852-3ea8a182824b",
+            "app_answer_sheet_837a5879-27fc-4e73-92c1-3afe1878e8bc",
+            "app_calculator2_b05026d2-7b76-430e-b87b-37653030baf3",
+            "app_theme_store_df3eca2a-4c89-4976-9c33-3d290413ce1f",
+            "app_contacts_3e94baec-41cb-4ce2-bc74-35a84edec54a",
+            "app_sms_6205934a-7a4f-46cd-82f9-5dc66c6d4c33",
+            "app_browser_e286436a-816d-47db-9bd0-3c05d851f9e6",
+            "app_wechat_bf184439-bb76-4acf-aca1-5b8a05550bec",
+            "widget_calendar_8d7a63c3-9662-4a88-be6a-28a119ffdc1e"
+          ],
+          "screens": [
+            {
+              "id": "screen_1",
+              "placements": [
+                {
+                  "itemId": "widget_clock_6fb32902-d2c9-43d3-a6b2-ce90bce65cca",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 0,
+                  "spanX": 4,
+                  "spanY": 2,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "widget_weather_a9306a9e-102b-47c0-9a51-19c023e1fbe4",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 2,
+                  "spanX": 2,
+                  "spanY": 2,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "widget_calendar_8d7a63c3-9662-4a88-be6a-28a119ffdc1e",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 2,
+                  "spanX": 2,
+                  "spanY": 2,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_calculator_fa1461c3-ce8e-4329-87c2-6c97ad92a16c",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_compass_46cb9c75-486f-460a-88cb-439852f6f4a7",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_notes_00f60adb-3ba4-47d7-925f-28acb05d0358",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_file_manager_e5224aa2-d5fb-4e3b-b652-56375c401411",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 4,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_settings_1f4773f9-8dfd-4f81-890e-198ae03cfbfb",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_gallery_ee8f5de6-1e87-4ff7-acad-00f7c80ab815",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_calendar_71afc98a-055c-4187-b4a4-575e603d4a52",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                },
+                {
+                  "itemId": "app_clock_093def0a-6b46-47b7-87f0-d2e71e40126f",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 5,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_1"
+                }
+              ]
+            },
+            {
+              "id": "screen_2",
+              "placements": [
+                {
+                  "itemId": "app_alipay_8bf4c330-c5e5-4857-a5cb-bfd93bdf0c59",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_bilibili_e270f917-08f3-41ab-bf7e-c15c0637dca3",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_ebay_351d0e30-c647-4183-b30d-e5f93a8a3efa",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_email_38aaf590-568a-4cb4-850c-55e94b99bb23",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 0,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_map_4835754e-0715-4718-a831-c1a77291de86",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_railway12306_371c55ba-26de-486e-af75-20801cd5ae1f",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_redbook_328464a1-d2e7-480c-8dba-25abcd937b5c",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_reddit_a3eddc2d-f5ca-4155-b3c1-41a0c604cc36",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 1,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_spotify_6abc4a22-085b-4a6b-aa40-8ee928f2dc3a",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_tencent_meeting_44dcce3b-925d-475f-a147-a6642f03e729",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_weather_eea7b6c1-ff16-4b31-a352-c518663573b6",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_wechat_reading_5a7f0a34-8c04-4464-bc39-4870480ff94e",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 2,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_x_074fbadc-fb81-4e22-8852-3ea8a182824b",
+                  "container": "workspace",
+                  "cellX": 0,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_answer_sheet_837a5879-27fc-4e73-92c1-3afe1878e8bc",
+                  "container": "workspace",
+                  "cellX": 1,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_calculator2_b05026d2-7b76-430e-b87b-37653030baf3",
+                  "container": "workspace",
+                  "cellX": 2,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                },
+                {
+                  "itemId": "app_theme_store_df3eca2a-4c89-4976-9c33-3d290413ce1f",
+                  "container": "workspace",
+                  "cellX": 3,
+                  "cellY": 3,
+                  "spanX": 1,
+                  "spanY": 1,
+                  "screenId": "screen_2"
+                }
+              ]
+            }
+          ]
+        },
+        "result": "visual-defect-confirmed",
+        "mainWorkflowResult": "pass",
+        "edgeChecks": [
+          {
+            "name": "maximum text + long title + multiple upcoming events",
+            "result": "fail",
+            "reason": "The more-events footnote has no bottom inset and slightly extends below the card clip.",
+            "cardBottom": 399,
+            "footnoteBoxBottom": 401.24139404296875,
+            "footnoteTextLineBottom": 399.7421875,
+            "screenshot": "final-max-font-many-events.png",
+            "geometry": "final-many-events-geometry.json"
+          }
+        ],
+        "additionalEdgeGeometry": {
+          "calendar": {
+            "widget": {
+              "x": 178.4070281982422,
+              "y": 243.18515014648438,
+              "w": 143.83592224121094,
+              "h": 155.81484985351562,
+              "bottom": 399,
+              "right": 322.2429504394531
+            },
+            "event": {
+              "x": 190.7570343017578,
+              "y": 319.30389404296875,
+              "w": 119.13594055175781,
+              "h": 59.538299560546875,
+              "bottom": 378.8421936035156,
+              "right": 309.8929748535156
+            },
+            "title": {
+              "x": 200.2570343017578,
+              "y": 338.8531188964844,
+              "w": 109.63594055175781,
+              "h": 39.98907470703125,
+              "bottom": 378.8421936035156,
+              "right": 309.8929748535156
+            },
+            "footnote": {
+              "x": 190.7570343017578,
+              "y": 378.8421936035156,
+              "w": 43.58123779296875,
+              "h": 22.399200439453125,
+              "bottom": 401.24139404296875,
+              "right": 234.33827209472656
+            },
+            "footnoteText": "2 more",
+            "footnoteLineRects": [
+              {
+                "top": 383.5921936035156,
+                "bottom": 399.7421875,
+                "right": 234.33827209472656,
+                "left": 190.7570343017578
+              }
+            ],
+            "titleClientHeight": 42,
+            "titleScrollHeight": 84,
+            "lineHeight": "21.06px",
+            "lineRects": [
+              {
+                "top": 339.8031311035156,
+                "bottom": 356.9031066894531,
+                "height": 17.0999755859375
+              },
+              {
+                "top": 359.7976379394531,
+                "bottom": 376.89764404296875,
+                "height": 17.100006103515625
+              },
+              {
+                "top": 379.79217529296875,
+                "bottom": 396.8921813964844,
+                "height": 17.100006103515625
+              },
+              {
+                "top": 399.7867126464844,
+                "bottom": 416.88671875,
+                "height": 17.100006103515625
+              }
+            ]
+          },
+          "weather": {
+            "widget": {
+              "x": 19.757030487060547,
+              "y": 243.18515014648438,
+              "w": 143.8359375,
+              "h": 155.81484985351562,
+              "bottom": 399,
+              "right": 163.59296798706055
+            },
+            "temperature": {
+              "x": 32.10702896118164,
+              "y": 280.4281311035156,
+              "w": 103.43125915527344,
+              "h": 42.883575439453125,
+              "bottom": 323.31170654296875,
+              "right": 135.53828811645508
+            },
+            "symbol": {
+              "x": 125.59296417236328,
+              "y": 253.63514709472656,
+              "w": 26.599998474121094,
+              "h": 26.599990844726562,
+              "bottom": 280.2351379394531,
+              "right": 152.19296264648438
+            },
+            "clientWidth": 151,
+            "scrollWidth": 151,
+            "text": "Beijing100°FOvercastH 100°  L 79°Updated 16:43"
+          }
+        },
+        "screenshotsInspected": [
+          "final-world-empty-weather.png",
+          "final-max-font-100F.png",
+          "final-midnight.png",
+          "final-picker.png",
+          "final-max-font-many-events.png"
+        ]
+      },
+      "accepted-edge-verification.json": {
+        "checks": [
+          "maximum font: remaining-event count sits fully inside header without weekday overlap or bottom footnote",
+          "long calendar title shows two complete lines with later clamped lines fully hidden",
+          "100F temperature and weather artwork remain contained and clear of city label"
+        ],
+        "errors": [],
+        "scope": "Focused maximum-font, multiple-event calendar and 100F weather geometry; no full flow rerun.",
+        "build": {
+          "studioHtmlSha256": "0777a3228f567a98a35c12cbe208fa046bb39b96e04f9805cfee9cd3c401100e",
+          "mobileHtmlSha256": "2daa60d7f4b80b9d86768425a11f9b3a55e0d2d048f0b33171bdde73c9d9a026",
+          "mobileScripts": [
+            "http://127.0.0.1:9360/assets/mobile-DFDB-yOm.js"
+          ],
+          "studioScripts": [
+            "http://127.0.0.1:9360/assets/studio-qk_p-OvJ.js"
+          ]
+        },
+        "geometry": {
+          "fontPreference": 100,
+          "fontSize": "16.9px",
+          "calendar": {
+            "widget": {
+              "left": 178.4070281982422,
+              "top": 243.18515014648438,
+              "width": 143.83592224121094,
+              "height": 155.81484985351562,
+              "bottom": 399,
+              "right": 322.2429504394531
+            },
+            "event": {
+              "left": 190.7570343017578,
+              "top": 319.30389404296875,
+              "width": 119.13594055175781,
+              "height": 59.538299560546875,
+              "bottom": 378.8421936035156,
+              "right": 309.8929748535156
+            },
+            "title": {
+              "left": 200.2570343017578,
+              "top": 338.8531188964844,
+              "width": 109.63594055175781,
+              "height": 39.98907470703125,
+              "bottom": 378.8421936035156,
+              "right": 309.8929748535156
+            },
+            "titleLineRects": [
+              {
+                "left": 200.2570343017578,
+                "top": 339.8031311035156,
+                "right": 306.078125,
+                "bottom": 356.9031066894531,
+                "height": 17.0999755859375
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 359.7976379394531,
+                "right": 290.9671936035156,
+                "bottom": 376.89764404296875,
+                "height": 17.100006103515625
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 379.79217529296875,
+                "right": 306.078125,
+                "bottom": 396.8921813964844,
+                "height": 17.100006103515625
+              },
+              {
+                "left": 200.2570343017578,
+                "top": 399.7867126464844,
+                "right": 275.8414001464844,
+                "bottom": 416.88671875,
+                "height": 17.100006103515625
+              }
+            ],
+            "titleClientHeight": 42,
+            "titleScrollHeight": 84,
+            "lineClamp": "2",
+            "heading": {
+              "left": 190.7570343017578,
+              "top": 255.53515625,
+              "width": 119.13594055175781,
+              "height": 20.87030029296875,
+              "bottom": 276.40545654296875,
+              "right": 309.8929748535156
+            },
+            "count": {
+              "left": 266.31170654296875,
+              "top": 256.4554748535156,
+              "width": 43.581268310546875,
+              "height": 19.01483154296875,
+              "bottom": 275.4703063964844,
+              "right": 309.8929748535156
+            },
+            "countLineRects": [
+              {
+                "left": 266.31170654296875,
+                "top": 257.40545654296875,
+                "right": 309.8929748535156,
+                "bottom": 273.5554504394531,
+                "height": 16.149993896484375
+              }
+            ],
+            "countText": "2 more",
+            "weekday": {
+              "left": 190.7570343017578,
+              "top": 255.53515625,
+              "width": 46.728118896484375,
+              "height": 20.87030029296875,
+              "bottom": 276.40545654296875,
+              "right": 237.4851531982422
+            },
+            "bottomFootnoteCount": 0
+          },
+          "weather": {
+            "widget": {
+              "left": 19.757030487060547,
+              "top": 243.18515014648438,
+              "width": 143.8359375,
+              "height": 155.81484985351562,
+              "bottom": 399,
+              "right": 163.59296798706055
+            },
+            "temperature": {
+              "left": 32.10702896118164,
+              "top": 280.4281311035156,
+              "width": 103.43125915527344,
+              "height": 42.883575439453125,
+              "bottom": 323.31170654296875,
+              "right": 135.53828811645508
+            },
+            "symbol": {
+              "left": 125.59296417236328,
+              "top": 253.63514709472656,
+              "width": 26.599998474121094,
+              "height": 26.599990844726562,
+              "bottom": 280.2351379394531,
+              "right": 152.19296264648438
+            },
+            "label": {
+              "left": 32.10702896118164,
+              "top": 255.53515625,
+              "width": 50.839847564697266,
+              "height": 19.192962646484375,
+              "bottom": 274.7281188964844,
+              "right": 82.9468765258789
+            },
+            "clientWidth": 151,
+            "scrollWidth": 151,
+            "text": "Beijing100°FOvercastH 100°  L 79°Updated 16:43"
+          }
+        },
+        "result": "pass",
+        "visualReview": {
+          "screenshot": "accepted-max-font.png",
+          "result": "pass",
+          "observations": [
+            "2 more appears fully within the header, separated from Friday.",
+            "Two title lines end cleanly with an ellipsis and keep bottom inset.",
+            "100F and weather artwork remain fully within the card."
+          ]
+        }
+      },
+      "desktop-entry.json": {
+        "before": {
+          "text": "发消息，或按住说话",
+          "rect": {
+            "x": 13.300000190734863,
+            "y": 690.3679809570312,
+            "width": 315.3999938964844,
+            "height": 43.98199462890625,
+            "top": 690.3679809570312,
+            "right": 328.69999408721924,
+            "bottom": 734.3499755859375,
+            "left": 13.300000190734863
+          },
+          "form": {
+            "x": 13.300000190734863,
+            "y": 690.3679809570312,
+            "width": 315.3999938964844,
+            "height": 43.98199462890625,
+            "top": 690.3679809570312,
+            "right": 328.69999408721924,
+            "bottom": 734.3499755859375,
+            "left": 13.300000190734863
+          }
+        },
+        "typing": {
+          "rect": {
+            "x": 13.300000190734863,
+            "y": 385.13592529296875,
+            "width": 315.3999938964844,
+            "height": 63.264068603515625,
+            "top": 385.13592529296875,
+            "right": 328.69999408721924,
+            "bottom": 448.3999938964844,
+            "left": 13.300000190734863
+          },
+          "text": "把会议资料整理一下"
+        },
+        "errors": []
+      },
+      "entry-transport.json": {
+        "mode": "isolated synthetic parent transport; no server/model/actions invoked",
+        "checks": [
+          "one in-place submission",
+          "empty visible-notification context on desktop",
+          "exact queued-turn feedback",
+          "follow-up retains parent turn",
+          "no chat navigation",
+          "explicit proposal opens existing detail"
+        ]
+      },
+      "home-deeplink.json": {
+        "result": "pass",
+        "scenario": "explicit home link waits until OS surface is ready",
+        "scripts": [
+          "http://127.0.0.1:9360/assets/mobile-DFDB-yOm.js"
+        ]
+      }
+    }
+  },
+  "assets": {
+    "system": "8 official HarmonyOS7 visuals + 6 owner-reference assets with unverified OS build",
+    "thirdParty": "12 authentic publisher logos retained",
+    "manifest": "n2a/os/assets/app-icons/sources.json",
+    "manifestSha256": "35073768a50b1ac9bc45ddf9f7ba4726ea59809cc37e27085ade887b6704b45e",
+    "previewSha256": "6c03a002005df08e3b0a89952e08ec3149f1c2c1652e27f498646dbfb3190fb7"
+  },
+  "limitations": [
+    "No live model task, hardware/native HarmonyOS, real microphone accuracy or long-term validation performed.",
+    "Static app identity clock/calendar artwork is not live time; widgets/status are live.",
+    "Studio embedded local storage is ephemeral; legacy import test seeds saved layout before startup.",
+    "Home currently uses existing overview interaction surface enum.",
+    "Reference replay is read-only; submission tests use isolated synthetic parent transport.",
+    "Main browser flow/page audits preceded final header-count/bootstrap fixes; focused acceptance/deep-link/transport checks cover those later changes.",
+    "Owner-reference assets are not claimed to be the latest OS; Files source is native92x93."
+  ],
+  "resourceSharing": {
+    "identicalFilesHardlinked": 1272,
+    "logicalDuplicateBytes": 983052170,
+    "allBuildPathsAndBytesPreserved": true
+  }
+}

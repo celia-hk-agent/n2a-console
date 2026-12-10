@@ -1,0 +1,63 @@
+{
+  "reviewedAt": "2026-11-11",
+  "sourceBaseline": "06c478443550f64ebc614f62f66ad381f463b934",
+  "scope": "Documentation-only illustrated OS UI/UX specification. Phone UI, Runtime, Agent and task behavior unchanged.",
+  "uiShown": {
+    "variant": "xiaoyi-v3",
+    "revision": "2026.11.11.7",
+    "captureManifest": "../reference/product-ui/sources.json",
+    "cropManifest": "../reference/design-guide/sources.json",
+    "evidenceClass": "read-only deterministic scenario"
+  },
+  "sourceSha256": {
+    "n2a/design-system/MASTER.md": "fc7c1ee690d64fda62068cb7224d19791d3313c8b39c1c0ed0c4fbed55933e60",
+    "n2a/design-system/MASTER.zh-CN.md": "a9fa53c88a8b48e108932e6dbb4ecde42491240e6d5c1001d865903d912793a6",
+    "n2a/infra/designGuide.css": "2138c92a7b57abcd3defd57472de5efe0dcfc803ef1d0ca64991d0aa1501ef56",
+    "n2a/infra/main.ts": "26771b16ff305f790632c79da14b6e87929bba80b96dea5b6c719af10c04a3b1",
+    "n2a/infra/documents.ts": "1fad06bd0825aa3a4e70f7f0bf5ed0498fb7d6ee5d4533f44aa8dd55fb1207b6",
+    "n2a/infra/documentLocales.json": "584f7101ee18ecf9129ad30af8a9f403fddad009ac445cedea6257467d4a81e8"
+  },
+  "preservation": "All prior normative paragraphs and all twelve canonical headings retained verbatim in both languages; historical builds retained.",
+  "checks": {
+    "vitest": {
+      "passed": 13,
+      "command": "npx vitest run tests/infraDocuments.test.ts tests/infraLocales.test.ts"
+    },
+    "documentationCheckerTests": {
+      "passed": 10,
+      "command": "python3 -m unittest discover -s scripts/tests -p 'test_engineering_docs.py'"
+    },
+    "browser": {
+      "origin": "http://127.0.0.1:9360",
+      "checks": [
+        "Project → design specification opens illustrated Chinese default",
+        "Twelve canonical sections/TOC entries retained; thirteen diagrams or annotated panels",
+        "Ten screenshot placements load with alt text and full-size links; eight unique assets",
+        "Capture provenance and exact-crop provenance resolve",
+        "Complete approval rules expand/collapse by keyboard without losing normative text",
+        "Implemented, target, scenario and unverified acceptance boundaries explicitly labeled",
+        "Desktop layout fits the document column",
+        "Dark theme uses shared readable colors",
+        "English companion matches diagrams, assets and stable section anchors",
+        "Switching back to Chinese preserves section",
+        "Search returns visible content once per source and omits HTML class/markup noise",
+        "390px and 320px layouts have no page overflow; phone gallery supports keyboard horizontal browsing",
+        "Print reveals complete rules including collapsed details",
+        "Product introduction keeps its existing gallery and independent styling",
+        "Existing API reader and catalog still load",
+        "No page exceptions or failing content requests"
+      ],
+      "errors": [],
+      "passed": true
+    },
+    "build": "Documentation-only Vite build passed; existing large-bundle warning remains."
+  },
+  "localEvidence": "n2a/runs/design-guide-20261111/; deployment.json contains exact published HTML and unchanged Studio/mobile/runtime/catalog hashes.",
+  "localBackup": "n2a/runs/ui-backups/pre-design-guide-20261111/",
+  "automationNotes": "Initial attempts encountered offscreen smooth-scroll timing and a Puppeteer empty-fill that did not dispatch input. Corrected to visible language controls and the actual Escape search-clear interaction. Failed attempts retained locally; final browser checks use normal user controls.",
+  "limits": [
+    "Browser documentation checks do not validate phone or Agent behavior.",
+    "Screenshots are fixtures, not live markets, searches or deliveries.",
+    "Device, accessibility certification and long-term validation remain outstanding."
+  ]
+}

@@ -1,0 +1,1101 @@
+{
+  "schema_version": 1,
+  "scope": "Cross-component canonical entry points. Domain indexes own deeper references; registry lifecycle does not assert implementation acceptance.",
+  "documents": [
+    {
+      "id": "launcher-ui",
+      "path": "n2a/docs/api/launcher-widgets.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / OS",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "ui-variants",
+        "delivery"
+      ]
+    },
+    {
+      "id": "project",
+      "path": "README.md",
+      "kind": "index",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-18",
+      "check_links": true
+    },
+    {
+      "id": "agent-rules",
+      "path": "AGENTS.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "team-index",
+      "path": "planning/README.md",
+      "kind": "index",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-18",
+      "check_links": true
+    },
+    {
+      "id": "delivery",
+      "path": "planning/STATUS.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-18",
+      "check_links": true
+    },
+    {
+      "id": "maintenance",
+      "path": "n2a/docs/engineering/maintenance.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "operations",
+      "path": "n2a/docs/engineering/local-operations.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Infra",
+      "reviewed_at": "2026-11-18",
+      "check_links": true
+    },
+    {
+      "id": "decisions",
+      "path": "n2a/docs/engineering/decisions/README.md",
+      "kind": "index",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-07",
+      "check_links": true
+    },
+    {
+      "id": "adr-0001",
+      "path": "n2a/docs/engineering/decisions/0001-document-and-evidence-lifecycle.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "change-template",
+      "path": "n2a/docs/engineering/change-template.md",
+      "kind": "template",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "api-index",
+      "path": "n2a/docs/README.md",
+      "kind": "index",
+      "status": "active",
+      "owner": "Platform",
+      "reviewed_at": "2026-11-07",
+      "check_links": true
+    },
+    {
+      "id": "contributing",
+      "path": "n2a/CONTRIBUTING.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "Platform",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "n2a-rules",
+      "path": "n2a/AGENTS.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "Platform",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "architecture",
+      "path": "n2a/infra/content/architecture.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Runtime / Infra",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "platform",
+      "path": "n2a/docs/platform/architecture.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "OS / App",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "harbor-zh",
+      "path": "n2a/infra/content/harbor.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Runtime / Agent / Infra",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "harbor-en",
+        "operations",
+        "observations",
+        "xiaoyi-v3-record"
+      ]
+    },
+    {
+      "id": "harbor-en",
+      "path": "n2a/docs/api/harbor-hermes.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Runtime / Agent / Infra",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "harbor-zh",
+        "operations",
+        "observations",
+        "xiaoyi-v3-record"
+      ]
+    },
+    {
+      "id": "service",
+      "path": "n2a/docs/api/n2a-service.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Runtime",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "observations",
+        "luma-world-task"
+      ]
+    },
+    {
+      "id": "tasks",
+      "path": "n2a/docs/api/task-packages.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Task / Evaluation",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "luma-world-task",
+        "observations"
+      ]
+    },
+    {
+      "id": "design",
+      "path": "n2a/design-system/MASTER.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "UI / Product",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "xiaoyi-sources",
+        "ui-variants"
+      ]
+    },
+    {
+      "id": "ui-variants",
+      "path": "n2a/docs/api/ui-variants.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Runtime",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "design",
+        "observations",
+        "luma-world-task",
+        "xiaoyi-v3-record"
+      ]
+    },
+    {
+      "id": "product-rfc",
+      "path": "n2a/docs/api/personal-center-evolution.md",
+      "kind": "proposal",
+      "status": "proposed",
+      "owner": "Product / Runtime",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "versioning",
+      "path": "n2a/docs/VERSIONING.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "Platform / Evaluation",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "upstream",
+      "path": "UPSTREAM.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "product-plan-1104",
+      "path": "planning/2026-11-04/产品演进方案.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "methodology-v9",
+      "path": "planning/2026-11-04/reference/methodology-v9.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "deployment-1105",
+      "path": "planning/2026-11-05/本地运行说明.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Infra",
+      "reviewed_at": "2026-11-06",
+      "check_links": true,
+      "related": [
+        "operations",
+        "delivery"
+      ]
+    },
+    {
+      "id": "ui-plan-1106",
+      "path": "planning/2026-11-06/UI版本隔离与双任务实施方案.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "handoff-1106",
+      "path": "planning/2026-11-06/团队接线与评审顺序.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "implementation-1106",
+      "path": "planning/2026-11-06/团队改动说明与验收记录.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "celia-v2-audit",
+      "path": "planning/2026-11-06/Luma到Celia体验审计与重构方案.md",
+      "kind": "proposal",
+      "status": "historical",
+      "owner": "Product / UI / Runtime",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "governance-1106",
+      "path": "planning/2026-11-06/工程文档治理与本地版本记录.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "doc-center",
+      "path": "n2a/infra/content/project.md",
+      "kind": "index",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "luma-design",
+      "path": "n2a/infra/content/luma.md",
+      "kind": "index",
+      "status": "active",
+      "owner": "Product / UI",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "doc-site",
+      "path": "n2a/docs/engineering/documentation-site.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "doc-site-record",
+      "path": "planning/2026-11-06/文档站整合记录.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "briefing-decision",
+      "path": "n2a/docs/engineering/decisions/0002-source-linked-briefings.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Agent / UI",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "celia-v2-delivery",
+      "path": "planning/2026-11-06/Celia-v2与Luma剧本实施记录.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "UI / Runtime / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "claim-recovery-decision",
+      "path": "n2a/docs/engineering/decisions/0003-readonly-claim-recovery.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Agent",
+      "reviewed_at": "2026-11-06",
+      "check_links": true
+    },
+    {
+      "id": "luma-task",
+      "path": "n2a/task_packages/luma-day-task/README.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Task / Evaluation",
+      "reviewed_at": "2026-11-07",
+      "check_links": true
+    },
+    {
+      "id": "observations",
+      "path": "n2a/docs/api/observations.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Runtime / Task",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "service",
+        "tasks",
+        "luma-world-task"
+      ]
+    },
+    {
+      "id": "luma-world-task",
+      "path": "n2a/task_packages/luma-world-task/README.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Task / Evaluation",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "observations",
+        "ui-variants",
+        "luma-task"
+      ]
+    },
+    {
+      "id": "xiaoyi-sources",
+      "path": "n2a/phone/ui/xiaoyi-v3/reference/SOURCES.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Product",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "design",
+        "ui-variants",
+        "xiaoyi-v3-record"
+      ]
+    },
+    {
+      "id": "xiaoyi-adr-0004",
+      "path": "n2a/docs/engineering/decisions/0004-fixture-observations-and-xiaoyi-v3.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / UI / Task",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "observations",
+        "ui-variants",
+        "luma-world-task",
+        "xiaoyi-v3-record"
+      ]
+    },
+    {
+      "id": "xiaoyi-v3-record",
+      "path": "planning/2026-11-07/小艺V3与Luma全景任务实施记录.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "UI / Runtime / Task / Integration",
+      "reviewed_at": "2026-11-07",
+      "check_links": true,
+      "related": [
+        "delivery",
+        "ui-variants",
+        "observations",
+        "luma-world-task",
+        "xiaoyi-adr-0004"
+      ]
+    },
+    {
+      "id": "inline-command",
+      "path": "n2a/docs/api/inline-command.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Runtime / Agent",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "inline-command-design",
+      "path": "planning/2026-11-07/原地小艺交互与上下文架构.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI / Runtime",
+      "reviewed_at": "2026-11-07",
+      "check_links": true
+    },
+    {
+      "id": "adr-0005",
+      "path": "n2a/docs/engineering/decisions/0005-in-place-command-context.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "UI / Runtime / Agent",
+      "reviewed_at": "2026-11-07",
+      "check_links": true
+    },
+    {
+      "id": "inline-capsule-design",
+      "path": "planning/2026-11-08/原地输入胶囊与按需澄清.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI / Agent",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "decision-clarity-design",
+      "path": "planning/2026-11-10/此刻审批语义审查与修订.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "now-bulk-design",
+      "path": "planning/2026-11-10/此刻事务与批量确认.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI / Runtime",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "approval-cleanup-design",
+      "path": "planning/2026-11-10/展开精简与短事务标题.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI / Agent",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "lock-clock-design",
+      "path": "planning/2026-11-10/锁屏时钟与空状态修复.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Product / UI",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "adr-0006",
+      "path": "n2a/docs/engineering/decisions/0006-visible-batch-approval.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "UI / Runtime",
+      "reviewed_at": "2026-11-10",
+      "check_links": true
+    },
+    {
+      "id": "adr-0007",
+      "path": "n2a/docs/engineering/decisions/0007-action-request-approvals.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "UI / Runtime / Agent",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "adr-0006",
+        "ui-variants"
+      ]
+    },
+    {
+      "id": "launcher-artwork",
+      "path": "n2a/os/assets/app-icons/README.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / OS",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "design",
+        "ui-variants"
+      ]
+    },
+    {
+      "id": "overview-design-review",
+      "path": "planning/2026-11-11/设计文档审查与负一屏修订.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "UI / Product / OS",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "design",
+        "ui-variants",
+        "launcher-ui",
+        "delivery"
+      ]
+    },
+    {
+      "id": "design-history",
+      "path": "n2a/infra/content/design-history.md",
+      "kind": "index",
+      "status": "historical",
+      "owner": "Product / UI",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "design",
+        "luma-design"
+      ]
+    },
+    {
+      "id": "ui-merge-1111",
+      "path": "planning/2026-11-11/UI合并与冲突审核.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "delivery",
+        "ui-variants",
+        "service"
+      ]
+    },
+    {
+      "id": "adr-0008",
+      "path": "n2a/docs/engineering/decisions/0008-mobile-ui-mainline-compatibility.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Integration / Runtime / UI",
+      "reviewed_at": "2026-11-11",
+      "check_links": true,
+      "related": [
+        "ui-merge-1111",
+        "service"
+      ]
+    },
+    {
+      "id": "integration",
+      "path": "planning/MAIN_INTEGRATION.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "luma",
+      "path": "n2a/infra/content/luma.en.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "original-design",
+      "path": "n2a/design-system/ORIGINAL.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "optional-ui",
+      "path": "n2a/docs/design/optional-ui-contracts.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "api",
+      "path": "n2a/infra/content/api.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "voice",
+      "path": "n2a/docs/api/voice-calls.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "deployment",
+      "path": "n2a/docs/engineering/deployment.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-18",
+      "check_links": true
+    },
+    {
+      "id": "npc",
+      "path": "n2a/docs/api/npc-world.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "overview",
+      "path": "n2a/infra/content/overview.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "walkthrough",
+      "path": "n2a/infra/content/walkthrough.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "task",
+      "path": "n2a/infra/content/task.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "initial-state",
+      "path": "n2a/infra/content/initial-state.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "context",
+      "path": "n2a/infra/content/context.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "scenario",
+      "path": "n2a/infra/content/scenario.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "agent",
+      "path": "n2a/infra/content/agent.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "proposals",
+      "path": "n2a/infra/content/proposals.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "lifecycle",
+      "path": "n2a/infra/content/lifecycle.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "evaluation",
+      "path": "n2a/infra/content/evaluation.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "example",
+      "path": "n2a/infra/content/example.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "compatibility",
+      "path": "n2a/infra/content/compatibility.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-11",
+      "check_links": false
+    },
+    {
+      "id": "ui-verification",
+      "path": "n2a/scripts/dev/README.ui-verification.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-18",
+      "check_links": false
+    },
+    {
+      "id": "support-8",
+      "path": "n2a/design-system/MASTER.zh-CN.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "support-9",
+      "path": "n2a/docs/design/optional-ui-contracts.zh-CN.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "support-10",
+      "path": "n2a/docs/engineering/maintenance.zh-CN.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "support-11",
+      "path": "n2a/task_packages/luma-day-task/README.zh-CN.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "ui-main-baseline-probes",
+      "path": "n2a/docs/engineering/ui-main-baseline-probes.zh-CN.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "UI / Integration",
+      "reviewed_at": "2026-11-11",
+      "check_links": true
+    },
+    {
+      "id": "ui-sync-1112",
+      "path": "planning/2026-11-12/同步主线UI与保留本地功能.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-12",
+      "check_links": true,
+      "related": [
+        "delivery",
+        "service",
+        "adr-0009"
+      ]
+    },
+    {
+      "id": "adr-0009",
+      "path": "n2a/docs/engineering/decisions/0009-optional-ui-native-state.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Integration / Runtime / UI",
+      "reviewed_at": "2026-11-12",
+      "check_links": true,
+      "related": [
+        "ui-sync-1112",
+        "service"
+      ]
+    },
+    {
+      "id": "live-studio-repair-1112",
+      "path": "planning/2026-11-12/真实实验入口与Studio代理修复.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration / Infra",
+      "reviewed_at": "2026-11-12",
+      "check_links": true,
+      "related": [
+        "delivery",
+        "ui-sync-1112"
+      ]
+    },
+    {
+      "id": "interaction-rollback",
+      "path": "n2a/docs/api/interaction-rollback.md",
+      "kind": "contract",
+      "status": "active",
+      "owner": "Mainline maintainers",
+      "reviewed_at": "2026-11-12",
+      "check_links": true
+    },
+    {
+      "id": "adr-0010",
+      "path": "n2a/docs/engineering/decisions/0010-live-phone-clock.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / UI",
+      "reviewed_at": "2026-11-13",
+      "check_links": true,
+      "related": [
+        "service"
+      ]
+    },
+    {
+      "id": "workspace-layout",
+      "path": "n2a/docs/engineering/workspace-layout.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Integration / Local operations",
+      "reviewed_at": "2026-11-19",
+      "check_links": true,
+      "related": [
+        "operations",
+        "maintenance",
+        "delivery"
+      ]
+    },
+    {
+      "id": "adr-0011",
+      "path": "n2a/docs/engineering/decisions/0011-followup-registration-lifetime.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Agent",
+      "reviewed_at": "2026-11-13",
+      "check_links": true,
+      "related": [
+        "service",
+        "delivery"
+      ]
+    },
+    {
+      "id": "main-integration-1115",
+      "path": "planning/2026-11-15/main与本地通知流整合.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration / Runtime / UI",
+      "reviewed_at": "2026-11-15",
+      "check_links": true,
+      "related": [
+        "delivery",
+        "service",
+        "adr-0011"
+      ]
+    },
+    {
+      "id": "adr-inactive-user",
+      "path": "n2a/docs/engineering/decisions/0012-inactive-user-decisions.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Studio",
+      "reviewed_at": "2026-11-19",
+      "check_links": true
+    },
+    {
+      "id": "user-decisions-20261119",
+      "path": "planning/2026-11-19/控制台默认模型与用户决定模式.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-19",
+      "check_links": true
+    },
+    {
+      "id": "agent-rules-audit-20261119",
+      "path": "planning/2026-11-19/文档与Agent规则待讨论清单.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-11-19",
+      "check_links": true
+    },
+    {
+      "id": "inline-feedback-20261119",
+      "path": "planning/2026-11-19/摘要浮窗布局与隐藏.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "UI",
+      "reviewed_at": "2026-11-19",
+      "check_links": true
+    },
+    {
+      "id": "adr-0015",
+      "path": "n2a/docs/engineering/decisions/0015-dynamic-demo-script.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Studio / Task authoring",
+      "reviewed_at": "2026-11-18",
+      "check_links": true,
+      "related": [
+        "service",
+        "harbor-zh",
+        "tasks",
+        "dynamic-script-record"
+      ]
+    },
+    {
+      "id": "adr-0013",
+      "path": "n2a/docs/engineering/decisions/0013-manual-step-planning.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Studio",
+      "reviewed_at": "2026-11-19",
+      "check_links": true,
+      "related": [
+        "adr-0015",
+        "service",
+        "harbor-zh",
+        "dynamic-script-record"
+      ]
+    },
+    {
+      "id": "adr-0014",
+      "path": "n2a/docs/engineering/decisions/0014-merge-queued-inputs.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Runtime / Agent",
+      "reviewed_at": "2026-11-20",
+      "check_links": true,
+      "related": [
+        "claim-recovery-decision",
+        "service",
+        "harbor-zh"
+      ]
+    },
+    {
+      "id": "dynamic-script-plan",
+      "path": "planning/2026-11-17/动态剧本与EventScheduleAgent实施计划.md",
+      "kind": "record",
+      "status": "historical",
+      "owner": "Runtime / Studio",
+      "reviewed_at": "2026-11-18",
+      "check_links": true,
+      "related": [
+        "adr-0015",
+        "dynamic-script-record"
+      ]
+    },
+    {
+      "id": "dynamic-script-record",
+      "path": "planning/2026-11-17/动态剧本实施记录.md",
+      "kind": "record",
+      "status": "active",
+      "owner": "Runtime / Studio / Integration",
+      "reviewed_at": "2026-11-18",
+      "check_links": true,
+      "related": [
+        "delivery",
+        "adr-0015",
+        "service",
+        "dynamic-script-plan"
+      ]
+    },
+    {
+      "id": "module-boundaries",
+      "path": "n2a/docs/engineering/decisions/0016-module-boundaries.md",
+      "kind": "decision",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-12-01",
+      "check_links": true
+    },
+    {
+      "id": "module-assembly",
+      "path": "modules/README.md",
+      "kind": "reference",
+      "status": "active",
+      "owner": "Integration",
+      "reviewed_at": "2026-12-01",
+      "check_links": true
+    }
+  ]
+}

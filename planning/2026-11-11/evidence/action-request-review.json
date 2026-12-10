@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-11",
+  "revision": "2026.11.11.6",
+  "baselineCommit": "7559feda02ebab320fc26967545450c8284d417f",
+  "scope": "Version-bound concise action requests across current Xiaoyi surfaces; original/Celia history retained.",
+  "implementation": [
+    "Optional actionRequest metadata and Agent guidance; old clients remain compatible.",
+    "12–18 Han characters normally, 20 full-width display units maximum; exact reply remains in expandable editable detail.",
+    "Quick approval only for one known-target message with valid request, no edits/options/required review, visible target; source-row recipient must match.",
+    "Modified reply clears old intent after atomic approval; original preserved in history. Batch fingerprint includes request."
+  ],
+  "verification": {
+    "frontendFunctionTests": 68,
+    "uiRegistryAndInlineTests": 20,
+    "runtimeActionRequestAndEventTests": 62,
+    "referenceDriverTests": 6,
+    "browserReplay": {
+      "scenarios": 20,
+      "surfaces": 60,
+      "fullDraftExpansions": 73,
+      "pageErrors": 0
+    },
+    "browserIsolatedBridge": {
+      "checks": 8,
+      "layoutCases": 12,
+      "scope": "No real model or external actions."
+    },
+    "browserBatchChecks": 14,
+    "typescript": "tsc --noEmit exit 0",
+    "build": "UI candidate build exit 0; known chunk-size and mixed-import warnings retained",
+    "inlineFeedbackSurfaces": [
+      "desktop",
+      "overview",
+      "notifications",
+      "lock"
+    ],
+    "documentTests": 13,
+    "documentBrowserChecks": 10
+  },
+  "deployment": {
+    "studioReload": "No active jobs before/after; optional field available, required fields unchanged. No Docker/Agent/model restarted.",
+    "staticUI": "Studio/mobile/runtime entries and 3 updated replays deployed; previous HTML/assets/replays/catalog preserved.",
+    "backup": "n2a/runs/ui-backups/pre-action-request-20261111"
+  },
+  "limitations": [
+    "Model intent/body semantic agreement is guided, not proven by structural validation.",
+    "Japan replay has no pending proposals; travel approval constraints tested with synthetic options.",
+    "Browser replay/bridge does not verify live Agent, microphone, real connectors or devices."
+  ],
+  "evidence": {
+    "runs/action-request-20261111/frontend-tests-first.log": "8a64da0e690b46fd92a12006e60544f8b0854b1ea3a69ff19e28882362fd828f",
+    "runs/action-request-20261111/ui-integration-tests.log": "11c50850f1d204fbf3af89ec935f486ee2dd93f1fbeb43ae4b5e49158ac89307",
+    "runs/action-request-20261111/browser/results.json": "3190310989c2e565c1cde4d6ce10611c1ebe95de0a300a9cb7b46556a0ea5a8c",
+    "runs/action-request-20261111/browser-audit/results.json": "3991901031c9ba892df2996a644d82458ad64703a63c67e5f2ab1a35e2fa6d87",
+    "runs/action-request-20261111/bulk/bulk-results.json": "06490862fe1a7afeaed21dd53e0cfadec54970b6b7a0cc497fe16fdabba88d4f",
+    "runs/action-request-20261111/replay-verification.json": "94ef80101210142f8bc83623563266d157bbe91c9b747081e57bf5c004fe13ae",
+    "runs/action-request-20261111/studio-reload.json": "f79386769a114f85990987b0c216ca60edb5100c3d59679701a19ca228363a04",
+    "runs/action-request-20261111/tsc.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/action-request-20261111/build.log": "17a027ecd957fabc8c6e8529d91ffd763160cc4a7d31950e52282b8d00065886",
+    "runs/action-request-20261111/inline-browser/results.json": "1ee2f2e34cbd3378098d9e2f3370fd5d666f45da3c66158b2016c0798af38cc8",
+    "runs/action-request-20261111/docs-tests.log": "6fa548e062200dad0ae757fbd469306c31778016cead680ed3d3369958a18b6a",
+    "runs/action-request-20261111/product/verification.json": "6ad3398af0706f8f57fb8bc8b91109285fde27fcd918aa06bcf9625faddc1d6a",
+    "runs/action-request-20261111/docs-build.log": "7e066230bf9fb8d09a92f3e48b6f4a45f40776774fb50e5cb5c444c2f4e10157"
+  }
+}

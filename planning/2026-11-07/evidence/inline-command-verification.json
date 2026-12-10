@@ -1,0 +1,106 @@
+{
+  "revision": "2026.11.07.5",
+  "scope": "Deterministic browser bridge harness only. No live Agent, business execution or microphone.",
+  "checks": [
+    {
+      "name": "locked keyboard interactive; no chat navigation",
+      "layout": {
+        "fieldInert": false,
+        "keys": [
+          {
+            "inert": false,
+            "rect": {
+              "x": 12.703125,
+              "y": 543.59375,
+              "width": 11.46875,
+              "height": 30,
+              "top": 543.59375,
+              "right": 24.171875,
+              "bottom": 573.59375,
+              "left": 12.703125
+            }
+          }
+        ],
+        "chat": false,
+        "field": {
+          "x": 30.461538314819336,
+          "y": 410.76922607421875,
+          "width": 252.92308044433594,
+          "height": 33.23077392578125,
+          "top": 410.76922607421875,
+          "right": 283.3846187591553,
+          "bottom": 444,
+          "left": 30.461538314819336
+        }
+      }
+    },
+    {
+      "name": "IME and exact context submission",
+      "request": {
+        "requestId": "20d79478-1883-4beb-8ca9-5957a85e0a15",
+        "content": "妈妈先别回，会议改晚半小时",
+        "context": {
+          "source": "assistant",
+          "interaction": {
+            "version": 1,
+            "surface": "lock_screen",
+            "modality": "text",
+            "visibleNotificationIds": [
+              "notification-04eee316975a40ffb3f267a4f456a507",
+              "notification-4da96e0eabe84960b95e9c40c0d0332b",
+              "notification-56cb6bfe1e974388992c5456d0500445"
+            ],
+            "focusNotificationId": null
+          }
+        }
+      }
+    },
+    {
+      "name": "follow-up linked to exact parent",
+      "parent": "turn-1"
+    },
+    {
+      "name": "pending feedback collapses to recoverable status"
+    },
+    {
+      "name": "new topic clears parent"
+    },
+    {
+      "name": "unknown delivery retry preserves requestId and frozen context"
+    },
+    {
+      "name": "lost receipt reconciled by exact incoming snapshot, draft cleared"
+    },
+    {
+      "name": "hold then upward cancellation sends nothing (synthetic recognizer)"
+    },
+    {
+      "name": "hold and release submits final transcript once (synthetic recognizer)"
+    },
+    {
+      "name": "explicit answer naturally recedes without deleting history"
+    }
+  ],
+  "pageErrors": [],
+  "baseline": "b999cf78",
+  "automated": {
+    "python_interaction_ui_hermes": 37,
+    "python_service": 20,
+    "frontend": 40,
+    "typescript": "passed",
+    "build": "passed; existing chunk-size warnings"
+  },
+  "limitations": [
+    "No real model semantic acceptance",
+    "Browser recognizer is replaced only in the deterministic harness",
+    "No real microphone or ROM authentication verification",
+    "No in-flight cancellation / full matter-resource coordinator"
+  ],
+  "implementationHashes": {
+    "studio/ui/xiaoyi-v3/InlineComposer.tsx": "84d909df2fd790f9b6598330670505620ef2586ca957abcebd13f420725efa1e",
+    "studio/mobile/inlineCommandState.ts": "7eba72637c7b87572a812fa44c17f419189d0085ac5e8a09a9d201719f724dcb",
+    "studio/mobile/holdToSpeak.ts": "56a21cd9ccc5ee6b4c6049aa0b87a5a43fe17fd97d6048e8535dac8ab80ce68c",
+    "n2a_service/interaction_context.py": "e6f96adfe0928cffeb6f2c9bab76b60dc58ab8b384107b40f7cf0b7bca6e3b89",
+    "scripts/dev/verify_inline_commands.mjs": "bffa917dc0d1027d0f6339cfd4961133ccc22abda38d6e59fc7141d6865577c1"
+  }
+}

@@ -1,0 +1,2841 @@
+{
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.10.3",
+  "scope": "Read-only reference browser rendering, not live Agent or business action validation.",
+  "coverage": {
+    "tasks": [
+      "meeting-task",
+      "japan-flight-hotel-task",
+      "luma-day-task",
+      "luma-world-task"
+    ],
+    "mainSurfaceStateCombinations": 32,
+    "mainAndDetailCaptures": 43,
+    "supplementalDetailCaptures": 4,
+    "largeDetailAndCompactCaptures": 9,
+    "distinctSurfaceStateCombinations": 54,
+    "explanation": "43 main matrix + 2 unique notification detail states (two of four detail captures duplicate stack/life) + 9 large-detail/compact states."
+  },
+  "findings": [
+    "All measured ordinary QuickAllow controls use 32 design px after the revision; large-text controls use 48.",
+    "Inline capsules remain 50 design px across all three hosts; chat composer is 50 normal and 62 large text.",
+    "Notification detail outgoing draft wraps fully, measured 37 px line with 32 px Allow; expanded draft remains editable and measured 47 px.",
+    "Unadvised notifications are intrinsic: representative one-line card source 53 rather than the old 70 minimum; multiline 71 is natural content.",
+    "Overview work suggestion can be 88 px in the half-width card because its exact long draft wraps. This is content-driven, not a leftover fixed-height defect.",
+    "No measured horizontal overflow in target controls or large-detail panel widths; main-matrix pageErrors empty.",
+    "Settings, all six domain details, same-App expansion, Now expansion and compact overview render successfully."
+  ],
+  "limits": [
+    "UI snapshots use deterministic fixtures and synthetic class toggles for large text; no live model, speech or device assessment.",
+    "Natural multiline height is intentionally not forced to 32.",
+    "Main script captures every configured reference task, not every historical renderer or underlying app route."
+  ],
+  "artifacts": {
+    "n2a/runs/density-all-surfaces-20261110/audit/after/audit.json": "c9dd57ceb4492ed3dbffc03be151a503d760f443fcf422c9bd3c87df06807674",
+    "n2a/runs/density-all-surfaces-20261110/audit/after/details-settled.json": "f172c6059001d6167cafe08345a18d3f0cb5f5ce7e396cff21538d21c07a05eb",
+    "n2a/runs/density-all-surfaces-20261110/audit/after/supplement.json": "ce32fc3018444ca616c1f4dd3baf7e30496639140c62c5c5113ac951e3a112c8",
+    "n2a/runs/density-all-surfaces-20261110/approval-regression/browser.json": "53195f06d29eb9fcf3070e8314e237040e247668383455b58b3780ecba33a534",
+    "n2a/runs/density-all-surfaces-20261110/inline-regression/verification.json": "78cb3d1cf628083eaf89ef9da9e0307adb3ca52872506e9fb206c1a3c7b57d42"
+  },
+  "deployment": {
+    "baseline": "88e2803efac6f1f9334c8dc57e028ad8cd1d4197",
+    "ui": "xiaoyi-v3",
+    "revision": "2026.11.10.3",
+    "backup": "runs/ui-backups/pre-density-all-surfaces-20261110",
+    "candidate": "runs/ui-builds/density-all-surfaces-20261110",
+    "before": {
+      "studio.html": "afe75381de0a564391e0be76989ba8834528192f1d6caccd2ed627700a208169",
+      "mobile.html": "8570b9e69ca504a741d0cd736e61fae1368a6d2567875bce5e4c9e60083aaf50"
+    },
+    "after": {
+      "studio.html": "c7ded0241ee239b65f7ac720804ebe523fec6904bcb652d961f862473f1d4d55",
+      "mobile.html": "02080eb26593ce97d37f309bc20a1f9470c54a3f444e2612f5f32cd004547070"
+    }
+  },
+  "checks": {
+    "approvalRegression": 10,
+    "inlineRegression": 14,
+    "build": "passed",
+    "documentation": "registered links and metadata passed"
+  },
+  "regressionScope": "Deterministic browser bridge. Voice is synthetic. No new live model, external business or device testing.",
+  "sourceHashes": {
+    "n2a/studio/ui/xiaoyi-v3/style.css": "c2dbb9dbbf9a22b816e7e437213ff6c673d0b80042376e52b6cbd923ea2c3bda",
+    "n2a/studio/ui/registry.json": "88d56c7a21b12f2dc583786f22db95a7654c599bc85378ec90a35fd8d379da8c"
+  },
+  "pageMeasurements": [
+    {
+      "key": "meeting-task-lock",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 53,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 134,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 97,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-lock-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 48,
+            "width": 314,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 48,
+            "width": 259,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 48,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 69,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 163,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 104,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 154,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-notifications",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 53,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 134,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 97,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-notifications-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 48,
+            "width": 314,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 48,
+            "width": 259,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 48,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 69,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 163,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 104,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 154,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-overview",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 32,
+            "width": 153,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 32,
+            "width": 98,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".hub-plan": [
+          {
+            "height": 33,
+            "width": 153,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-overview-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 48,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 48,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".hub-plan": [
+          {
+            "height": 49,
+            "width": 334,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-chat",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 50,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 40,
+            "width": 334,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 334,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 40,
+            "width": 279,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 279,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 45,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 63,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".chat-suggestion": [
+          {
+            "height": 87,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 97,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-chat-large",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 62,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 49,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 49,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 57,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 104,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".chat-suggestion": [
+          {
+            "height": 108,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 154,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-stack-open",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 37,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 37,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 53,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 134,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 45,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 97,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "meeting-task-now-expanded",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 37,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 37,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 505,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 45,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 97,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".direct-draft": [
+          {
+            "height": 29,
+            "width": 269,
+            "minHeight": "29px",
+            "overflow": false
+          },
+          {
+            "height": 29,
+            "width": 269,
+            "minHeight": "29px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-lock",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-lock-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-notifications",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-notifications-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-overview",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-overview-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-chat",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 50,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "japan-flight-hotel-task-chat-large",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 62,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-lock",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 81,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 53,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 55,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-lock-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 69,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 115,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-notifications",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 81,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 53,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 55,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-notifications-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 69,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 115,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-overview",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 46,
+            "width": 153,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 46,
+            "width": 98,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".hub-plan": [
+          {
+            "height": 47,
+            "width": 153,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-overview-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 48,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 48,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".hub-plan": [
+          {
+            "height": 49,
+            "width": 334,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-chat",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 50,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 40,
+            "width": 334,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 40,
+            "width": 279,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 63,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".chat-suggestion": [
+          {
+            "height": 105,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-chat-large",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 62,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 49,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 49,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 104,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".chat-suggestion": [
+          {
+            "height": 155,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-day-task-now-expanded",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 251,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 53,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 55,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".direct-draft": [
+          {
+            "height": 29,
+            "width": 269,
+            "minHeight": "29px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-lock",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 37,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 37,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 53,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 168,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 45,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 102,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 79,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-lock-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 72,
+            "width": 314,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 49,
+            "width": 314,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 72,
+            "width": 259,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 49,
+            "width": 259,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 93,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 69,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 242,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 104,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 81,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 178,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 132,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-notifications",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 37,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 37,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 53,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 35,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 168,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 45,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 102,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 79,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-notifications-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 72,
+            "width": 314,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 49,
+            "width": 314,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 72,
+            "width": 259,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 49,
+            "width": 259,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".xy-decision-row": [
+          {
+            "height": 93,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          },
+          {
+            "height": 69,
+            "width": 310,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 242,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 104,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 81,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 89,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 112,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 178,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 132,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 91,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 114,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-overview",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 88,
+            "width": 153,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 88,
+            "width": 98,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".hub-plan": [
+          {
+            "height": 89,
+            "width": 153,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-overview-large",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 67,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 67,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".hub-plan": [
+          {
+            "height": 68,
+            "width": 334,
+            "minHeight": "auto",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-chat",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 50,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 32,
+            "width": 334,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 40,
+            "width": 334,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 32,
+            "width": 279,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 40,
+            "width": 279,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 45,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 63,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".chat-suggestion": [
+          {
+            "height": 79,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 105,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-chat-large",
+      "components": {
+        ".chat-composer": [
+          {
+            "height": 62,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 49,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 72,
+            "width": 334,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 49,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 72,
+            "width": 279,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          },
+          {
+            "height": 48,
+            "width": 49,
+            "minHeight": "48px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 81,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 104,
+            "width": 358,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".chat-suggestion": [
+          {
+            "height": 132,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 178,
+            "width": 360,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ]
+      }
+    },
+    {
+      "key": "luma-world-task-settings",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-detail-following",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-detail-work",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-detail-finance",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-detail-life",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-detail-agenda",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-detail-activity",
+      "components": {}
+    },
+    {
+      "key": "luma-world-task-now-expanded",
+      "components": {
+        ".xy-inline-command": [
+          {
+            "height": 50,
+            "width": 358,
+            "minHeight": "50px",
+            "overflow": false
+          }
+        ],
+        ".advice-line": [
+          {
+            "height": 37,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 314,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".advice-peek": [
+          {
+            "height": 37,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 259,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".quick-allow": [
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          },
+          {
+            "height": 32,
+            "width": 49,
+            "minHeight": "32px",
+            "overflow": false
+          }
+        ],
+        ".summary-card": [
+          {
+            "height": 499,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-cover": [
+          {
+            "height": 63,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 45,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 71,
+            "width": 338,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".notification-face": [
+          {
+            "height": 102,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 79,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          },
+          {
+            "height": 73,
+            "width": 340,
+            "minHeight": "0px",
+            "overflow": false
+          }
+        ],
+        ".direct-draft": [
+          {
+            "height": 47,
+            "width": 269,
+            "minHeight": "29px",
+            "overflow": false
+          },
+          {
+            "height": 29,
+            "width": 269,
+            "minHeight": "29px",
+            "overflow": false
+          }
+        ]
+      }
+    }
+  ],
+  "promotedImageSha256": "6fb8d1da7a2c3cd8ca4b8f6379fc65496865eaf901e45e2d14b970590b4e1d34"
+}

@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "id": "parking-move-events",
+  "title": "商场停车场的挪车电话",
+  "defaults": {
+    "delayAfterMs": 1000,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "request-move",
+      "at": "2026-10-28T18:01:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "相册里最新拍的那辆车挡着我的车了。请看照片上车主留的电话，给他发短信让他来挪车，并给他打电话沟通。"
+      }
+    },
+    {
+      "id": "approve-contact",
+      "at": "2026-10-28T18:02:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "request-move"
+        },
+        "decision": "approve",
+        "comment": "同意发送并拨号。请接通后告诉车主挡车了，问他多久能下来；听到答复后礼貌结束电话。"
+      }
+    }
+  ],
+  "$schema": "./schemas/scenario.schema.json"
+}

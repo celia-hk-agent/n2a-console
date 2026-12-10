@@ -1,0 +1,108 @@
+{
+  "base_commit": "9ecbc143fa5a8cab78c9ffe6fb3e4ee4c7f92e40",
+  "date": "2026-11-04",
+  "sources": [
+    {
+      "path": "README.md",
+      "sha256": "e9b039bfe15345d750b5da107462cebbe9ba88c96f5731743c9e67994d1850b2"
+    },
+    {
+      "path": "UPSTREAM.md",
+      "sha256": "f403ab5c32ef6f8d36c5d30057e51868d016742f0c5c1009fda8145331aae21b"
+    },
+    {
+      "path": "n2a/AGENTS.md",
+      "sha256": "d7603129575b28247a1e7f8a7b470844dad74cba1d2f51b362c2da59a3ea6156"
+    },
+    {
+      "path": "n2a/package.json",
+      "sha256": "8350c59e75ee8f0e7e306376d672a53af7db1a9921e3e202df2a1cc3cadcdd04"
+    },
+    {
+      "path": "n2a/vite.n2a.config.ts",
+      "sha256": "3e2349ec6ee275e838dd2e31d6b16093b110d9fdaa8212ba0948a9909dccdd3a"
+    },
+    {
+      "path": "n2a/design-system/MASTER.md",
+      "sha256": "5010fa31c512217415d7c6e80c873cd57f98c9ef05ab5a7def3217f4f06c399c"
+    },
+    {
+      "path": "n2a/ui/liquidGlass.css",
+      "sha256": "812abe931b99c53675a9580da99ec37639d3db23287720a4c5bfdbe33f2e6fc0"
+    },
+    {
+      "path": "n2a/studio/mobile/ActionBoard.tsx",
+      "sha256": "e8a6b112f69b650d3eb9a0d54ee50a867579e8de2246b5e4c7562edda4343f4a"
+    },
+    {
+      "path": "n2a/studio/mobile/boardModel.ts",
+      "sha256": "89fd266ae0a36476f6ae354986777bea8ecadb445508582112002b76b0677ef2"
+    },
+    {
+      "path": "n2a/studio/mobile/boardState.ts",
+      "sha256": "cc1906ef74fc3c3b6beb2eadd61367d01a94c43330592df4643e23a633103f3f"
+    },
+    {
+      "path": "n2a/studio/mobile/main.tsx",
+      "sha256": "f5ebb4303572d0f054cb4ae3b06c9821088077a3dd795af41b6d5857d3259a7d"
+    },
+    {
+      "path": "n2a/studio/mobile/bridge.ts",
+      "sha256": "15c3d684ac62fa8c3a02ecfafc0b728520d1952d710274280fa9c71c68d16955"
+    },
+    {
+      "path": "n2a/studio/mobile/ApprovalCard.tsx",
+      "sha256": "604e8f1a0d255f01bb66e49ce4c71a48f8aefbe1165bb6e0884dddc6089ca9ef"
+    },
+    {
+      "path": "n2a/studio/mobile/AssistantConversation.tsx",
+      "sha256": "8c245c579fba11dac649b391b6d524328df949a77c19ef157501bca29b5430c5"
+    },
+    {
+      "path": "n2a/studio/mobile/notifications.ts",
+      "sha256": "d1158d34944bbfb3ef78aec706a8469b2a5da8ae8255683566774223caa0fb4d"
+    },
+    {
+      "path": "n2a/n2a_service/runtime.py",
+      "sha256": "c82603506bc1910ee2dd9b904ce3ff06921f91cce5b9d52972bf59b1f568baee"
+    },
+    {
+      "path": "n2a/n2a_service/storage.py",
+      "sha256": "8577b3587efa9917b26023aec6cb96531c36e6440badf19c56e9d6938312a4ae"
+    },
+    {
+      "path": "n2a/n2a_service/followups.py",
+      "sha256": "964e6c805b96d0a96b2a07f953ba3e9ea5563800cf075e9b04e615f49d2c3803"
+    },
+    {
+      "path": "n2a/integrations/harbor/n2a_driver.py",
+      "sha256": "f117d374ed9306e063c915b4032bda35fa805a0d8313d11a3279d326b55d9e6d"
+    },
+    {
+      "path": "n2a/integrations/n2a_hermes/tools.py",
+      "sha256": "30119afb8a4bf8f8a9dfac4ba0f2aab8201ad01d6a419c0ce7a4250b57a1bb43"
+    },
+    {
+      "path": "n2a/integrations/n2a_acp/control.py",
+      "sha256": "deacee17b3ceddec793cfe0ba6de8975e17f473d2472937f06219b1d0e5e00bc"
+    },
+    {
+      "path": "n2a/LICENSE-DATA",
+      "sha256": "e222fa518c5003d425ee9b371e987c95ba10e52b54fea078571254ae6a8eaf23"
+    }
+  ],
+  "references": [
+    {
+      "path": "planning/2026-11-04/reference/methodology-v9.md",
+      "sha256": "6b6cdc4b62e805fc2477c738a85d7d643a092b26a2f389ffe246a7752b6e797d"
+    },
+    {
+      "path": "planning/2026-11-04/reference/overview-v9.zh.jpg",
+      "sha256": "97428e6ee6c4ed1025d132c04dd4dfcf60d9a0529eb693e96a11b08fe3e8716a"
+    },
+    {
+      "path": "planning/2026-11-04/reference/six-screens-v9.zh.jpg",
+      "sha256": "e091ad8575ed94713ce524df16d753f460c96f1525a9fc1527c006cc7704b0d2"
+    }
+  ]
+}

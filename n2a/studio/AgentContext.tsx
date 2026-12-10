@@ -1,5 +1,5 @@
 import React from 'react';
-import type {Detail} from '../shared/types';
+import type {Detail} from '../shared/studioTypes';
 import {strings as s} from '../shared/res/strings';
 
 const fmt = (value: unknown) => JSON.stringify(value, null, 2);

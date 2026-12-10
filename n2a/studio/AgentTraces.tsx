@@ -1,6 +1,6 @@
 import React,{useCallback,useLayoutEffect,useRef,useState} from 'react';
 import {ArrowDown,ArrowDownToLine,Check,RefreshCw,ChevronRight,Clock3,LoaderCircle,MessageSquare,Radio,SquareTerminal,Wrench,X} from 'lucide-react';
-import type {Detail} from '../shared/types';
+import type {Detail} from '../shared/studioTypes';
 import {groupTraces,turnStatus} from './traceGroups';
 import {activityItems,toolPresentation,waitingForApproval,type ActivityItem} from './activityModel';
 import {summarizeActivity,stepPresentation,type ActivityStep,type ActivityScope} from './activitySummary';

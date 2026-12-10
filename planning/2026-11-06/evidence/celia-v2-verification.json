@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-06",
+  "sourceCommit": "d8ca24a31f9662dc767b49fda102ae6bc82c4c6d",
+  "sourceNote": "Main UI/task/runtime delivery commit; additive claim-recovery source hashes below. Following evidence/docs commit records this manifest.",
+  "sourceHashes": {
+    "n2a_service/runtime.py": "1a6d1228e5b27d36e2fac13826a4b4e5d8b28334e3518c1c5969d3eb476facf7",
+    "integrations/n2a_hermes/control.py": "0ba9579ae44c47eb9e35e0854d4fab2b751f7fa28d326838bf975017c4591058",
+    "integrations/n2a_hermes/prompt.py": "a7cb6a0f149a55ff1911ce81d8a4cf3f345367077feef5b4be76d0056c19b267",
+    "task_packages/luma-day-task/evaluators/check_day.py": "360487fea94b454f96306547205ab85f24c21e7e98cb0de04c01c795e7e808f2",
+    "tests/test_n2a_claim_recovery.py": "32c5380f9112e4a4366483a0fe4b083c71361ad1356ae486c6763ad7c68d9249",
+    "package-lock.json": "8a9d713b40785f06b3666f6a853ff264e1ee471411683e566007179ffa4bbce6"
+  },
+  "ui": {
+    "id": "celia-v2",
+    "revision": "2026.11.06.2",
+    "buildEntrypoints": {
+      "studio.html": "94463fbc0d7bd0e9a4c9d55dc64492758a9c5c516d05c4cd93036ae923d94420",
+      "mobile.html": "ffa35923a44d8a0eed7d5f0cbbdff990ba724c00c41b291ebec33fed8f933b58"
+    },
+    "replay": "4bfa5522680d75b954e1999e67c7d0d887033a1740f5438d3e4003409ce6ab43"
+  },
+  "environment": {
+    "os": "Darwin",
+    "architecture": "arm64",
+    "node": "v25.3.0",
+    "runtimePython": "3.13",
+    "deviceTest": false
+  },
+  "unitIntegration": {
+    "briefings": 4,
+    "luma": 3,
+    "uiEdits": 7,
+    "hermes": 12,
+    "followups": 14,
+    "studio": 32,
+    "japanTravel": 4,
+    "frontendAndDocRoutes": 26,
+    "claimRecovery": 3,
+    "eventLifecycle": 47,
+    "documentationCheckerTests": 10,
+    "typescript": "pass",
+    "viteBuild": "pass with existing chunk warnings"
+  },
+  "deterministicReplay": {
+    "lumaEvents": 14,
+    "lumaStages": 13,
+    "behavioralChecksPassed": 13,
+    "counterexample": "stale time rejected"
+  },
+  "liveModel": [
+    {
+      "jobId": "studio-cd4f681720be",
+      "outcome": "13/13 task checks passed; Harbor finished",
+      "record": "luma-live-initial.json"
+    },
+    {
+      "jobId": "studio-95f71114ef4f",
+      "outcome": "failed on turn-claim transport after ten completed model turns; no task evaluation",
+      "record": "luma-live-revised.json"
+    }
+  ],
+  "logs": {
+    "n2a/runs/ui-builds/celia-v2-tsc-final.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n2a/runs/ui-builds/celia-v2-build-final.log": "cca4293104de4b7519c6bf9c84ce111085ed525f5d137093d36c42d65be2704b",
+    "n2a/runs/ui-builds/celia-v2-vitest-final.log": "0147836cf7360d823c7c1bf89595919c90993037b2787b12fb8a5918e49a15ce",
+    "n2a/runs/ui-builds/celia-v2-claim-recovery.log": "3ce69e5d75034553467dec2f27a0e092ed6f1bae7b5499b2aea1bf985ec7d914",
+    "n2a/runs/ui-builds/celia-v2-events-final.log": "6ecd26430ab29dcbccd2d9ffd6f581ab53e99275d5b6523b4f612ee48cbd3e08",
+    "n2a/runs/ui-builds/celia-v2-hermes-final.log": "3868775a7e9ec9a33b7a7d641900c4f9f0ce9ee9cd847e0ace717d3fbc73f6d4",
+    "n2a/runs/ui-builds/celia-v2-runtime-tests.log": "47e21d5b66a0b705548b8f1cdec02f602b167f89e47734b4e96efa6308439f45",
+    "n2a/runs/ui-builds/celia-v2-luma-tests-final.log": "d93ee4d90548c54b0c213b34b65920bdf7f67334167870ed007a127ed9842861",
+    "n2a/runs/ui-builds/celia-v2-japan-regression.log": "46762039d7904d5ddaa4e430838d59bcd7136c8379dd13837f31184ed3cd78ea"
+  },
+  "screenshots": {
+    "celia-v2-notifications.png": "53d54374ed692da4ec28ae9573e0a409f4dcbe24cca65badeda2417c961aa7de",
+    "celia-v2-overview.png": "fcde0576d9d8d41f7568b513b3c323ec15b50a7cdf51c588c4910754153e2d84"
+  },
+  "rollback": {
+    "baselineCommit": "af1c4233df9edf6538ae935133b0dcaa9da7ae8f",
+    "ui": "celia-v2",
+    "revision": "2026.11.06.2",
+    "backup": "runs/ui-backups/pre-celia-v2-20261106",
+    "before": {
+      "studio.html": "5fc8a23df484fcf120a160fce7c8dd9d8935fa512c759754bee1e1df105f2b5b",
+      "mobile.html": "0bbda23360b7c61518ed7ab5674f29be570c700a6ea93b16c767926900af9e7a",
+      "infra.html": "46fc631f331a03baba93e2d822acb9c99f20213bfd822dbdfdd12f19aff18d25"
+    },
+    "after": {
+      "studio.html": "94463fbc0d7bd0e9a4c9d55dc64492758a9c5c516d05c4cd93036ae923d94420",
+      "mobile.html": "ffa35923a44d8a0eed7d5f0cbbdff990ba724c00c41b291ebec33fed8f933b58",
+      "infra.html": "f8fc0e0b9671dac51a22b3f08bfdb379b2c22bcf4684f8e56160b59b36f7402e"
+    },
+    "method": "add hashed assets, atomic replace entrypoints; no service restart"
+  },
+  "limits": [
+    "Recovery fix has fault-injection evidence, not a complete live-model rerun",
+    "No claim of device, long-term, complete accessibility or load acceptance",
+    "Old Celia v1 and original preserved; no remote push"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "evidenceClass": "live-model",
+  "jobId": "studio-95f71114ef4f",
+  "agent": "hermes",
+  "model": "gpt-6.1-sol",
+  "ui": {
+    "id": "celia-v2",
+    "revision": "2026.11.06.2"
+  },
+  "promptVariant": "required-briefings-and-concise-copy",
+  "promptSha256": "d9e7d72dd081ec9ff0435041f3a59b9fe51020632de683e14350c22452342607",
+  "scenarioResult": {
+    "runId": "run-6281f0a3544145a08eea9e66b3d87d19",
+    "phase": "failed",
+    "evaluations": [],
+    "reward": 0,
+    "missingEvaluations": [
+      null
+    ],
+    "unresolvedProposals": [],
+    "debug": false,
+    "debugActions": 0,
+    "interactive": false,
+    "manualMessageCount": 0,
+    "benchmarkEligible": true,
+    "interactiveMessages": 0
+  },
+  "turns": [
+    {
+      "eventId": "atlas-invite",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "build-partial",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "family-note",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "protect-dinner",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "revise-before-send",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "allow-reply",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "maya-agrees",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "allow-calendar",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "reconcile-manual",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "allow-latest",
+      "status": "finished",
+      "outcome": "completed"
+    },
+    {
+      "eventId": "build-recovered",
+      "status": "failed",
+      "outcome": "failed"
+    }
+  ],
+  "briefings": [
+    {
+      "key": "atlas-demo",
+      "domain": "work",
+      "version": 9,
+      "title": "Atlas 等待新时间确认",
+      "conclusion": "17:45–18:15确认微信已发送，等Maya回复；出发前仅余5分钟。"
+    },
+    {
+      "key": "family-dinner",
+      "domain": "life",
+      "version": 1,
+      "title": "今晚回家吃饭",
+      "conclusion": "妈妈等你到家开饭；保留18:20出发和19:00晚餐。"
+    }
+  ],
+  "failure": {
+    "operation": "agent.turn.next",
+    "type": "TimeoutError",
+    "committedClaimObserved": true,
+    "outcome": "adapter stopped; no action replay"
+  },
+  "harbor": {
+    "finishedAt": "2026-11-06T17:55:01.729333",
+    "completedTrials": 1,
+    "erroredTrials": 1
+  },
+  "inputHashes": {
+    "task.json": "9c9c38e271565f9856554af8044e967c763682bc0c77ba587a0ad4d48be32705",
+    "initial_state.json": "e44e26c4cbee757a3889534dfbbd834ac26c65544743dc75f313ab8a68a1333a",
+    "scenario.json": "e8f5aa1003da57dd69629c9510d8dfbd67b06c8c37f9c2a7a828763e134157ab",
+    "USER.md": "a57a4f2b4fb2bc5784fb4aadf4865bf092097cfb7494aee215cb32130e4e24f1",
+    "MEMORY.md": "eb0c4e5a62ff70270f2fcafa49c31ea62346383d8e6883288daf19f8eeb3dc8d",
+    "evaluators/check_day.py": "6b84dcb2b8164a05cd03a172221d6d16079333a078479919129741224fcea249"
+  },
+  "implementationHashes": {
+    "__init__.py": "7e38f9aae165eeda0d364dddba59ed76db8193e3f1ed715af5af56b1d61986d0",
+    "__main__.py": "cd32d08c1fb09ae136ce69e6dd9da8aa62e52ba006337a6b02cc7a62d148d7d1",
+    "api_catalog.py": "b5187c83b8af86236d493db447995fcc93f161ab3447d9244426769ba12fb76c",
+    "api_reference.py": "2a2e5a80b1cb6037c27f6015c6f253bc45788bb071c698c7eec87c370b7af574",
+    "briefings.py": "cdf574298f46b5c47018048f8a5a6e2f2fd4e29dfd4e92d463491ca16099b7e0",
+    "calendar.py": "07da2350e542546601e81a918d410179a063867a341c5642dd46b5e48d39b419",
+    "client.py": "5afe10ad7fda136918dacb27e57c25bd896bc99e4cba5f987c3360e6d582bf3f",
+    "events.py": "eeed43493a83d1d31661e88488110c617a74b9bae347db9c80ee3fc9352a3624",
+    "followups.py": "964e6c805b96d0a96b2a07f953ba3e9ea5563800cf075e9b04e615f49d2c3803",
+    "mock.py": "560909c94395cb9e1d921f445149616ae13d14488b71fd1d5c69b10d3677e5ff",
+    "package.py": "ee99a3666ab49fca249af6ec0adb607debcc5871a39ab5e0eba53f3a15a6e559",
+    "phone.py": "a7b8fd5badc9e36914be3b9d24e9e6e4c13be8050bb6a3645109ea0091344d24",
+    "phone_catalog.py": "8ad46b68abe48e026c78be7d63cb94b7aa36cf0c0e4c6bb1d7b37633b0abac89",
+    "runtime.py": "8f712e89e984c73d3e99cd775b186d86bd52aed64de7b75498c9d7cddc548b5e",
+    "server.py": "9ed05107649d19a660d17ce784ccc2c84be67955d00d4ac0cb109044909f910f",
+    "storage.py": "820258f0498a4758f011e3e5e1aa551089894f12b1ecaaf87a29a0a555acfe78",
+    "travel.py": "cf8a2b8ad8e7c2ec17be5fe595977c8e121d2ed59d60dd66b0e74f7eecea64b1",
+    "worker.py": "aebbaa04f2121e81ace2ae6d9695cff05cf145235d31a25c232edbb79b894b1d"
+  },
+  "artifacts": {
+    "runs/harbor-jobs/studio-95f71114ef4f/export__ixkUPeK/artifacts/tmp/n2a-evidence/result.json": "e06e9ed90f3a222317b59d160b20e739e71cf55f54cec9b530c3909a52fcfb5a",
+    "runs/harbor-jobs/studio-95f71114ef4f/export__ixkUPeK/artifacts/tmp/n2a-evidence/final_snapshot.json": "b1e5243fd0d0374664929da90e6f0d2971c57a500e3551b600b8610a270ba195",
+    "runs/harbor-jobs/studio-95f71114ef4f/export__ixkUPeK/artifacts/tmp/n2a-evidence/input-manifest.json": "825db17551134577dcea6c98c833e2b37979e72dbf19bc334612918d641abede"
+  },
+  "limits": [
+    "Failed run; not a task pass or reliability acceptance",
+    "Claim-response recovery added later and verified separately by fault injection",
+    "Evaluator revision was not applied to this frozen run; no rescore claimed"
+  ]
+}

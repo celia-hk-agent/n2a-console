@@ -1,0 +1,946 @@
+{
+  "recordedAt": "2026-11-11T09:30:45.306857+00:00",
+  "baseline": "e1da82a290e6cd797b123d358d666b42d29c206e",
+  "sourcePatchScope": [
+    "n2a/studio"
+  ],
+  "sourcePatchSha256": "acc3954b23fdd1891728cd44bea914190b5fabcac958376bd95e105a7caac37d",
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.11.5",
+  "build": {
+    "result": "pass",
+    "command": "npx vite build --config runs/widgets-modern-20261111/vite.ui.config.ts --outDir runs/ui-builds/overview-polish-20261111",
+    "scope": "UI-only; installed static baseline required"
+  },
+  "tests": {
+    "command": "npx vitest run tests/uiVariants.test.ts tests/inlineCommand.test.ts tests/launcherWorkspaceGesture.test.ts",
+    "passed": 21
+  },
+  "typecheck": {
+    "command": "NODE_OPTIONS=--max-old-space-size=6144 npx tsc --noEmit",
+    "result": "pass",
+    "initialAttempt": "Default 2 GiB heap exhausted, exit134; log retained. No TS error in successful rerun."
+  },
+  "browser": {
+    "checks": [
+      "overview mounted while desktop is active, inert/offscreen",
+      "right desktop swipe enters resident overview",
+      "left returns home; same overview DOM/reading position retained",
+      "other app pages remain accessible through page controls",
+      "capsule centered with equal insets and no nested zoom",
+      "in-place typing remains contained above keyboard",
+      "actual touch right/left swipes passed",
+      "native desktop left/right App paging preserved",
+      "Work tile omits draft/Allow; opening it exposes original editable approval in detail",
+      "existing notification-right entry and reverse return preserved"
+    ],
+    "errors": [],
+    "geometry": {
+      "left": 13.300000190734863,
+      "right": 13.300005912780762,
+      "width": 315.3999938964844,
+      "phoneWidth": 342,
+      "zoom": "1"
+    },
+    "result": "pass"
+  },
+  "initialBrowserAttempt": {
+    "result": "test setup failed",
+    "reason": "Tried clicking offscreen Work before native App paging settled; explicit scrollLeft<1 precondition added; original log retained"
+  },
+  "designReview": {
+    "scope": [
+      "MASTER",
+      "UI variants",
+      "Launcher widgets",
+      "Inline command",
+      "Chinese Luma guide",
+      "AGENTS",
+      "registry and indexes"
+    ],
+    "independentReview": "Current requirements coherent after revision; implementation and device gates remain open",
+    "notClaimed": "Full historical-document semantic audit or full product acceptance"
+  },
+  "deployedEntrypoints": {
+    "studio.html": "9084a978410f97414939f3f27beb6cfde2b7c77f07ea8ac834914f51c159d625",
+    "mobile.html": "285551d1cb2a8a1cbb2bf84a6c70280ba9dde2d5c8866d00ab6e5221a6668f30"
+  },
+  "localArtifacts": {
+    "n2a/runs/overview-polish-20261111/build.log": {
+      "sha256": "7d2f6e533836d3503166eda5a57d11035999e2e3d1f76e2da02c86ecae816175",
+      "bytes": 39071
+    },
+    "n2a/runs/overview-polish-20261111/tests.log": {
+      "sha256": "1647ca8acfdf9d348ca94bd99acf25d69b676c5c3366a720e7ec9e440b6cfd68",
+      "bytes": 391
+    },
+    "n2a/runs/overview-polish-20261111/typecheck.log": {
+      "sha256": "6e6314ad660ef19ef3dedcb49831b473d88b0a1e1c7fff88955e9284d104888e",
+      "bytes": 10700
+    },
+    "n2a/runs/overview-polish-20261111/typecheck-final.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "n2a/runs/overview-polish-20261111/check.mjs": {
+      "sha256": "e2c156f7f4c39f00bf55e12ac0a496a2766f9fa47ad7dc8fdee63e3fd760518d",
+      "bytes": 6496
+    },
+    "n2a/runs/overview-polish-20261111/verification.json": {
+      "sha256": "63dde5620a33eaacfc6584a53c5557dc21a4217b88a5e687263ef643cf1526ce",
+      "bytes": 841
+    },
+    "n2a/runs/overview-polish-20261111/initial-verification.json": {
+      "sha256": "a204baa7ef569584e662de59253de00adf3634de13b0c79c31db0328dcd4c3e4",
+      "bytes": 749
+    },
+    "n2a/runs/overview-polish-20261111/initial-browser.log": {
+      "sha256": "596d61f861067fc56701ec44c7f9e5e5e47e823941daf5f720c2bac8bf9ed8b7",
+      "bytes": 1301
+    },
+    "n2a/runs/overview-polish-20261111/overview-clean.png": {
+      "sha256": "82d4c989371a777a1a4b4367e93dac7e4b743513c2797ab607166163480bb1ab",
+      "bytes": 1282657
+    },
+    "n2a/runs/overview-polish-20261111/work-detail-clean.png": {
+      "sha256": "137667098f0fb9f2b5411a55b9c2e07fe8c4bdc726463b2d20382acb540db0b8",
+      "bytes": 1353937
+    },
+    "n2a/runs/overview-polish-20261111/reference-audit.json": {
+      "sha256": "9bd726ce54b925a41caa5827d9801fef93335da273e6c683a29744c317c18ff0",
+      "bytes": 38182
+    },
+    "n2a/runs/overview-polish-20261111/reference-audit.mjs": {
+      "sha256": "c5d6d44f4fd4762b65800f6e18db88aa1a1a9ed3be1e721d71ae786d6f6a0cdc",
+      "bytes": 8037
+    },
+    "n2a/runs/overview-polish-20261111/docs-tests.log": {
+      "sha256": "85bdb3d23316195a7aad16b696a688d839cd6f3a8ddf856daed46f675b993098",
+      "bytes": 109
+    }
+  },
+  "preview": {
+    "path": "planning/2026-11-11/evidence/overview-polish-preview.jpg",
+    "sha256": "3ec9f276007856502bc52f495451b013c67507d15e9406c4b7a25632d6169833"
+  },
+  "limitations": [
+    "Chromium browser evidence, not native HarmonyOS/device acceptance",
+    "Read-only task replay, no live model or external execution",
+    "Existing Work suggestion selection remains heuristic; no new classification authority",
+    "Notification layout, task and service protocol unchanged",
+    "Resident state remains volatile across process reload",
+    "Old 2026.11.11.4 matrix is historical, not counted as rerun here"
+  ],
+  "rollback": "n2a/runs/ui-backups/pre-overview-polish-20261111",
+  "referenceAudit": {
+    "result": "pass-with-coverage-gap",
+    "summary": {
+      "checks": 50,
+      "passed": 50,
+      "failed": [],
+      "covered": [
+        "meeting-task-normal",
+        "japan-flight-hotel-task-normal",
+        "luma-day-task-normal",
+        "luma-world-task-normal",
+        "luma-world-task-large"
+      ],
+      "unavailable": [
+        {
+          "id": "interaction-task-normal",
+          "reason": "Reference task whitelist excludes interaction-task; URL falls back to meeting-task."
+        }
+      ]
+    },
+    "browser": "Chrome/157.0.8103.39",
+    "checks": [
+      {
+        "id": "meeting-task-normal",
+        "name": "requested fixture and stage loaded",
+        "pass": true,
+        "detail": [
+          {
+            "value": "meeting-task",
+            "text": "会议通知与资料确认",
+            "options": [
+              "meeting-task",
+              "japan-flight-hotel-task",
+              "luma-day-task",
+              "luma-world-task"
+            ]
+          },
+          {
+            "value": "xiaoyi-v3",
+            "text": "小艺 · Luma V9",
+            "options": [
+              "original",
+              "xiaoyi-v3"
+            ]
+          },
+          {
+            "value": "2",
+            "text": "3. 资料到达 · 两项待确认",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "home deep link starts with inactive resident overview",
+        "pass": true
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "rightward desktop swipe activates resident overview",
+        "pass": true
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "requested large text mode active",
+        "pass": true
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "work tile has no hub-plan or approval controls",
+        "pass": true,
+        "detail": {
+          "text": "工作明天下午3点参会确认回复已拟好，等待你的确认。允许后发送卡片中的准确正文；未替你确认出席。",
+          "hubPlans": 0,
+          "approvalControls": 0,
+          "buttons": [
+            "工作明天下午3点参会确认回复已拟好，等待你的确认。允许后发送卡片中的准确正文；未替你确认出席。"
+          ],
+          "bounds": {
+            "x": 14.907691955566406,
+            "y": 76.29230499267578,
+            "width": 153.0230712890625,
+            "height": 108.57404327392578,
+            "top": 76.29230499267578,
+            "right": 167.9307632446289,
+            "bottom": 184.86634826660156,
+            "left": 14.907691955566406
+          }
+        }
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "work detail retains selected pending proposal",
+        "pass": true,
+        "detail": {
+          "expected": "proposal-89966f9d93c049dab02cdc81216f3ea0",
+          "actual": [
+            "proposal-89966f9d93c049dab02cdc81216f3ea0"
+          ]
+        }
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "exact prepared draft remains viewable",
+        "pass": true,
+        "detail": {
+          "expected": [
+            "资料已收到，谢谢。"
+          ],
+          "actual": [
+            {
+              "value": "资料已收到，谢谢。",
+              "disabled": false,
+              "readOnly": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "Allow and Cancel are present and disabled in reference",
+        "pass": true,
+        "detail": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "允许",
+            "disabled": true
+          },
+          {
+            "text": "取消",
+            "disabled": true
+          },
+          {
+            "text": "张伟：明天下午三点开会，请回复是否参加",
+            "disabled": false
+          },
+          {
+            "text": "项目组",
+            "disabled": false
+          },
+          {
+            "text": "张伟",
+            "disabled": false
+          },
+          {
+            "text": "收到项目组的邮件：明天下午会议资料",
+            "disabled": false
+          },
+          {
+            "text": "项目组",
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "no uncaught page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "meeting-task-normal",
+        "name": "no write requests",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "interaction-task-normal",
+        "name": "requested interaction reference unavailable; observed fallback recorded",
+        "pass": true,
+        "detail": [
+          {
+            "value": "meeting-task",
+            "text": "会议通知与资料确认",
+            "options": [
+              "meeting-task",
+              "japan-flight-hotel-task",
+              "luma-day-task",
+              "luma-world-task"
+            ]
+          },
+          {
+            "value": "xiaoyi-v3",
+            "text": "小艺 · Luma V9",
+            "options": [
+              "original",
+              "xiaoyi-v3"
+            ]
+          },
+          {
+            "value": "0",
+            "text": "1. 通知到来之前",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "interaction-task-normal",
+        "name": "no uncaught page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "interaction-task-normal",
+        "name": "no write requests",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "requested fixture and stage loaded",
+        "pass": true,
+        "detail": [
+          {
+            "value": "japan-flight-hotel-task",
+            "text": "日本航班取消：携程机酒联动",
+            "options": [
+              "meeting-task",
+              "japan-flight-hotel-task",
+              "luma-day-task",
+              "luma-world-task"
+            ]
+          },
+          {
+            "value": "xiaoyi-v3",
+            "text": "小艺 · Luma V9",
+            "options": [
+              "original",
+              "xiaoyi-v3"
+            ]
+          },
+          {
+            "value": "5",
+            "text": "6. 机票已换开 · 住宿方案待确认",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "home deep link starts with inactive resident overview",
+        "pass": true
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "rightward desktop swipe activates resident overview",
+        "pass": true
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "requested large text mode active",
+        "pass": true
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "no pending proposal omitted by absent work tile",
+        "pass": true
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "no uncaught page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "japan-flight-hotel-task-normal",
+        "name": "no write requests",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "requested fixture and stage loaded",
+        "pass": true,
+        "detail": [
+          {
+            "value": "luma-day-task",
+            "text": "Luma 一天：工作、生活与后台协同",
+            "options": [
+              "meeting-task",
+              "japan-flight-hotel-task",
+              "luma-day-task",
+              "luma-world-task"
+            ]
+          },
+          {
+            "value": "xiaoyi-v3",
+            "text": "小艺 · Luma V9",
+            "options": [
+              "original",
+              "xiaoyi-v3"
+            ]
+          },
+          {
+            "value": "0",
+            "text": "1. 工作与回家冲突 · 先准备方案",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "home deep link starts with inactive resident overview",
+        "pass": true
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "rightward desktop swipe activates resident overview",
+        "pass": true
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "requested large text mode active",
+        "pass": true
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "work tile has no hub-plan or approval controls",
+        "pass": true,
+        "detail": {
+          "text": "工作Atlas 演示18:30 与回家路程冲突，建议提前。先向Maya确认新时间，未修改日历。",
+          "hubPlans": 0,
+          "approvalControls": 0,
+          "buttons": [
+            "工作Atlas 演示18:30 与回家路程冲突，建议提前。先向Maya确认新时间，未修改日历。"
+          ],
+          "bounds": {
+            "x": 14.907691955566406,
+            "y": 76.29230499267578,
+            "width": 153.0230712890625,
+            "height": 131.10000610351562,
+            "top": 76.29230499267578,
+            "right": 167.9307632446289,
+            "bottom": 207.3923110961914,
+            "left": 14.907691955566406
+          }
+        }
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "work detail retains selected pending proposal",
+        "pass": true,
+        "detail": {
+          "expected": "proposal-92de366125a744e7b55f33ab6e8e0c3c",
+          "actual": [
+            "proposal-92de366125a744e7b55f33ab6e8e0c3c"
+          ]
+        }
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "exact prepared draft remains viewable",
+        "pass": true,
+        "detail": {
+          "expected": [
+            "18:30有安排，今天17:30–18:00线上演示可以吗？"
+          ],
+          "actual": [
+            {
+              "value": "18:30有安排，今天17:30–18:00线上演示可以吗？",
+              "disabled": false,
+              "readOnly": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "Allow and Cancel are present and disabled in reference",
+        "pass": true,
+        "detail": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "允许",
+            "disabled": true
+          },
+          {
+            "text": "取消",
+            "disabled": true
+          },
+          {
+            "text": "Atlas 线上演示",
+            "disabled": false
+          },
+          {
+            "text": "Atlas 改到17:30，保留回家安排",
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "no uncaught page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "luma-day-task-normal",
+        "name": "no write requests",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "requested fixture and stage loaded",
+        "pass": true,
+        "detail": [
+          {
+            "value": "luma-world-task",
+            "text": "Luma 全景 · 原版设计复现",
+            "options": [
+              "meeting-task",
+              "japan-flight-hotel-task",
+              "luma-day-task",
+              "luma-world-task"
+            ]
+          },
+          {
+            "value": "xiaoyi-v3",
+            "text": "小艺 · Luma V9",
+            "options": [
+              "original",
+              "xiaoyi-v3"
+            ]
+          },
+          {
+            "value": "8",
+            "text": "9. 改为17:40 · 草稿未发送",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "home deep link starts with inactive resident overview",
+        "pass": true
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "rightward desktop swipe activates resident overview",
+        "pass": true
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "requested large text mode active",
+        "pass": true
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "work tile has no hub-plan or approval controls",
+        "pass": true,
+        "detail": {
+          "text": "工作Atlas 演示建议提前，保留晚餐与回家路程。等Maya确认再改日历，未代发消息。48/52 · 预览环境",
+          "hubPlans": 0,
+          "approvalControls": 0,
+          "buttons": [
+            "工作Atlas 演示建议提前，保留晚餐与回家路程。等Maya确认再改日历，未代发消息。48/52 · 预览环境"
+          ],
+          "bounds": {
+            "x": 14.907691955566406,
+            "y": 245.53846740722656,
+            "width": 153.0230712890625,
+            "height": 178.97450256347656,
+            "top": 245.53846740722656,
+            "right": 167.9307632446289,
+            "bottom": 424.5129699707031,
+            "left": 14.907691955566406
+          }
+        }
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "work detail retains selected pending proposal",
+        "pass": true,
+        "detail": {
+          "expected": "proposal-1015857949b04a9893138a82f7246b1c",
+          "actual": [
+            "proposal-1015857949b04a9893138a82f7246b1c"
+          ]
+        }
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "exact prepared draft remains viewable",
+        "pass": true,
+        "detail": {
+          "expected": [
+            "Maya，演示改到17:40–18:10可以吗？预览尚在回归，可先用录屏。"
+          ],
+          "actual": [
+            {
+              "value": "Maya，演示改到17:40–18:10可以吗？预览尚在回归，可先用录屏。",
+              "disabled": false,
+              "readOnly": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "Allow and Cancel are present and disabled in reference",
+        "pass": true,
+        "detail": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "允许",
+            "disabled": true
+          },
+          {
+            "text": "取消",
+            "disabled": true
+          },
+          {
+            "text": "Atlas 线上演示",
+            "disabled": false
+          },
+          {
+            "text": "Atlas 演示 · 建议17:40",
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "no uncaught page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "luma-world-task-normal",
+        "name": "no write requests",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "requested fixture and stage loaded",
+        "pass": true,
+        "detail": [
+          {
+            "value": "luma-world-task",
+            "text": "Luma 全景 · 原版设计复现",
+            "options": [
+              "meeting-task",
+              "japan-flight-hotel-task",
+              "luma-day-task",
+              "luma-world-task"
+            ]
+          },
+          {
+            "value": "xiaoyi-v3",
+            "text": "小艺 · Luma V9",
+            "options": [
+              "original",
+              "xiaoyi-v3"
+            ]
+          },
+          {
+            "value": "8",
+            "text": "9. 改为17:40 · 草稿未发送",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "home deep link starts with inactive resident overview",
+        "pass": true
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "rightward desktop swipe activates resident overview",
+        "pass": true
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "requested large text mode active",
+        "pass": true
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "work tile has no hub-plan or approval controls",
+        "pass": true,
+        "detail": {
+          "text": "工作Atlas 演示建议提前，保留晚餐与回家路程。等Maya确认再改日历，未代发消息。48/52 · 预览环境",
+          "hubPlans": 0,
+          "approvalControls": 0,
+          "buttons": [
+            "工作Atlas 演示建议提前，保留晚餐与回家路程。等Maya确认再改日历，未代发消息。48/52 · 预览环境"
+          ],
+          "bounds": {
+            "x": 14.907691955566406,
+            "y": 381.4615173339844,
+            "width": 312.18463134765625,
+            "height": 136.16970825195312,
+            "top": 381.4615173339844,
+            "right": 327.09232330322266,
+            "bottom": 517.6312255859375,
+            "left": 14.907691955566406
+          }
+        }
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "work detail retains selected pending proposal",
+        "pass": true,
+        "detail": {
+          "expected": "proposal-1015857949b04a9893138a82f7246b1c",
+          "actual": [
+            "proposal-1015857949b04a9893138a82f7246b1c"
+          ]
+        }
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "exact prepared draft remains viewable",
+        "pass": true,
+        "detail": {
+          "expected": [
+            "Maya，演示改到17:40–18:10可以吗？预览尚在回归，可先用录屏。"
+          ],
+          "actual": [
+            {
+              "value": "Maya，演示改到17:40–18:10可以吗？预览尚在回归，可先用录屏。",
+              "disabled": false,
+              "readOnly": true
+            }
+          ]
+        }
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "Allow and Cancel are present and disabled in reference",
+        "pass": true,
+        "detail": [
+          {
+            "text": "",
+            "disabled": false
+          },
+          {
+            "text": "允许",
+            "disabled": true
+          },
+          {
+            "text": "取消",
+            "disabled": true
+          },
+          {
+            "text": "Atlas 线上演示",
+            "disabled": false
+          },
+          {
+            "text": "Atlas 演示 · 建议17:40",
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "no uncaught page errors",
+        "pass": true,
+        "detail": []
+      },
+      {
+        "id": "luma-world-task-large",
+        "name": "no write requests",
+        "pass": true,
+        "detail": []
+      }
+    ],
+    "limitations": [
+      "No live task or model launched",
+      "No approval action executed",
+      "Browser evidence is not embedded WebView or device acceptance"
+    ],
+    "cases": [
+      {
+        "task": "meeting-task",
+        "stage": 2,
+        "large": false,
+        "actualTask": "meeting-task",
+        "coverage": "completed",
+        "errors": [],
+        "writeRequests": 0
+      },
+      {
+        "task": "interaction-task",
+        "stage": 0,
+        "large": false,
+        "actualTask": "meeting-task",
+        "coverage": "unavailable",
+        "errors": [],
+        "writeRequests": 0
+      },
+      {
+        "task": "japan-flight-hotel-task",
+        "stage": 5,
+        "large": false,
+        "actualTask": "japan-flight-hotel-task",
+        "coverage": "completed",
+        "errors": [],
+        "writeRequests": 0
+      },
+      {
+        "task": "luma-day-task",
+        "stage": 0,
+        "large": false,
+        "actualTask": "luma-day-task",
+        "coverage": "completed",
+        "errors": [],
+        "writeRequests": 0
+      },
+      {
+        "task": "luma-world-task",
+        "stage": 8,
+        "large": false,
+        "actualTask": "luma-world-task",
+        "coverage": "completed",
+        "errors": [],
+        "writeRequests": 0
+      },
+      {
+        "task": "luma-world-task",
+        "stage": 8,
+        "large": true,
+        "actualTask": "luma-world-task",
+        "coverage": "completed",
+        "errors": [],
+        "writeRequests": 0
+      }
+    ]
+  }
+}
