@@ -1,0 +1,30 @@
+name: Module verification
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: module
+      - uses: actions/checkout@v4
+        with:
+          repository: celia-hk-agent/n2a-services
+          ref: codex/independent-modules
+          token: ${{ secrets.N2A_MODULES_READ_TOKEN }}
+          path: n2a-services
+      - uses: actions/checkout@v4
+        with:
+          repository: celia-hk-agent/n2a-phone
+          ref: codex/independent-modules
+          token: ${{ secrets.N2A_MODULES_READ_TOKEN }}
+          path: n2a-phone
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+        working-directory: module
+      - run: npm test
+        working-directory: module
+      - run: npm run build
+        working-directory: module
