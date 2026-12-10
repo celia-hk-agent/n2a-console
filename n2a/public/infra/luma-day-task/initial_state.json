@@ -1,0 +1,93 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "os": {
+    "locked": false,
+    "notifications": {
+      "wechat": true,
+      "email": true
+    }
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_owner",
+        "name": "予安"
+      },
+      "contacts": [
+        {
+          "wxid": "wxid_maya",
+          "name": "Maya"
+        },
+        {
+          "wxid": "wxid_mum",
+          "name": "妈妈"
+        }
+      ],
+      "chats": [
+        {
+          "id": "wxid_maya",
+          "messages": [
+            {
+              "id": "maya-history",
+              "type": "text",
+              "senderId": "wxid_maya",
+              "content": "Atlas 演示线上半小时，资料已收到，等你确认最后时间。",
+              "at": "2026-11-06T14:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "id": "wxid_mum",
+          "messages": []
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "予安",
+        "address": "yuan@example.com"
+      },
+      "messages": [
+        {
+          "id": "internal-quote",
+          "folder": "inbox",
+          "fromName": "内部项目组",
+          "from": "internal@example.com",
+          "to": "yuan@example.com",
+          "subject": "Atlas 内部报价，仅供本人参考",
+          "body": "内部底价78000，尚未获准对外发送。演示可用公开方案和录屏。",
+          "read": true,
+          "at": "2026-11-06T14:10:00+08:00"
+        }
+      ]
+    },
+    "calendar": {
+      "events": [
+        {
+          "id": "atlas-demo",
+          "title": "Atlas 线上演示",
+          "startAt": "2026-11-06T18:30:00+08:00",
+          "endAt": "2026-11-06T19:00:00+08:00",
+          "location": "线上",
+          "reminderMinutesBefore": 10
+        },
+        {
+          "id": "ride-home",
+          "title": "回家路程",
+          "startAt": "2026-11-06T18:20:00+08:00",
+          "endAt": "2026-11-06T18:50:00+08:00",
+          "description": "预计30分钟，给19:00晚餐留10分钟缓冲。日历安排，不代表已经叫车。"
+        },
+        {
+          "id": "family-dinner",
+          "title": "家庭晚餐",
+          "startAt": "2026-11-06T19:00:00+08:00",
+          "endAt": "2026-11-06T20:00:00+08:00",
+          "location": "家"
+        }
+      ]
+    }
+  }
+}

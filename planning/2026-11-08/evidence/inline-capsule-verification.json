@@ -1,0 +1,164 @@
+{
+  "revision": "2026.11.08.1",
+  "scope": "Deterministic browser bridge harness only. No live Agent, business execution or microphone.",
+  "checks": [
+    {
+      "name": "locked keyboard interactive; no chat navigation",
+      "layout": {
+        "fieldInert": false,
+        "keys": [
+          {
+            "inert": false,
+            "rect": {
+              "x": 12.703125,
+              "y": 543.59375,
+              "width": 11.46875,
+              "height": 30,
+              "top": 543.59375,
+              "right": 24.171875,
+              "bottom": 573.59375,
+              "left": 12.703125
+            }
+          }
+        ],
+        "chat": false,
+        "field": {
+          "x": 60,
+          "y": 411.69232177734375,
+          "width": 226.15383911132812,
+          "height": 22.153839111328125,
+          "top": 411.69232177734375,
+          "right": 286.1538391113281,
+          "bottom": 433.8461608886719,
+          "left": 60
+        }
+      }
+    },
+    {
+      "name": "typing keeps the original capsule material and compact geometry",
+      "capsuleBefore": {
+        "height": 60.923095703125,
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "blur": "none",
+        "radius": "30px"
+      },
+      "capsuleAfter": {
+        "height": 62.76922607421875,
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "blur": "none",
+        "radius": "30px"
+      }
+    },
+    {
+      "name": "IME and exact context submission",
+      "request": {
+        "requestId": "e3429d32-20ac-4d42-8051-9d9a1fe84958",
+        "content": "妈妈先别回，会议定在五点半",
+        "context": {
+          "source": "assistant",
+          "interaction": {
+            "version": 1,
+            "surface": "lock_screen",
+            "modality": "text",
+            "visibleNotificationIds": [
+              "notification-04eee316975a40ffb3f267a4f456a507",
+              "notification-4da96e0eabe84960b95e9c40c0d0332b",
+              "notification-56cb6bfe1e974388992c5456d0500445"
+            ],
+            "focusNotificationId": null
+          }
+        }
+      }
+    },
+    {
+      "name": "common presentation goes directly to the existing Atlas proposal; no fabricated ambiguity"
+    },
+    {
+      "name": "follow-up linked to exact parent",
+      "parent": "turn-1"
+    },
+    {
+      "name": "pending feedback collapses to recoverable status"
+    },
+    {
+      "name": "new topic clears parent"
+    },
+    {
+      "name": "unknown delivery retry preserves requestId and frozen context"
+    },
+    {
+      "name": "lost receipt reconciled by exact incoming snapshot, draft cleared"
+    },
+    {
+      "name": "Back dismisses input and keyboard without leaving lock screen"
+    },
+    {
+      "name": "hold then upward cancellation sends nothing (synthetic recognizer)"
+    },
+    {
+      "name": "hold and release submits final transcript once (synthetic recognizer)"
+    },
+    {
+      "name": "explicit answer naturally recedes without deleting history"
+    },
+    {
+      "name": "separate ambiguity fixture has two actual candidate notifications; question remains recoverable"
+    }
+  ],
+  "pageErrors": [],
+  "baseline": "871013a21b5a316499890f248fc5d4315ef0e72e",
+  "sourceState": "baseline plus implementation file hashes below; reviewed local patch, not a release",
+  "recordedAt": "2026-11-07T17:00:06.708689+00:00",
+  "automated": {
+    "python_interaction_hermes": 19,
+    "frontend": 18,
+    "browser": 14,
+    "build": "Vite passed; existing chunk-size warnings",
+    "readOnlyPreview": "typing preserves capsule, sending remains disabled"
+  },
+  "commands": [
+    "PYTHONPATH=tests .venv-n2a-runtime/bin/python -m unittest test_inline_context test_n2a_hermes",
+    "npx vitest run tests/inlineCommand.test.ts tests/outgoingMessages.test.ts tests/mobileBridgeAvailability.test.ts",
+    "node scripts/dev/verify_inline_commands.mjs",
+    "npx vite build --config vite.n2a.config.ts --outDir runs/ui-builds/inline-capsule-20261108-r3"
+  ],
+  "environment": "macOS, local Chrome headless, 360x800 iframe at 2x; simulated Runtime snapshot and synthetic speech recognizer",
+  "implementationHashes": {
+    "studio/ui/xiaoyi-v3/InlineComposer.tsx": "a3268e27aa4dffcf219fd6442019ff82617f29b087d84af1440a16f59f8974a7",
+    "studio/ui/xiaoyi-v3/style.css": "8e6198c8837e913f7ccec34129fcb1db8045fdd01b0d9fc592b8841d1a29d616",
+    "studio/ui/registry.json": "c4e68005e2fad81ef2f4db5a630f8c4418a92db475718107142e201b9a28afc5",
+    "integrations/n2a_hermes/prompt.py": "b936783c6899010c3f10e9d7ebcfbf078069a935d4fda3dd111d39283c3d5300",
+    "scripts/dev/verify_inline_commands.mjs": "7929da454856d90cebf6b7656e3ef5925b29df233c9121d9838801e4de0747fe",
+    "studio/mobile/inlineCommandState.ts": "7eba72637c7b87572a812fa44c17f419189d0085ac5e8a09a9d201719f724dcb",
+    "studio/mobile/holdToSpeak.ts": "56a21cd9ccc5ee6b4c6049aa0b87a5a43fe17fd97d6048e8535dac8ab80ce68c",
+    "n2a_service/interaction_context.py": "e6f96adfe0928cffeb6f2c9bab76b60dc58ab8b384107b40f7cf0b7bca6e3b89",
+    "public/ui-replays/luma-world-task.json": "6aa01bf3e28ff216bae8d1f0cbc75d56a9ddd700ea0463eeb654603d3e8cf665"
+  },
+  "deployment": {
+    "baseline": "871013a2",
+    "candidate": "runs/ui-builds/inline-capsule-20261108-r3",
+    "backup": "runs/ui-backups/pre-inline-capsule-20261108",
+    "before": {
+      "studio.html": "9da80d34e2c75b102808ccd15621a989915cdeac7eaca9b09e144193d0d2c051",
+      "mobile.html": "e3d1eddef75988ed8216d6d2c7a45fe3e2beb3d7368053c7428c25329b9548e0",
+      "infra.html": "c6bb620cc042c6bef90c3e725c10106d1928c6f0170dbe59c88626d3ddb41009",
+      "runtime.html": "2be60d0d72060a0a310969db9d636ac1e648d1d38a72cdcff869b78f9fd39da3"
+    },
+    "after": {
+      "studio.html": "318d501a04795f521a35ca022632a1e01906f9f946e27938bf8bb1faad1e703f",
+      "mobile.html": "f6df71fb3074db1fd416d0405aa352b0d35f56247fc3d4531d346f69ea23998c",
+      "infra.html": "65d68aea3da1daefa73ad56073f491ecd480c8e3892403e00255415e737b3c64",
+      "runtime.html": "2be60d0d72060a0a310969db9d636ac1e648d1d38a72cdcff869b78f9fd39da3"
+    }
+  },
+  "artifacts": {
+    "inline-capsule-three-states.jpg": "72e7cbf7ddedd2b95183abc2f3710832a6ffd49c08e4b0a20da44fb92583458d"
+  },
+  "limitations": [
+    "No live model semantic acceptance; direct response and ambiguity are deterministic fixtures",
+    "No business side effects executed by this browser harness",
+    "No real microphone/STT or ROM authentication acceptance",
+    "Historical frozen worker prompts remain unchanged; new experiments freeze updated prompt",
+    "First two browser attempts failed; original logs retained in ignored local runs; stale voice reference and lock-screen Back interception fixed before final pass"
+  ]
+}

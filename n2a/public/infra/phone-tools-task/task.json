@@ -1,0 +1,27 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "phone-tools-task",
+  "title": "全手机工具集联调",
+  "description": "同一套全量工具下，按自然语言要求跨笔记、待办、时钟、文件和短信执行，经审批后核对实际结果。",
+  "environment": {
+    "initialTime": "2026-10-22T17:00:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 900000,
+    "agentTurnTimeoutMs": 240000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  },
+  "evaluation": {
+    "script": "evaluators/check_phone.py",
+    "trigger": "after_task"
+  }
+}

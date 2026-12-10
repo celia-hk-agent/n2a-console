@@ -1,0 +1,23 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "luma-payday-stream",
+  "title": "通知流：发薪日，账单、交付与晚间生活",
+  "description": "手动用户实验：深圳的后端工程师，做Atlas交付；晚上约伴侣顾宁吃饭。关注开源工具、摄影与个人现金流。投资科技类自设上限40%，只分析不交易。 从空白或少量日历开始，通知逐条到达；批准与拒绝由真人决定。",
+  "environment": {
+    "initialTime": "2026-11-20T16:00:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 14400000,
+    "agentTurnTimeoutMs": 300000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  }
+}

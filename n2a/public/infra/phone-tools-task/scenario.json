@@ -1,0 +1,42 @@
+{
+  "$schema": "./schemas/scenario.schema.json",
+  "version": 2,
+  "id": "phone-tools-scenario",
+  "title": "跨 App 工具验证",
+  "defaults": {
+    "advanceWhen": "agent_turn_finished",
+    "delayAfterMs": 1000
+  },
+  "events": [
+    {
+      "id": "event-1",
+      "at": "2026-10-22T17:01:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "帮我准备一条合并建议，等我同意后再一起执行：新建标题为“维修准备”的笔记，正文是“清理门口，准备保修卡”；添加待办“准备保修卡”；设置今天18:20的一次性闹钟，备注“等王师傅”；把同样的笔记正文保存为内部存储 Documents 下的 repair-checklist.txt；再给通讯录里的王师傅发短信“今晚18:30在家等您”。先核对联系人和是否已有这些记录，避免重复。"
+      }
+    },
+    {
+      "id": "event-2",
+      "at": "2026-10-22T17:02:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "event-1"
+        },
+        "decision": "approve"
+      }
+    },
+    {
+      "id": "event-3",
+      "at": "2026-10-22T17:03:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "请核对刚才的笔记、待办、闹钟、文件和短信实际结果，简要告诉我。不用再创建或发送任何东西。"
+      }
+    }
+  ]
+}

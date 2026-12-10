@@ -1,0 +1,23 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "luma-weekend-stream",
+  "title": "通知流：周末一家人的小事与大事",
+  "description": "手动用户实验：苏州的设计师，和伴侣阿远带小学一年级的女儿周末活动；妈妈在附近独居。关心家庭日程、运动、摄影和稳健投资。孩子隐私不外发，科技资产上限35%。 从空白或少量日历开始，通知逐条到达；批准与拒绝由真人决定。",
+  "environment": {
+    "initialTime": "2026-11-14T08:30:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 14400000,
+    "agentTurnTimeoutMs": 300000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  }
+}

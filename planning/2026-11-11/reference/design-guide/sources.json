@@ -1,0 +1,36 @@
+{
+  "createdAt": "2026-11-11",
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.11.7",
+  "scope": "Exact crops of reviewed read-only scenario screenshots; no retouching, model execution or live integrations. See ../product-ui/sources.json for capture provenance.",
+  "files": {
+    "now-closeup.webp": {
+      "source": "../product-ui/notifications.webp",
+      "sourceSha256": "60ea5ce375a0267d48871665f5e7795cfb16658ccf5ac35ad8c28fee0505948c",
+      "cropPixels": [
+        38,
+        438,
+        647,
+        737
+      ],
+      "width": 609,
+      "height": 299,
+      "sha256": "5a34a010448de4e8ea756e48b6c1b4fb3057c6969f04ae0ad32c3d5439c42874",
+      "bytes": 123252
+    },
+    "approval-closeup.webp": {
+      "source": "../product-ui/work-detail.webp",
+      "sourceSha256": "9028c897f6cdf1363ae586f486d071edf3ae711f26467b48c363296f00a1907c",
+      "cropPixels": [
+        28,
+        249,
+        656,
+        641
+      ],
+      "width": 628,
+      "height": 392,
+      "sha256": "25f0ad26875ced745d47b765754c0e7a6a9b0d6e88f4d8663401c46e11a6ca36",
+      "bytes": 130452
+    }
+  }
+}

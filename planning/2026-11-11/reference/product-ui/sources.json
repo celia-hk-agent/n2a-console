@@ -1,0 +1,79 @@
+{
+  "capturedAt": "2026-11-11",
+  "sourceCommit": "c93ae1c2dcf8b03664187085f173ad4daed434d0",
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.11.7",
+  "sourceUrl": "/studio.html?review=reference&ui=xiaoyi-v3&task=luma-world-task&stage=8&surface=home",
+  "capture": "Chrome via Puppeteer, 1440×1080 viewport, deviceScaleFactor 2; iframe screenshots after UI navigation. Typing was not submitted.",
+  "scope": "Read-only deterministic scenario; fictional news/portfolio, no real messages sent, no Agent task executed. Screenshots are current UI presentation evidence, not capability acceptance.",
+  "displayedSimulatedDate": "2026-11-06",
+  "files": {
+    "home.webp": {
+      "width": 684,
+      "height": 1520,
+      "bytes": 134536,
+      "sha256": "fb46c470d0922d095f6c97f38b0287cf2393d04294ce62eb15eaf2b2e9abeb1e",
+      "sourcePngSha256": "2dabcec732fc6ae80438b9cab7942e203452147cdc4fb55f0230e5e1215fb52c"
+    },
+    "overview.webp": {
+      "width": 684,
+      "height": 1520,
+      "bytes": 126906,
+      "sha256": "27e9d45f5f62151d93906fbdaff2c6dad618ea89322e9036e99e285d668b7174",
+      "sourcePngSha256": "f41cc743a2bc2df4d297cb40e8ea93fa23e5b1016e4ae090f6e522306af7b29f"
+    },
+    "notifications.webp": {
+      "width": 684,
+      "height": 1520,
+      "bytes": 168128,
+      "sha256": "60ea5ce375a0267d48871665f5e7795cfb16658ccf5ac35ad8c28fee0505948c",
+      "sourcePngSha256": "f1efff52364c8e42f9c1bd1d6c91183cb2ae85d65747db2d9c39c50f104af566"
+    },
+    "work-detail.webp": {
+      "width": 684,
+      "height": 1520,
+      "bytes": 124938,
+      "sha256": "9028c897f6cdf1363ae586f486d071edf3ae711f26467b48c363296f00a1907c",
+      "sourcePngSha256": "f561eb8c08ddd32dff9d3962c688d8192c976d1191f68359aff179fa033d22ba"
+    },
+    "typing.webp": {
+      "width": 684,
+      "height": 1520,
+      "bytes": 121008,
+      "sha256": "4ed094d1ddacd761b30867b60dda9ecc56950d696df0b69e4b1857faf2439779",
+      "sourcePngSha256": "1d1f8f016708da2c331d5a38bc6ec0d9b0b1b04d126ae5ea7f9cd3a12bc381ad"
+    },
+    "chat.webp": {
+      "width": 684,
+      "height": 1520,
+      "bytes": 180536,
+      "sha256": "c77c5e7cf3bdbaaca434968ea43c19289bb9111659ce5a511b6f3be624546f50",
+      "sourcePngSha256": "3210aed5085b632229b3193439ac04572bd33283aa2c4b87415935b177d27193"
+    },
+    "notification-closeup.webp": {
+      "width": 609,
+      "height": 330,
+      "bytes": 36354,
+      "sha256": "840781b0f08a5f6c33a4b22755757ba3ab30562160023f970fb8061105c9239c",
+      "source": "notifications.png; original screenshot crop",
+      "cropPx": [
+        38,
+        775,
+        647,
+        1105
+      ]
+    }
+  },
+  "sourceNote": "Baseline commit plus the single-indicator fix committed with this manifest; bundle and source hashes identify the captured working tree.",
+  "capturedBuildSha256": {
+    "mobile.html": "bacd10e92d7c8dbb22379723c9ac47ea9f7158765ab4f50d69de0fe9c619623e",
+    "studio.html": "7f4cd8d940cfe8dae5d33d0c067d6b2a2c921a7ddd83706ea36df2b5fd4fa624"
+  },
+  "sourceFilesSha256": {
+    "studio/ui/xiaoyi-v3/shared.tsx": "336c9db679e9881c45710102b9e41b62415dcc78403ed64f18db6f5e986b6933",
+    "studio/ui/xiaoyi-v3/style.css": "b431f6270f26adeed1d16cbb75bda56d93cc6c6167aac6305f61283044f4d114",
+    "studio/mobile/main.tsx": "4b07fe5044bca42863bede975cf086bcead0737fcb08acf0690c12275beadf96",
+    "os/SystemShell.tsx": "bfce132c003e7a324c0640006a7400aca28bcb76ca0314dc49755d07e5b77c9f",
+    "public/ui-replays/luma-world-task.json": "a7be08314cc0e540639f74dcad9dc449f1f9ba1043ee7558ab783322b8856d52"
+  }
+}

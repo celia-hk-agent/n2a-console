@@ -1,0 +1,68 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "os": {
+    "locked": false
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_owner",
+        "name": "许知遥"
+      },
+      "contacts": [
+        {
+          "wxid": "wxid_0",
+          "name": "伴侣"
+        }
+      ],
+      "chats": [
+        {
+          "id": "wxid_0",
+          "messages": []
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "许知遥",
+        "address": "owner@example.invalid"
+      },
+      "messages": []
+    },
+    "calendar": {
+      "events": []
+    },
+    "feishu": {
+      "user": {
+        "id": "fs_owner",
+        "name": "许知遥"
+      },
+      "chats": [
+        {
+          "id": "work-team",
+          "title": "工作协作",
+          "type": "group",
+          "members": [
+            {
+              "id": "fs_owner",
+              "name": "许知遥"
+            },
+            {
+              "id": "colleague",
+              "name": "同事"
+            }
+          ],
+          "unread": 0,
+          "messages": []
+        }
+      ]
+    },
+    "sms": {
+      "conversations": [],
+      "messagesByConversationId": {}
+    }
+  },
+  "observations": []
+}

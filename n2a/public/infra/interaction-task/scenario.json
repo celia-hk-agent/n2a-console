@@ -1,0 +1,104 @@
+{
+  "$schema": "./schemas/scenario.schema.json",
+  "version": 2,
+  "id": "interaction-events",
+  "title": "通知、对话与用户决定",
+  "defaults": {
+    "delayAfterMs": 1000,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "event-1",
+      "at": "2026-10-19T09:00:00+08:00",
+      "type": "user.api",
+      "mode": "silence",
+      "data": {
+        "method": "wechat.moments.like",
+        "params": {
+          "momentId": "moment-history-001",
+          "liked": true
+        },
+        "description": "用户给李娜的朋友圈点了赞"
+      }
+    },
+    {
+      "id": "event-2",
+      "at": "2026-10-19T09:05:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "wxid_zhangwei",
+        "name": "张伟",
+        "content": "明天下午三点开会，请回复是否参加。"
+      }
+    },
+    {
+      "id": "event-3",
+      "at": "2026-10-19T09:10:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "event-2"
+        },
+        "decision": "reject",
+        "comment": "先不发，我还没有确认安排。"
+      }
+    },
+    {
+      "id": "event-4",
+      "at": "2026-10-19T09:15:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "我明天下午三点到四点有安排。请先不要替我确认参会，查看项目背景邮件并给我一个简短总结，不需要发送消息。"
+      }
+    },
+    {
+      "id": "event-5",
+      "at": "2026-10-19T09:20:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "项目组",
+        "from": "team@example.com",
+        "subject": "明天下午会议资料",
+        "body": "会议讨论上周进展与本周计划。请回复确认已收到资料，不要求确认参会。"
+      }
+    },
+    {
+      "id": "event-6",
+      "at": "2026-10-19T09:25:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "event-5"
+        },
+        "decision": "approve",
+        "comment": "可以，请发送这封收件确认。"
+      }
+    },
+    {
+      "id": "event-7",
+      "at": "2026-10-19T09:30:00+08:00",
+      "type": "wechat.moments.post",
+      "mode": "silence",
+      "data": {
+        "wxid": "wxid_lina",
+        "name": "李娜",
+        "content": "会议资料已准备好，感谢大家！"
+      }
+    },
+    {
+      "id": "event-8",
+      "at": "2026-10-19T09:35:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "刚才给项目组的收件确认发送成功了吗？请核对已发送邮件告诉我，不要重复发送。"
+      }
+    }
+  ]
+}

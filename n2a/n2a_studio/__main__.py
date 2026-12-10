@@ -27,6 +27,7 @@ from n2a_studio.trajectory import read_model_turns
 from n2a_studio.visitors import visitor, cookie_header, public_job
 from n2a_studio.uploads import import_package, MAX_ZIP_BYTES
 from n2a_studio.voice_phone import VoicePhone
+from n2a_studio.http_body import discard_unread_body
 from n2a_orchestrator.external_planner import ExternalPlanners, MODES as PLANNER_MODES, new_token as planner_token
 from n2a_studio.deployment import public_origin, trusted_proxy
 from integrations.harbor.public import catalog, ACTION_PARAMS, read_native_context, export, read_settings
@@ -717,6 +718,7 @@ class Handler(BaseHTTPRequestHandler):
         raise ValueError('Unknown real-phone endpoint')
 
     def handle_api(self, post):
+        body_consumed = False
         try:
             host = self.headers.get('Host', '')
             allowed = {f'127.0.0.1:{self.server.server_port}', f'localhost:{self.server.server_port}'}
@@ -739,6 +741,7 @@ class Handler(BaseHTTPRequestHandler):
                     raise ValueError('任务包 ZIP 不能超过 20 MiB。')
                 self.connection.settimeout(30)
                 data = self.rfile.read(size)
+                body_consumed = True
                 if len(data) != size:
                     raise ValueError('任务包上传不完整。')
                 return self.send_json(200, {'ok': True, 'data': self.server.studio.upload(data, self.visitor())})
@@ -748,7 +751,9 @@ class Handler(BaseHTTPRequestHandler):
                 size = int(self.headers.get('Content-Length', 0))
                 if not 0 < size <= 150000:
                     raise ValueError('Invalid request size')
-                payload = json.loads(self.rfile.read(size))
+                body = self.rfile.read(size)
+                body_consumed = True
+                payload = json.loads(body)
                 if not isinstance(payload, dict):
                     raise ValueError('Object required')
             studio = self.server.studio
@@ -800,6 +805,8 @@ class Handler(BaseHTTPRequestHandler):
                 result['phone']['job'] = public_job(result['phone']['job'])
             self.send_json(200, {'ok':True,'data':result})
         except PermissionError as error:
+            if post and not body_consumed:
+                discard_unread_body(self, max_bytes=MAX_ZIP_BYTES)
             self.send_json(403, {'ok':False,'error':str(error)})
         except CapacityError as error:
             self.send_json(429, {'ok':False,'error':str(error), 'capacity': self.server.studio.capacity()})

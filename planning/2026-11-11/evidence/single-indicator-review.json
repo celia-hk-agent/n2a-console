@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-11",
+  "revision": "2026.11.11.7",
+  "baseline": "c93ae1c2dcf8b03664187085f173ad4daed434d0",
+  "rootCause": "Page-local Luma indicator and native system indicator painted simultaneously; page-local bar also resized above keyboard, while native ink was occluded by the IME stacking context.",
+  "fix": "One passive Xiaoyi indicator at phone viewport level for active Xiaoyi pages/open keyboard; suppress only native ink, retain original hit target and handlers. Ordinary App/desktop and historical UI default unchanged.",
+  "verifiedStates": [
+    "chat",
+    "chat-keyboard",
+    "chat-keyboard-dismissed",
+    "home",
+    "home-keyboard",
+    "overview",
+    "detail",
+    "settings",
+    "board",
+    "board-keyboard",
+    "board-keyboard-dismissed",
+    "notifications",
+    "notifications-keyboard",
+    "notifications-keyboard-dismissed",
+    "lock",
+    "lock-keyboard",
+    "lock-keyboard-dismissed",
+    "wechat-app",
+    "gesture-return-home",
+    "empty-notifications",
+    "chat-narrow",
+    "overview-narrow"
+  ],
+  "browserErrors": [],
+  "verification": "Each repaired state has exactly one paint candidate with expected owner; inspected chat/keyboard screenshots and retained native mouse home gesture. No business calls sent.",
+  "limits": "Browser simulator fixture; no real device or model execution. Initial encoding and intermediate layering evidence retained separately in ignored runs.",
+  "backup": "n2a/runs/ui-backups/pre-single-indicator-20261111",
+  "evidence": {
+    "runs/single-indicator-20261111/before/results.json": "e70332262a8896122130afaa40d22116d575a7cd62bb9239e511ce86d9839286",
+    "runs/single-indicator-20261111/after/results.json": "30de5175b2099bbdd8870357e77089804506841c5fd32864e382725a4929a17d",
+    "runs/single-indicator-20261111/after/chat.png": "dc5fb5ef550101b1441379cc3afe494d5d72bee1e520a0d4a1167439c2eca795",
+    "runs/single-indicator-20261111/after/chat-keyboard.png": "c1b711c922553dd917b1d4efa55f67604001843cb768c803ddb83cc09327736d",
+    "runs/single-indicator-20261111/after/lock-keyboard.png": "309b035b48b3cb85cab1a4bab347b9e3288b07a3bb27e6a15e763b06c6fa2594",
+    "runs/single-indicator-20261111/build-final.log": "7aed5133feaf524f99c2b7ccc3c617ea4a5805633762e8d4776057253e1fdad3",
+    "runs/single-indicator-20261111/tests.log": "8ad58f4ace5d7a47ccd93953bb1b36388e3b0c1a60e42ff2d6034f4bacadc0b6"
+  },
+  "checks": {
+    "vitest": {
+      "files": 3,
+      "tests": 27,
+      "result": "pass"
+    },
+    "engineeringDocs": {
+      "registered": 58,
+      "result": "pass"
+    },
+    "build": "pass"
+  }
+}

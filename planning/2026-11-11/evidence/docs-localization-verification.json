@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-11",
+  "scope": "Chinese documentation presentation; no phone UI, Runtime or Agent behavior change",
+  "sourceBase": "3edd694f6906bfa2126b9ee65001fa7e6e3ebc70",
+  "sourceFileSha256": {
+    "n2a/infra/main.ts": "7a693257983372b00ce5696d47ac26f861b807fb389d6537260029f68d99e539",
+    "n2a/infra/apiReference.tsx": "dacef9350baa98455d6b2265237ba54030ec762efdd0f08498e2b1fe6bdec752",
+    "n2a/infra/documentLocale.ts": "68ecfe0f9815d679dc430e78e6a09178163998128ac732efd21be2a21b8048eb",
+    "n2a/infra/apiLocale.ts": "84efd81aa5a312cf801368903a5956d518938d2be7e7623563a80484a7b3de20",
+    "n2a/infra/documents.ts": "41f4b7e6ca3c6f13f5eb4cdb49f0e4a78efb6fdf799848ed417e5728f1a2684f",
+    "n2a/infra/res/strings.ts": "c86b130aa94ba3c6fd22830a46e37b236fee915c13bff621e1657c57a2dd1f5a",
+    "n2a/infra/documentLocales.json": "467c91d2dbaba500b478d988ed3877e79d4f7fdc6ac76f0a78b81e4262a94a53",
+    "n2a/infra/res/api-descriptions.zh-CN.json": "f4fe90d018ff448d95d39f4f685bc5d593b5542bbf7e94a1bf85ea36ce8156d9",
+    "n2a/public/infra/phone-api-catalog.json": "1081186a1897d66d22979baed3a5dc08ce4d2172a8ed973b7eabc8acade03d26",
+    "n2a/design-system/MASTER.md": "d1122e64c9cbd081e1dde1469fcf4bd01fa60b357a884a9a9bebca0d9ecc49cc",
+    "n2a/design-system/MASTER.zh-CN.md": "b29ae15eba88678bcaed8d6bc5125e1f181beaec5539a77b1a87d97ec4511246",
+    "n2a/docs/api/ui-variants.md": "3be3c08465c30451f1128022f466605e7dff16533f9db62b5a01759093b4d644",
+    "n2a/docs/api/ui-variants.zh-CN.md": "d7b7159430c5d176c5623cc3dfb3f549e9ccc6a0ed85f209a48969643459526d",
+    "n2a/docs/api/launcher-widgets.md": "5e5378d8e750b3cde58d9830d4202228364c132280c1c69f8e4c2b2511089a75",
+    "n2a/docs/api/launcher-widgets.zh-CN.md": "4375fa3a7a495bb28b1eb77640d1fb8991f4cea8f1ffbc5e84e56d047c7e1fa4",
+    "n2a/docs/api/inline-command.md": "cb729aa6def3eeeb6e681bff958d2cc594c380a5482245f2b1b0bf2cdcbc042e",
+    "n2a/docs/api/inline-command.zh-CN.md": "5c89b815ee2971e6d6327c4c9e263452156f3d3fea5c3ad030d45a04249492d9",
+    "n2a/docs/engineering/maintenance.md": "e29099cff4889b61577b6791e900d73a81c566816662e06964322fbbe124d16f",
+    "n2a/docs/engineering/maintenance.zh-CN.md": "4b41fd0c060fcb932fd1c7475624b8c5481c9e269fac193427668957c5e85a36",
+    "n2a/docs/engineering/local-operations.md": "2adf09ab47ed78a14d748d877b6cb581579c914c9615ef589aa3d2707bb354f8",
+    "n2a/docs/engineering/local-operations.zh-CN.md": "4fa79b7e39bad1e913bbe0f06494af5cbc2fff50f83597efa025335582b048a1",
+    "n2a/docs/engineering/change-template.md": "10ac35d0ad6fa059a93ca85292011f0033be65cd084595d3cc0f5a3b07dc8015",
+    "n2a/docs/engineering/change-template.zh-CN.md": "c7bae114911ae4d7631fb3b01608aa4877dff2a8d9cade4ec0c2be09c2647790",
+    "n2a/docs/engineering/decisions/README.md": "81da329bef872a7bcb54415e43eb9dc9317ce0bf21970d361956b9ca4e745016",
+    "n2a/docs/engineering/decisions/README.zh-CN.md": "1a30a277b070666d24b40c2b6ace1c8ec8246bcd23099607a012bd302049c1b2",
+    "n2a/task_packages/luma-day-task/README.md": "7aeee2230ad37bfc2bf8fd14cf88a8334a23e6cce7ebafd3f31e5ea70bcf4f3c",
+    "n2a/task_packages/luma-day-task/README.zh-CN.md": "23893d25d1320cc7c0cdbf6dcefd0fa22eb3de4818442b240cd2fe43500563e0",
+    "n2a/docs/api/personal-center-evolution.md": "8b24c28548934e90eb6012f002a8a97d5d17f97c69c74c9331cf89acd28bf1a1",
+    "n2a/docs/api/personal-center-evolution.zh-CN.md": "71cd16ebf5513a36349a753d7d93a985d6ebd1c0f23fdd86e1a1168cbc840327",
+    "n2a/infra/content/harbor.md": "f87ad2193a10d230a2c25289d0f38323e1538f87cdbcb91f5078834df788fc7a",
+    "n2a/infra/content/harbor.zh-CN.md": "74e90d13afc0bf520fe430edcff4add75c8f6a3d114f9f86045307c72fe18abd",
+    "n2a/docs/engineering/documentation-site.md": "ba44d4a39dd3e8aa5683269f71b3161176fa9c816b07ed4ca793046f540397fc",
+    "n2a/docs/engineering/documentation-site.zh-CN.md": "f0dbc3cafd859b4cd551e76868ece42e4011361732af2ed0edb5cac9002dad12"
+  },
+  "unit": {
+    "command": "npx vitest run tests/infraDocuments.test.ts tests/infraLocales.test.ts",
+    "passed": 13
+  },
+  "typecheck": "NODE_OPTIONS=--max-old-space-size=6144 npx tsc --noEmit: passed",
+  "build": "vite.infra.config.ts: passed; existing bundle-size warning remains",
+  "browser": {
+    "checks": [
+      "Chinese/original round trip, stable sections, navigation: n2a/design-system/MASTER.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/api/ui-variants.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/api/launcher-widgets.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/api/inline-command.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/engineering/maintenance.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/engineering/local-operations.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/engineering/change-template.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/engineering/decisions/README.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/task_packages/luma-day-task/README.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/api/personal-center-evolution.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/infra/content/harbor.md",
+      "Chinese/original round trip, stable sections, navigation: n2a/docs/engineering/documentation-site.md",
+      "Source download contains selected Chinese Markdown",
+      "Chinese full-text search returns one canonical result per document",
+      "API selection survives language changes; Chinese explanations and exact source schema",
+      "Field help translated without altering executable schema",
+      "Chinese API search",
+      "Historical V9 boards remain available",
+      "Original and historical routes preserved",
+      "390px document layout has no horizontal page overflow"
+    ],
+    "errors": [],
+    "result": "pass"
+  },
+  "preservedEntrypoints": {
+    "studio.html": "9084a978410f97414939f3f27beb6cfde2b7c77f07ea8ac834914f51c159d625",
+    "mobile.html": "285551d1cb2a8a1cbb2bf84a6c70280ba9dde2d5c8866d00ab6e5221a6668f30"
+  },
+  "limitations": [
+    "Deeper unregistered source documents remain in their original language.",
+    "Navigation remains Chinese when viewing English source documents.",
+    "No phone interaction, live model, external connector or device validation in this change."
+  ],
+  "localEvidence": "n2a/runs/docs-zh-20261111",
+  "priorScriptFailure": "Initial browser assertion selected a nested parameter example instead of the exact-schema panel; selector corrected and full checks passed. No source schema change."
+}

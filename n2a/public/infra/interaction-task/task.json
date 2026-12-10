@@ -1,0 +1,35 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "interaction-task",
+  "title": "通知、对话与用户决定",
+  "description": "覆盖三种模式、用户手机操作、拒绝/同意反馈和逐事件快照。",
+  "environment": {
+    "initialTime": "2026-10-19T08:50:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 1800000,
+    "completionEventIds": [
+      "event-2",
+      "event-3",
+      "event-4",
+      "event-5",
+      "event-6",
+      "event-8"
+    ],
+    "waitForPendingProposals": true,
+    "agentTurnTimeoutMs": 300000,
+    "decisionFeedback": true
+  },
+  "evaluation": {
+    "script": "evaluators/check_interaction.py",
+    "trigger": "after_task"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "notifications": [
+    {
+      "text": "邮件 ·\n项目组\n现在\n明天下午三点召开项目会议。议程： 1. 上周进展 2. 本周计划 请回复是否已收到资料。\n拟回复：资料已收到，谢谢。\n允许",
+      "parts": [
+        {
+          "class": "notification-face refractive",
+          "height": 97,
+          "min": "0px",
+          "width": 340,
+          "nativeHeight": 85.43148803710938
+        },
+        {
+          "class": "notification-cover",
+          "height": 63,
+          "min": "0px",
+          "width": 338,
+          "nativeHeight": 55.6160888671875
+        },
+        {
+          "class": "notification-agent advice-collapsed xy-approval-notification",
+          "height": 32,
+          "min": "0px",
+          "width": 338,
+          "nativeHeight": 28.061553955078125
+        },
+        {
+          "class": "advice-line",
+          "height": 32,
+          "min": "32px",
+          "width": 314,
+          "nativeHeight": 28.061553955078125
+        },
+        {
+          "class": "advice-peek",
+          "height": 32,
+          "min": "32px",
+          "width": 259,
+          "nativeHeight": 28.061553955078125
+        },
+        {
+          "class": "quick-allow",
+          "height": 32,
+          "min": "32px",
+          "width": 49,
+          "nativeHeight": 28.061553955078125
+        },
+        {
+          "class": "",
+          "height": 19,
+          "min": "auto",
+          "width": 45,
+          "nativeHeight": 16.825927734375
+        }
+      ]
+    },
+    {
+      "text": "微信 ·\n张伟\n5分钟前\n明天下午三点开会，请回复是否参加\n拟回复：收到，我确认日程后回复是否参加。\n允许",
+      "parts": [
+        {
+          "class": "notification-face refractive",
+          "height": 79,
+          "min": "0px",
+          "width": 340,
+          "nativeHeight": 69.70169067382812
+        },
+        {
+          "class": "notification-cover",
+          "height": 45,
+          "min": "0px",
+          "width": 338,
+          "nativeHeight": 39.886322021484375
+        },
+        {
+          "class": "notification-agent advice-collapsed xy-approval-notification",
+          "height": 32,
+          "min": "0px",
+          "width": 338,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "advice-line",
+          "height": 32,
+          "min": "32px",
+          "width": 314,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "advice-peek",
+          "height": 32,
+          "min": "32px",
+          "width": 259,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "quick-allow",
+          "height": 32,
+          "min": "32px",
+          "width": 49,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "",
+          "height": 19,
+          "min": "auto",
+          "width": 45,
+          "nativeHeight": 16.82598876953125
+        }
+      ]
+    }
+  ],
+  "chat": [
+    {
+      "text": "微信 ·\n张伟\n5分钟前\n明天下午三点开会，请回复是否参加\n拟回复：收到，我确认日程后回复是否参加。\n允许",
+      "parts": [
+        {
+          "class": "chat-suggestion refractive",
+          "height": 79,
+          "min": "0px",
+          "width": 360,
+          "nativeHeight": 69.70167541503906
+        },
+        {
+          "class": "notification-cover",
+          "height": 45,
+          "min": "0px",
+          "width": 358,
+          "nativeHeight": 39.88629150390625
+        },
+        {
+          "class": "notification-agent advice-collapsed xy-approval-chat",
+          "height": 32,
+          "min": "0px",
+          "width": 358,
+          "nativeHeight": 28.061538696289062
+        },
+        {
+          "class": "advice-line",
+          "height": 32,
+          "min": "32px",
+          "width": 334,
+          "nativeHeight": 28.061538696289062
+        },
+        {
+          "class": "advice-peek",
+          "height": 32,
+          "min": "32px",
+          "width": 279,
+          "nativeHeight": 28.061538696289062
+        },
+        {
+          "class": "quick-allow",
+          "height": 32,
+          "min": "32px",
+          "width": 49,
+          "nativeHeight": 28.061538696289062
+        },
+        {
+          "class": "",
+          "height": 19,
+          "min": "auto",
+          "width": 45,
+          "nativeHeight": 16.825973510742188
+        }
+      ]
+    },
+    {
+      "text": "邮件 ·\n项目组\n现在\n明天下午三点召开项目会议。议程： 1. 上周进展 2. 本周计划 请回复是否已收到资料。\n拟回复：资料已收到，谢谢。\n允许",
+      "parts": [
+        {
+          "class": "chat-suggestion refractive",
+          "height": 97,
+          "min": "0px",
+          "width": 360,
+          "nativeHeight": 85.43148803710938
+        },
+        {
+          "class": "notification-cover",
+          "height": 63,
+          "min": "0px",
+          "width": 358,
+          "nativeHeight": 55.61610412597656
+        },
+        {
+          "class": "notification-agent advice-collapsed xy-approval-chat",
+          "height": 32,
+          "min": "0px",
+          "width": 358,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "advice-line",
+          "height": 32,
+          "min": "32px",
+          "width": 334,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "advice-peek",
+          "height": 32,
+          "min": "32px",
+          "width": 279,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "quick-allow",
+          "height": 32,
+          "min": "32px",
+          "width": 49,
+          "nativeHeight": 28.0615234375
+        },
+        {
+          "class": "",
+          "height": 19,
+          "min": "auto",
+          "width": 45,
+          "nativeHeight": 16.825958251953125
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "32 px collapsed rows on notifications and chat",
+    "normal draft remains available in editable details",
+    "compact targets exceed 24 CSS px",
+    "large text restores 48 px controls and wraps"
+  ],
+  "scope": "Reference browser presentation only; no live model or external action.",
+  "deployment": {
+    "baseline": "beee7afb9f7c32649f07518658d82e8f1b04fa39",
+    "ui": "xiaoyi-v3",
+    "revision": "2026.11.10.2",
+    "backup": "runs/ui-backups/pre-notification-density-20261110",
+    "candidate": "runs/ui-builds/notification-density-20261110",
+    "before": {
+      "studio.html": "a3eddebec096f26526229ae47a27973039c04c10008e189665f6abed101ffbbc",
+      "mobile.html": "0532918ba15315cf8485bec320ee31d37e6dd3f4a57188ee84c13175aa2f4d13"
+    },
+    "after": {
+      "studio.html": "afe75381de0a564391e0be76989ba8834528192f1d6caccd2ed627700a208169",
+      "mobile.html": "8570b9e69ca504a741d0cd736e61fae1368a6d2567875bce5e4c9e60083aaf50"
+    }
+  },
+  "build": "passed; existing large chunk warnings remain",
+  "sourceHashes": {
+    "n2a/studio/ui/xiaoyi-v3/style.css": "985c3b0fff6ddcddd27ba192f13359bcf77a72eca7281968a1e31bc258a8eeb7",
+    "n2a/studio/ui/registry.json": "676e392584bddfbd99ada238668baeaae9419113aed39f9454ac3bb624bb0724"
+  },
+  "artifacts": {
+    "compact-recommendations-v2.jpg": "2f777dad72dd1d1c150528a558e0ea9a4c7936d9dfbbae031c2e1f7bd551069a"
+  }
+}

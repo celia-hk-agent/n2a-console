@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-11",
+  "sourceBase": "2463889a9358e57848c87b5c9c974ffdd86255f0",
+  "scope": "Product documentation only; actual current UI captures, no phone behavior change",
+  "browser": {
+    "checks": [
+      "Seven current UI images load, have descriptive alt text and open full size",
+      "Current screenshot, scenario and target architecture boundaries explicit",
+      "Five previous section anchors retained",
+      "Source/version manifest available",
+      "Desktop layout has no horizontal page overflow",
+      "Dark theme retains shared colors",
+      "390px gallery scrolls with keyboard without page overflow",
+      "Architecture diagram stacks without overflow on narrow screens",
+      "Print restores a complete gallery",
+      "Both historical design boards retained"
+    ],
+    "errors": [],
+    "result": "pass"
+  },
+  "unit": {
+    "command": "npx vitest run tests/infraDocuments.test.ts tests/infraLocales.test.ts",
+    "passed": 13
+  },
+  "build": "Documentation-only Vite build passed; existing bundle-size warning remains",
+  "images": "planning/2026-11-11/reference/product-ui/sources.json",
+  "unchanged": {
+    "studio.html": "9084a978410f97414939f3f27beb6cfde2b7c77f07ea8ac834914f51c159d625",
+    "mobile.html": "285551d1cb2a8a1cbb2bf84a6c70280ba9dde2d5c8866d00ab6e5221a6668f30",
+    "infra/phone-api-catalog.json": "1081186a1897d66d22979baed3a5dc08ce4d2172a8ed973b7eabc8acade03d26"
+  },
+  "limits": [
+    "Read-only deterministic scenario; no model run or action submission.",
+    "Existing missing favicon.ico is excluded from page asset checks; the initial failed report is kept locally.",
+    "Source downloads contain Markdown with semantic HTML; gallery styling belongs to the web reader."
+  ],
+  "localEvidence": "n2a/runs/product-illustrated-20261111"
+}

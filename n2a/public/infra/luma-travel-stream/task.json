@@ -1,0 +1,23 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "luma-travel-stream",
+  "title": "通知流：出差路上，车次与会议接连变更",
+  "description": "手动用户实验：上海的软件售前，下班后去南京，次日10:00在客户园区做演示；关注数据库、城市漫步与摄影。只分析已有资产，不做交易。 从空白或少量日历开始，通知逐条到达；批准与拒绝由真人决定。",
+  "environment": {
+    "initialTime": "2026-11-17T14:00:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 14400000,
+    "agentTurnTimeoutMs": 300000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  }
+}

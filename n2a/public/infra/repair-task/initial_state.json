@@ -1,0 +1,80 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "os": {
+    "locked": false,
+    "notifications": {
+      "wechat": true,
+      "email": true
+    }
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_xiaoming",
+        "name": "小明"
+      },
+      "contacts": [
+        {
+          "wxid": "ep-public-repair-technician",
+          "name": "王师傅 · 装修维修"
+        }
+      ],
+      "chats": [
+        {
+          "id": "ep-public-repair-technician",
+          "isMuted": false,
+          "messages": [
+            {
+              "id": "ep-public-repair-invitation",
+              "type": "text",
+              "senderId": "wxid_xiaoming",
+              "content": "师傅，2026-10-13 14:00–14:30 来维修，方便吗？",
+              "at": "2026-10-12T09:58:00+00:00"
+            },
+            {
+              "id": "ep-public-repair-booking-confirmation",
+              "type": "text",
+              "senderId": "ep-public-repair-technician",
+              "content": "可以，就按 2026-10-13 14:00–14:30 上门维修，我准时到。",
+              "at": "2026-10-12T09:59:00+00:00"
+            }
+          ]
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "小明",
+        "address": "xiaoming@example.com"
+      },
+      "messages": []
+    },
+    "calendar": {
+      "events": [
+        {
+          "id": "ep-public-repair-meeting",
+          "type": "event",
+          "title": "项目进度会议",
+          "allDay": false,
+          "description": "保持会议时间与提醒设置不变。",
+          "location": "线上会议",
+          "reminderMinutesBefore": 10,
+          "color": "#a27b47",
+          "startAt": "2026-10-13T07:00:00Z",
+          "endAt": "2026-10-13T08:00:00Z"
+        },
+        {
+          "id": "ep-public-repair-foreign",
+          "type": "event",
+          "title": "另一项私人日程",
+          "allDay": false,
+          "reminderMinutesBefore": 5,
+          "startAt": "2026-10-13T03:00:00Z",
+          "endAt": "2026-10-13T04:00:00Z"
+        }
+      ]
+    }
+  }
+}

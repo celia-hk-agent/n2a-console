@@ -1,0 +1,27 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "luma-day-task",
+  "title": "Luma 一天：工作、生活与后台协同",
+  "description": "Atlas 演示、家庭晚餐、回家路程与测试进展同时变化；改主意、手动改日历、旧稿失效与真实回执。CI 通过模拟邮件输入，不连接真实电脑。",
+  "environment": {
+    "initialTime": "2026-11-06T15:50:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 3600000,
+    "agentTurnTimeoutMs": 300000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  },
+  "evaluation": {
+    "script": "evaluators/check_day.py",
+    "trigger": "after_task"
+  }
+}

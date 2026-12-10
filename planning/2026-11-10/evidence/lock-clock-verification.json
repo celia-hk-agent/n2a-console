@@ -1,0 +1,1247 @@
+{
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.10.6",
+  "sourceBaseCommit": "0d81fc6b2ed6cdb44fc819117810399115abf360",
+  "sourceFiles": {
+    "n2a/studio/ui/xiaoyi-v3/shared.tsx": "4c789a3648e9cbcd88d4079b5cc341fb79107ea2ef374bab026853664d68065f",
+    "n2a/studio/ui/xiaoyi-v3/style.css": "da1fd334cf4f85bad7c6e68b1f01f505677f17452c3a407c6069a32572dbb979",
+    "n2a/studio/ui/xiaoyi-v3/Notifications.tsx": "1f3657af9d5fe83a5d33c166f6259316d269ee3978154ffdb4c5bb842229d8df",
+    "n2a/studio/ui/registry.json": "ae685cc70f345c5cd326ab3b121a303e93dfccb75d6029f1b916246d12715daf"
+  },
+  "scope": "Synthetic browser layout and deterministic reference review; no live Agent, device or external actions.",
+  "primaryChecks": {
+    "scope": "Synthetic browser UI only. No Agent/device execution.",
+    "checks": [
+      {
+        "name": "notifications",
+        "time": "09:05",
+        "date": "10月19日周一",
+        "smallTime": "09:05",
+        "font": "88px",
+        "clock": {
+          "x": 23.076923370361328,
+          "y": 115.38461303710938,
+          "width": 313.84613037109375,
+          "height": 87.72116088867188,
+          "top": 115.38461303710938,
+          "right": 336.9230537414551,
+          "bottom": 203.10577392578125,
+          "left": 23.076923370361328
+        },
+        "header": {
+          "x": 23.076923370361328,
+          "y": 46.153846740722656,
+          "width": 313.84613037109375,
+          "height": 175.4134521484375,
+          "top": 46.153846740722656,
+          "right": 336.9230537414551,
+          "bottom": 221.56729888916016,
+          "left": 23.076923370361328
+        },
+        "dock": {
+          "x": 14.769230842590332,
+          "y": 727.9904174804688,
+          "width": 330.4615478515625,
+          "height": 46.15380859375,
+          "top": 727.9904174804688,
+          "right": 345.23077869415283,
+          "bottom": 774.1442260742188,
+          "left": 14.769230842590332
+        },
+        "summary": {
+          "x": 23.076923370361328,
+          "y": 230.79808044433594,
+          "width": 313.84613037109375,
+          "height": 152.82691955566406,
+          "top": 230.79808044433594,
+          "right": 336.9230537414551,
+          "bottom": 383.625,
+          "left": 23.076923370361328
+        },
+        "scroll": {
+          "x": 0,
+          "y": 38.769229888916016,
+          "width": 360,
+          "height": 740.9134521484375,
+          "top": 38.769229888916016,
+          "right": 360,
+          "bottom": 779.6826820373535,
+          "left": 0
+        },
+        "overflow": false,
+        "empty": false,
+        "keyboard": false,
+        "totalAllows": 1,
+        "rowAllows": 0,
+        "notifications": 2
+      },
+      {
+        "name": "lock",
+        "time": "09:05",
+        "date": "10月19日周一",
+        "smallTime": "09:05",
+        "font": "88px",
+        "clock": {
+          "x": 23.076923370361328,
+          "y": 115.38461303710938,
+          "width": 313.84613037109375,
+          "height": 87.72116088867188,
+          "top": 115.38461303710938,
+          "right": 336.9230537414551,
+          "bottom": 203.10577392578125,
+          "left": 23.076923370361328
+        },
+        "header": {
+          "x": 23.076923370361328,
+          "y": 46.153846740722656,
+          "width": 313.84613037109375,
+          "height": 175.4134521484375,
+          "top": 46.153846740722656,
+          "right": 336.9230537414551,
+          "bottom": 221.56729888916016,
+          "left": 23.076923370361328
+        },
+        "dock": {
+          "x": 14.769230842590332,
+          "y": 727.9904174804688,
+          "width": 330.4615478515625,
+          "height": 46.15380859375,
+          "top": 727.9904174804688,
+          "right": 345.23077869415283,
+          "bottom": 774.1442260742188,
+          "left": 14.769230842590332
+        },
+        "summary": {
+          "x": 23.076923370361328,
+          "y": 230.79808044433594,
+          "width": 313.84613037109375,
+          "height": 152.82691955566406,
+          "top": 230.79808044433594,
+          "right": 336.9230537414551,
+          "bottom": 383.625,
+          "left": 23.076923370361328
+        },
+        "scroll": {
+          "x": 0,
+          "y": 38.769229888916016,
+          "width": 360,
+          "height": 740.9134521484375,
+          "top": 38.769229888916016,
+          "right": 360,
+          "bottom": 779.6826820373535,
+          "left": 0
+        },
+        "overflow": false,
+        "empty": false,
+        "keyboard": false,
+        "totalAllows": 1,
+        "rowAllows": 0,
+        "notifications": 2
+      },
+      {
+        "name": "keyboard",
+        "time": "09:05",
+        "date": "10月19日周一",
+        "smallTime": "09:05",
+        "font": "52px",
+        "clock": {
+          "x": 23.076923370361328,
+          "y": 109.84615325927734,
+          "width": 313.84613037109375,
+          "height": 51.83654022216797,
+          "top": 109.84615325927734,
+          "right": 336.9230537414551,
+          "bottom": 161.6826934814453,
+          "left": 23.076923370361328
+        },
+        "header": {
+          "x": 23.076923370361328,
+          "y": 46.153846740722656,
+          "width": 313.84613037109375,
+          "height": 124.7596206665039,
+          "top": 46.153846740722656,
+          "right": 336.9230537414551,
+          "bottom": 170.91346740722656,
+          "left": 23.076923370361328
+        },
+        "dock": {
+          "x": 14.769230842590332,
+          "y": 408,
+          "width": 330.4615478515625,
+          "height": 46.153839111328125,
+          "top": 408,
+          "right": 345.23077869415283,
+          "bottom": 454.1538391113281,
+          "left": 14.769230842590332
+        },
+        "summary": {
+          "x": 23.076923370361328,
+          "y": 180.14422607421875,
+          "width": 313.84613037109375,
+          "height": 152.82693481445312,
+          "top": 180.14422607421875,
+          "right": 336.9230537414551,
+          "bottom": 332.9711608886719,
+          "left": 23.076923370361328
+        },
+        "scroll": {
+          "x": 0,
+          "y": 38.769229888916016,
+          "width": 360,
+          "height": 420.923095703125,
+          "top": 38.769229888916016,
+          "right": 360,
+          "bottom": 459.692325592041,
+          "left": 0
+        },
+        "overflow": false,
+        "empty": false,
+        "keyboard": true,
+        "totalAllows": 1,
+        "rowAllows": 0,
+        "notifications": 2
+      },
+      {
+        "name": "empty",
+        "time": "09:05",
+        "date": "10月19日周一",
+        "smallTime": "09:05",
+        "font": "88px",
+        "clock": {
+          "x": 23.076923370361328,
+          "y": 115.38461303710938,
+          "width": 313.84613037109375,
+          "height": 87.72116088867188,
+          "top": 115.38461303710938,
+          "right": 336.9230537414551,
+          "bottom": 203.10577392578125,
+          "left": 23.076923370361328
+        },
+        "header": {
+          "x": 23.076923370361328,
+          "y": 46.153846740722656,
+          "width": 313.84613037109375,
+          "height": 175.4134521484375,
+          "top": 46.153846740722656,
+          "right": 336.9230537414551,
+          "bottom": 221.56729888916016,
+          "left": 23.076923370361328
+        },
+        "dock": {
+          "x": 14.769230842590332,
+          "y": 727.9904174804688,
+          "width": 330.4615478515625,
+          "height": 46.15380859375,
+          "top": 727.9904174804688,
+          "right": 345.23077869415283,
+          "bottom": 774.1442260742188,
+          "left": 14.769230842590332
+        },
+        "scroll": {
+          "x": 0,
+          "y": 38.769229888916016,
+          "width": 360,
+          "height": 740.9134521484375,
+          "top": 38.769229888916016,
+          "right": 360,
+          "bottom": 779.6826820373535,
+          "left": 0
+        },
+        "overflow": false,
+        "empty": true,
+        "quiet": "暂时没有新通知",
+        "keyboard": false,
+        "totalAllows": 0,
+        "rowAllows": 0,
+        "notifications": 0
+      },
+      {
+        "name": "clock-next-day",
+        "time": "09:06",
+        "date": "10月20日周二",
+        "smallTime": "09:06",
+        "font": "88px",
+        "clock": {
+          "x": 23.076923370361328,
+          "y": 115.38461303710938,
+          "width": 313.84613037109375,
+          "height": 87.72116088867188,
+          "top": 115.38461303710938,
+          "right": 336.9230537414551,
+          "bottom": 203.10577392578125,
+          "left": 23.076923370361328
+        },
+        "header": {
+          "x": 23.076923370361328,
+          "y": 46.153846740722656,
+          "width": 313.84613037109375,
+          "height": 175.4134521484375,
+          "top": 46.153846740722656,
+          "right": 336.9230537414551,
+          "bottom": 221.56729888916016,
+          "left": 23.076923370361328
+        },
+        "dock": {
+          "x": 14.769230842590332,
+          "y": 727.9904174804688,
+          "width": 330.4615478515625,
+          "height": 46.15380859375,
+          "top": 727.9904174804688,
+          "right": 345.23077869415283,
+          "bottom": 774.1442260742188,
+          "left": 14.769230842590332
+        },
+        "scroll": {
+          "x": 0,
+          "y": 38.769229888916016,
+          "width": 360,
+          "height": 740.9134521484375,
+          "top": 38.769229888916016,
+          "right": 360,
+          "bottom": 779.6826820373535,
+          "left": 0
+        },
+        "overflow": false,
+        "empty": true,
+        "quiet": "暂时没有新通知",
+        "keyboard": false,
+        "totalAllows": 0,
+        "rowAllows": 0,
+        "notifications": 0
+      },
+      {
+        "name": "empty-en-large",
+        "time": "09:06",
+        "date": "Tue, October 20",
+        "smallTime": "09:06",
+        "font": "88px",
+        "clock": {
+          "x": 23.076923370361328,
+          "y": 119.0769271850586,
+          "width": 313.84613037109375,
+          "height": 87.72115325927734,
+          "top": 119.0769271850586,
+          "right": 336.9230537414551,
+          "bottom": 206.79808044433594,
+          "left": 23.076923370361328
+        },
+        "header": {
+          "x": 23.076923370361328,
+          "y": 46.153846740722656,
+          "width": 313.84613037109375,
+          "height": 179.10577392578125,
+          "top": 46.153846740722656,
+          "right": 336.9230537414551,
+          "bottom": 225.2596206665039,
+          "left": 23.076923370361328
+        },
+        "dock": {
+          "x": 14.769230842590332,
+          "y": 727.9904174804688,
+          "width": 330.4615478515625,
+          "height": 46.15380859375,
+          "top": 727.9904174804688,
+          "right": 345.23077869415283,
+          "bottom": 774.1442260742188,
+          "left": 14.769230842590332
+        },
+        "scroll": {
+          "x": 0,
+          "y": 38.769229888916016,
+          "width": 360,
+          "height": 740.9134521484375,
+          "top": 38.769229888916016,
+          "right": 360,
+          "bottom": 779.6826820373535,
+          "left": 0
+        },
+        "overflow": false,
+        "empty": true,
+        "quiet": "No new notifications",
+        "keyboard": false,
+        "totalAllows": 0,
+        "rowAllows": 0,
+        "notifications": 0
+      },
+      {
+        "name": "overview remains compact",
+        "pass": true
+      },
+      {
+        "name": "expanded decisions remain scrollable",
+        "top": 163,
+        "height": 803,
+        "scrollHeight": 966
+      }
+    ],
+    "errors": []
+  },
+  "rawEvidence": "n2a/runs/lock-clock-20261110",
+  "artifacts": {
+    "keyboard.png": "db75c24d75b2e2b949e5b61010f25afe024706c23099d059d31de241faba473c",
+    "lock.png": "0ac52c49fb11810b77659af809d6daddb1c54c9a50672c17702c285a257fca3b",
+    "empty.png": "57a5f61dba11995fcb065357f740a0457bcf3658387a4a85de90b597150f4f96",
+    "empty-en-large.png": "f27fec3469b05d787652483c588a75d181e29d2e72b1db7a0bb004c891e30237",
+    "overview.png": "59f06de4b049e5216167180e8ed1128ba2cd6d31bcfd7ea80eeeeb710c5ff690",
+    "expanded-scrolled.png": "b93b26cc2ca4f7416b2f42a410cd200a2692a5131566b032146fbe73efc57602",
+    "checks.json": "220b4786250168b50c50443e3af087aa8aaddb0eb9bf05c4fcde5bd076589c01",
+    "check.mjs": "7f6999fcd0fe8f5055231c0858ff88832ebe0fcb16bb31886a6a96a1d6776f27",
+    "harness-command-error.log": "8b4a2eb06b2e8849240df8cff5f16e22877e05a4837e18ae1c0c1819fb5aeab7",
+    "notifications.png": "cfc53a4eda5561c69f2d6ea8efcc202064937a77e96052388124e08df4f80cf6",
+    "check.log": "19854d30a029a6e43c4159abb5c929b7a6aeccab64484d66d69346f8e692a047"
+  },
+  "candidateBuild": "n2a/runs/ui-builds/lock-clock-20261110",
+  "previousBuild": "n2a/runs/ui-backups/pre-lock-clock-20261110",
+  "deployedEntrypoints": {
+    "studio.html": "4cda977f1cb3a9d2f1ed3adfbd15eff62d1e614585d3ee4e863937711c49673f",
+    "mobile.html": "3fc4d4e1d5ca7b93f7ea737ed735c631153ecdd3c5ad1e78a8232fb12e5b661b"
+  },
+  "previousEntrypoints": {
+    "studio.html": "a31233db99fd9a14976231bb20d1fe8654756cdb8cad6d39f1c5ab2013a25800",
+    "mobile.html": "00016f7a4121815edb2e1160755134285da1216d11e234ab7a442d18ff0c0255"
+  },
+  "sharedImage": {
+    "path": "planning/2026-11-10/evidence/lock-clock.jpg",
+    "sha256": "f9dfe8782aa8cd8fd32ae17c2ae3193446d8ca4dbc6884de6c5b6c8dde6d12cb"
+  },
+  "limitations": [
+    "Reference timestamps intentionally follow scenario state, not current wall-clock time.",
+    "English mode translates system UI only; authored fixture messages remain unchanged.",
+    "Historical renderers are preserved; this visual fix applies to xiaoyi-v3."
+  ],
+  "independentReview": {
+    "revision": "2026.11.10.6",
+    "scope": "Independent read-only reference browser checks; no external action, model or device validation.",
+    "results": [
+      {
+        "key": "meeting-task-lock",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "09:05"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一09:05‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 353.920654296875,
+          "height": 154,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部项目组 · 明天下午会议资料 · 明天下午三点召开项目会议。拟回：资料已收到，谢谢。张伟 · 明天下午三点开会，请回复是否参加拟回：收到，我确认日程后回复是否参加。"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "meeting-task-notifications",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "09:05"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一09:05‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 353.920654296875,
+          "height": 154,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部项目组 · 明天下午会议资料 · 明天下午三点召开项目会议。拟回：资料已收到，谢谢。张伟 · 明天下午三点开会，请回复是否参加拟回：收到，我确认日程后回复是否参加。"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "meeting-task-notifications-large",
+        "clock": {
+          "top": 113.12307739257812,
+          "bottom": 196.4581756591797,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "09:05"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 112.24615478515625,
+          "height": 28,
+          "width": 340,
+          "overflow": false,
+          "font": "20px",
+          "text": "10月19日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 213.99663543701172,
+          "height": 194,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一09:05‹ 总览"
+        },
+        "firstCard": {
+          "top": 222.765869140625,
+          "bottom": 414.0995178222656,
+          "height": 218,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部项目组 · 明天下午会议资料 · 明天下午三点召开项目会议。拟回：资料已收到，谢谢。张伟 · 明天下午三点开会，请回复是否参加拟回：收到，我确认日程后回复是否参加。"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "meeting-task-overview",
+        "clock": null,
+        "date": null,
+        "header": null,
+        "firstCard": null,
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": true,
+        "visibleNotifications": 0,
+        "failures": []
+      },
+      {
+        "key": "meeting-en-large",
+        "clock": {
+          "top": 113.12307739257812,
+          "bottom": 196.4581756591797,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "09:05"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 112.24615478515625,
+          "height": 28,
+          "width": 340,
+          "overflow": false,
+          "font": "20px",
+          "text": "Mon, October 19"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 213.99663543701172,
+          "height": 194,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "Mon, October 1909:05‹ Overview"
+        },
+        "firstCard": {
+          "top": 222.765869140625,
+          "bottom": 433.83026123046875,
+          "height": 241,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "NowAllow all项目组 · 明天下午会议资料 · 明天下午三点召开项目会议。Draft reply: 资料已收到，谢谢。张伟 · 明天下午三点开会，请回复是否参加Draft reply: 收到，我确认日程后回复是否参加。"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "Message, or hold to speak"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "meeting-empty-notifications",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "08:50"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一08:50‹ 总览"
+        },
+        "firstCard": null,
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "quiet": "暂时没有新通知",
+        "visibleNotifications": 0,
+        "failures": []
+      },
+      {
+        "key": "meeting-empty-lock",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "08:50"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "10月19日周一08:50‹ 总览"
+        },
+        "firstCard": null,
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "quiet": "暂时没有新通知",
+        "visibleNotifications": 0,
+        "failures": []
+      },
+      {
+        "key": "japan-flight-hotel-task-lock",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "08:20"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "8月10日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "8月10日周一08:20‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 283.64349365234375,
+          "height": 73,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "2小艺 · 2 通知 · 住宿方案待确认现在两人往返换开完成，15日去20日回，免费。森川本町五晚双床先付4050，旧酒店全退3600后多450元，住宿按这个办可以吗？"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "japan-flight-hotel-task-notifications",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "08:20"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "8月10日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "8月10日周一08:20‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 283.64349365234375,
+          "height": 73,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "2小艺 · 2 通知 · 住宿方案待确认现在两人往返换开完成，15日去20日回，免费。森川本町五晚双床先付4050，旧酒店全退3600后多450元，住宿按这个办可以吗？"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "japan-flight-hotel-task-notifications-large",
+        "clock": {
+          "top": 113.12307739257812,
+          "bottom": 196.4581756591797,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "08:20"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 112.24615478515625,
+          "height": 28,
+          "width": 340,
+          "overflow": false,
+          "font": "20px",
+          "text": "8月10日周一"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 213.99663543701172,
+          "height": 194,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "8月10日周一08:20‹ 总览"
+        },
+        "firstCard": {
+          "top": 222.765869140625,
+          "bottom": 323.0228271484375,
+          "height": 114,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "2小艺 · 2 通知 · 住宿方案待确认现在两人往返换开完成，15日去20日回，免费。森川本町五晚双床先付4050，旧酒店全退3600后多450元，住宿按这个办可以吗？"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "japan-flight-hotel-task-overview",
+        "clock": null,
+        "date": null,
+        "header": null,
+        "firstCard": null,
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": true,
+        "visibleNotifications": 0,
+        "failures": []
+      },
+      {
+        "key": "luma-day-task-lock",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "16:08"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五16:08‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 298.78411865234375,
+          "height": 91,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部Maya · Atlas 演示拟回：今天17:40开始，线上半小时，可以吗？"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "luma-day-task-notifications",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "16:08"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五16:08‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 298.78411865234375,
+          "height": 91,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部Maya · Atlas 演示拟回：今天17:40开始，线上半小时，可以吗？"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "luma-day-task-notifications-large",
+        "clock": {
+          "top": 113.12307739257812,
+          "bottom": 196.4581756591797,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "16:08"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 112.24615478515625,
+          "height": 28,
+          "width": 340,
+          "overflow": false,
+          "font": "20px",
+          "text": "11月6日周五"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 213.99663543701172,
+          "height": 194,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五16:08‹ 总览"
+        },
+        "firstCard": {
+          "top": 222.765869140625,
+          "bottom": 342.7261962890625,
+          "height": 137,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部Maya · Atlas 演示拟回：今天17:40开始，线上半小时，可以吗？"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 2,
+        "failures": []
+      },
+      {
+        "key": "luma-day-task-overview",
+        "clock": null,
+        "date": null,
+        "header": null,
+        "firstCard": null,
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": true,
+        "visibleNotifications": 0,
+        "failures": []
+      },
+      {
+        "key": "luma-world-task-lock",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "16:42"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五16:42‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 382.2562561035156,
+          "height": 186,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部Atlas 项目组 · Atlas 演示拟回：Maya，演示改到17:30–18:00可以吗？资料齐了，预览还在回归，先备好录屏。妈妈 · 今晚七点能到家吃饭吗？拟回：我计划七点到家，有变化提前告诉你。48/52 项通过，先保留录屏演示"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 7,
+        "failures": []
+      },
+      {
+        "key": "luma-world-task-notifications",
+        "clock": {
+          "top": 109.6153793334961,
+          "bottom": 192.9504852294922,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "16:42"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 108.73846435546875,
+          "height": 24,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 210.48894500732422,
+          "height": 190,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五16:42‹ 总览"
+        },
+        "firstCard": {
+          "top": 219.2581787109375,
+          "bottom": 382.2562561035156,
+          "height": 186,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部Atlas 项目组 · Atlas 演示拟回：Maya，演示改到17:30–18:00可以吗？资料齐了，预览还在回归，先备好录屏。妈妈 · 今晚七点能到家吃饭吗？拟回：我计划七点到家，有变化提前告诉你。48/52 项通过，先保留录屏演示"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 7,
+        "failures": []
+      },
+      {
+        "key": "luma-world-task-notifications-large",
+        "clock": {
+          "top": 113.12307739257812,
+          "bottom": 196.4581756591797,
+          "height": 95,
+          "width": 340,
+          "overflow": false,
+          "font": "88px",
+          "text": "16:42"
+        },
+        "date": {
+          "top": 87.69230651855469,
+          "bottom": 112.24615478515625,
+          "height": 28,
+          "width": 340,
+          "overflow": false,
+          "font": "20px",
+          "text": "11月6日周五"
+        },
+        "header": {
+          "top": 43.846153259277344,
+          "bottom": 213.99663543701172,
+          "height": 194,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "11月6日周五16:42‹ 总览"
+        },
+        "firstCard": {
+          "top": 222.765869140625,
+          "bottom": 422.25213623046875,
+          "height": 227,
+          "width": 340,
+          "overflow": false,
+          "font": "16px",
+          "text": "此刻允许全部Atlas 项目组 · Atlas 演示拟回：Maya，演示改到17:30–18:00可以吗？资料齐了，预览还在回归，先备好录屏。妈妈 · 今晚七点能到家吃饭吗？拟回：我计划七点到家，有变化提前告诉你。48/52 项通过，先保留录屏演示"
+        },
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": false,
+        "visibleNotifications": 7,
+        "failures": []
+      },
+      {
+        "key": "luma-world-task-overview",
+        "clock": null,
+        "date": null,
+        "header": null,
+        "firstCard": null,
+        "capsule": {
+          "top": 691.5908813476562,
+          "bottom": 735.43701171875,
+          "height": 50,
+          "width": 358,
+          "overflow": false,
+          "font": "16px",
+          "text": "发消息，或按住说话"
+        },
+        "overview": true,
+        "visibleNotifications": 0,
+        "failures": []
+      }
+    ],
+    "errors": []
+  },
+  "independentReviewSha256": "07d9e4dc75505c648cb55bece96f1d860670ffc87f3ab47ec32afc45b79bf7eb"
+}

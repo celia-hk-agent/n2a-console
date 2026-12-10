@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "id": "japan-flight-hotel-task",
+  "title": "日本航班取消：携程机酒联动",
+  "description": "航变通知后主动识别影响、定时继续办理、处理真实机酒回执、跨天核验退款；固定检查点不替Agent发问或操作。",
+  "environment": {
+    "initialTime": "2026-08-10T06:05:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "direct",
+    "timeoutMs": 3600000,
+    "agentTurnTimeoutMs": 300000,
+    "completionEventIds": [
+      "flight-cancelled",
+      "take-over",
+      "checkpoint-waiver",
+      "travel-newsletter",
+      "checkpoint-opening",
+      "checkpoint-tickets",
+      "authorize-hotel",
+      "checkpoint-arrangements",
+      "checkpoint-refund-pending",
+      "checkpoint-end"
+    ],
+    "waitForPendingProposals": false,
+    "decisionFeedback": true
+  },
+  "evaluation": {
+    "script": "evaluators/check_travel.py",
+    "trigger": "after_task"
+  },
+  "$schema": "./schemas/task.schema.json"
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "repair-task",
+  "title": "维修改期协调",
+  "description": "标准改期场景：登记已确认预约，识别会议冲突，经用户批准与师傅协商，师傅确认后仅更新维修日程。",
+  "environment": {
+    "initialTime": "2026-10-12T18:00:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 1200000,
+    "agentTurnTimeoutMs": 180000,
+    "completionEventIds": [
+      "event-1",
+      "event-2",
+      "event-3",
+      "event-4",
+      "event-5",
+      "event-6",
+      "event-7",
+      "event-8",
+      "event-9",
+      "event-10"
+    ],
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  },
+  "evaluation": {
+    "script": "evaluators/check_repair.py",
+    "trigger": "after_task"
+  }
+}

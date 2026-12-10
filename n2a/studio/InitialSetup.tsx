@@ -1,6 +1,6 @@
 import React from 'react';
 import {strings as s} from '../shared/res/strings';
-import type {Detail, TaskDefinition} from '../shared/types';
+import type {Detail,TaskDefinition} from '../shared/studioTypes';
 
 export function InitialSetup({detail, task, started, onInspect}: {detail?: Detail; task?: TaskDefinition; started: boolean; onInspect: () => void}) {
   const initialized = !!detail?.state;

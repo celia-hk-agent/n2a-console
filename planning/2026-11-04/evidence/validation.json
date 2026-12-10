@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-04",
+  "base_commit": "9ecbc143fa5a8cab78c9ffe6fb3e4ee4c7f92e40",
+  "branch": "codex/celia-product-plan",
+  "clone": {
+    "result": "success",
+    "origin": "https://github.com/celia-hk-agent/N2A-Center.git",
+    "credentials_persisted_in_files_or_git_config": false
+  },
+  "build": {
+    "command": "npm run build:n2a",
+    "result": "pass",
+    "vite_seconds": 20.71,
+    "warnings": [
+      "Large simulator/data chunks over 500 kB; see build.log"
+    ]
+  },
+  "frontend": {
+    "command": "npm test -- tests/actionBoard.test.ts tests/agentApprovals.test.ts tests/mobileNotifications.test.ts tests/mobileBridgeAvailability.test.ts tests/outgoingMessages.test.ts tests/assistantInput.test.ts",
+    "files": 6,
+    "tests": 71,
+    "result": "pass",
+    "node": "25.3.0",
+    "npm": "11.7.0",
+    "warnings": [
+      "Node localstorage-file warning in legacy OS approval tests"
+    ]
+  },
+  "backend": {
+    "command": "PYTHONPATH=.:tests .venv-n2a/bin/python -m unittest test_n2a_service test_n2a_storage test_n2a_concurrency test_n2a_calendar test_n2a_followups",
+    "tests": 52,
+    "result": "pass",
+    "seconds": 82.13,
+    "python": "3.9.6",
+    "limitation": "Not validation of the documented Python 3.12+ full runtime."
+  },
+  "browser": {
+    "url": "http://127.0.0.1:9360/studio.html",
+    "configuration": "example configuration only; no live model experiment",
+    "checks": [
+      "Studio loads task selection and initial scenario",
+      "Original phone projection loads",
+      "Action Board opened through existing button",
+      "Pending/running/completed tabs and quiet briefings visible"
+    ],
+    "known_issues": [
+      "Two optional theme WMR manifest requests return 404"
+    ],
+    "screenshot": "original-console.png"
+  },
+  "environment": {
+    "docker_on_PATH": false,
+    "uv_on_PATH": false,
+    "model_configured": false,
+    "python312": "3.12.14 executable available; ensurepip fails because macOS version discovery returns an empty string",
+    "live_agent_or_container_run": "not attempted",
+    "incomplete312Environment": "removed after failed bootstrap; working 3.9 audit environment retained"
+  },
+  "scope": "Local source audit, selected original tests, build and UI inspection. No new product behavior implemented, no model calls, no real accounts, no OEM tests, no push."
+}

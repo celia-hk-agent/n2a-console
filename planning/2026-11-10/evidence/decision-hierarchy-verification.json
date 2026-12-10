@@ -1,0 +1,59 @@
+{
+  "checks": [
+    "reference stage deep link shows actual recipients and outgoing text",
+    "read-only replay does not execute Allow",
+    "leading icons map to actual actions; channel retained in accessible labels only",
+    "action title is larger than draft; separate decisions have 8 px breathing space",
+    "lock, notifications and overview keep a 50 px capsule in idle/typing, 48 px target, 36 px visible circle",
+    "Now two-item summary removes excess vertical padding without hiding the draft",
+    "conversation uses the same actual outgoing draft",
+    "Allow sends the visible proposal ID and exact version, not the notification",
+    "edited draft is visible before Allow and the same edit is submitted",
+    "multiple actions open their full scope without making an approval request",
+    "truncated long draft has Review, never direct Allow",
+    "large text wraps without horizontal clipping; reduced-transparency screenshot captured"
+  ],
+  "pageErrors": [],
+  "scope": "Deterministic browser bridge and reference replay. No real Agent or business operation.",
+  "unitTests": 24,
+  "build": "passed",
+  "deployment": {
+    "baseline": "03a922ac5f47b3c049561f521204ae1e461c126b",
+    "ui": "xiaoyi-v3",
+    "revision": "2026.11.10.4",
+    "candidate": "runs/ui-builds/decision-hierarchy-20261110",
+    "backup": "runs/ui-backups/pre-decision-hierarchy-20261110",
+    "before": {
+      "studio.html": "c7ded0241ee239b65f7ac720804ebe523fec6904bcb652d961f862473f1d4d55",
+      "mobile.html": "02080eb26593ce97d37f309bc20a1f9470c54a3f444e2612f5f32cd004547070"
+    },
+    "after": {
+      "studio.html": "9a338e7de9fa849d1f040a16913dd0724a7a2964edceaf393537b6f40cd88d7e",
+      "mobile.html": "4074b40efa9876184200f554cebbe009e2886582e6696c5e670c61d40eaa1c89"
+    }
+  },
+  "hierarchy": [
+    {
+      "title": "拟回项目组",
+      "aria": "拟回项目组 · 邮件",
+      "app": "email",
+      "titleSize": 13,
+      "bodySize": 11,
+      "gap": 0
+    },
+    {
+      "title": "拟回张伟",
+      "aria": "拟回张伟 · 微信",
+      "app": "wechat",
+      "titleSize": 13,
+      "bodySize": 11,
+      "gap": 8
+    }
+  ],
+  "sourceHashes": {
+    "n2a/studio/ui/xiaoyi-v3/decisionPresentation.ts": "92bbb87a1caa2582ec96528bc26efd023dc2fc2d5a1b115a167c9187d4740377",
+    "n2a/studio/ui/xiaoyi-v3/Approval.tsx": "e952d6cccf8793fc40ad456643d0436bcc3832d844749a18aa69aacd35c4cc48",
+    "n2a/studio/ui/xiaoyi-v3/style.css": "73a86738d3d98b7fa932863155c1b372eee8314c9c53b733b89331cb39321cb4"
+  },
+  "imageSha256": "f43340b7bbd1e68db9c3617a961eb3484699d88a30cf4b61bbeb26323c370186"
+}

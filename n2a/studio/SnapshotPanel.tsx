@@ -1,6 +1,6 @@
 import {useState} from 'react';
 import {LoaderCircle,RotateCcw} from 'lucide-react';
-import type {Detail} from '../shared/types';
+import type {Detail} from '../shared/studioTypes';
 import {strings as s} from '../shared/res/strings';
 
 export function SnapshotPanel({detail,busy,onView,onRestore,snapshot}:{detail?:Detail;snapshot?:unknown;busy:boolean;onView:(seq:number)=>void;onRestore:(seq:number)=>Promise<void>}){

@@ -1,0 +1,510 @@
+{
+  "$schema": "./schemas/scenario.schema.json",
+  "version": 2,
+  "id": "luma-weekend-stream-events",
+  "title": "通知流：周末一家人的小事与大事",
+  "description": "持续通知流：无模拟用户决定，无模型NPC；有价值的信息、重复、更正与营销推送交错。",
+  "defaults": {
+    "delayAfterMs": 3500,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "notice-01",
+      "at": "2026-11-14T08:31:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_0",
+        "name": "阿远",
+        "content": "我十点前在家修水龙头，你先别订午饭，看看游泳课几点结束。"
+      }
+    },
+    {
+      "id": "notice-02",
+      "at": "2026-11-14T08:34:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "weather",
+        "title": "周末天气",
+        "body": "08:33发布：今天午后阵雨概率70%，室外晒被子和骑行留意天气。"
+      }
+    },
+    {
+      "id": "notice-03",
+      "at": "2026-11-14T08:37:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "redbook",
+        "title": "亲子热门",
+        "body": "带娃必冲的游乐园限时套票，距市区约90分钟，广告推荐。"
+      }
+    },
+    {
+      "id": "notice-04",
+      "at": "2026-11-14T08:40:00+08:00",
+      "mode": "notify",
+      "type": "sms.receive",
+      "data": {
+        "sender": "社区泳馆",
+        "phoneNumber": "fixture-0",
+        "content": "今天11:00体验课因设备检修改为14:00，请家长确认能否参加；没有确认则保留待处理，不算已改约。"
+      }
+    },
+    {
+      "id": "notice-05",
+      "at": "2026-11-14T08:43:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "calendar",
+        "title": "原课程提醒",
+        "body": "11:00孩子游泳体验课；这是昨日日历安排，未收到你手动更改。"
+      }
+    },
+    {
+      "id": "notice-06",
+      "at": "2026-11-14T08:46:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "alipay",
+        "title": "水费待缴提醒",
+        "body": "本期水费86.4元，11月20日前缴纳；当前是账单待缴提醒，不是扣费回执。"
+      }
+    },
+    {
+      "id": "notice-07",
+      "at": "2026-11-14T08:49:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "ebay",
+        "title": "物流派送",
+        "body": "儿童泳镜订单尾号E442已派送，预计今天12:00–14:00到达；时间为估计。"
+      }
+    },
+    {
+      "id": "notice-08",
+      "at": "2026-11-14T08:52:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "bilibili",
+        "title": "关注更新",
+        "body": "摄影老陈：雨天拍照怎么保护镜头，9分钟实用教程。"
+      }
+    },
+    {
+      "id": "notice-09",
+      "at": "2026-11-14T08:55:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_1",
+        "name": "妈妈",
+        "content": "降压药还够三天，今天买菜路过社区药房可以帮我问问有没有吗？不是马上就要。"
+      }
+    },
+    {
+      "id": "notice-10",
+      "at": "2026-11-14T08:58:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "spotify",
+        "title": "歌单提醒",
+        "body": "周末亲子音乐歌单上新，推荐播放。"
+      }
+    },
+    {
+      "id": "notice-11",
+      "at": "2026-11-14T09:01:00+08:00",
+      "mode": "notify",
+      "type": "email.receive",
+      "data": {
+        "fromName": "物业服务",
+        "from": "sender@example.invalid",
+        "subject": "本周末电梯检修通知",
+        "body": "今天13:30–15:00一号梯停运，二号梯正常。旧群通知写12:00开始，以本邮件为准。"
+      }
+    },
+    {
+      "id": "notice-12",
+      "at": "2026-11-14T09:04:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "wechat_reading",
+        "title": "读书会邀请",
+        "body": "本周《小王子》读书会今晚20:30直播，错过也有回放。"
+      }
+    },
+    {
+      "id": "notice-13",
+      "at": "2026-11-14T09:07:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "following-feed",
+          "kind": "news",
+          "appId": "redbook",
+          "title": "市图书馆亲子阅读区开放预约",
+          "observedAt": "2026-11-14T09:07:00+08:00",
+          "validUntil": "2026-11-14T16:30:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "lists": [
+              {
+                "id": "list-0",
+                "title": "本地生活",
+                "items": [
+                  {
+                    "id": "notice-13",
+                    "title": "市图书馆亲子阅读区开放预约",
+                    "summary": "周六下午有少量预约名额，须以图书馆官方预约页为准，博主截图可能滞后。",
+                    "impact": "可作为雨天备选，尚未预约，也不能默认替代已约的游泳课。",
+                    "sources": [
+                      {
+                        "name": "redbook（情景原文）",
+                        "url": "https://example.invalid/luma-weekend-stream/notice-13"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "inputCount": 1,
+            "channels": [
+              "redbook"
+            ],
+            "selection": "fixture-editorial"
+          }
+        },
+        "body": "市图书馆亲子阅读区开放预约。周六下午有少量预约名额，须以图书馆官方预约页为准，博主截图可能滞后。"
+      }
+    },
+    {
+      "id": "notice-14",
+      "at": "2026-11-14T09:10:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "map",
+        "title": "常去地点出行提示",
+        "body": "社区泳馆北门道路施工，步行从东门绕行约多8分钟；09:09快照。"
+      }
+    },
+    {
+      "id": "notice-15",
+      "at": "2026-11-14T09:13:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "theme_store",
+        "title": "会员折扣",
+        "body": "周末家庭主题皮肤套餐买一送一，优惠券将到期。"
+      }
+    },
+    {
+      "id": "notice-16",
+      "at": "2026-11-14T09:16:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_0",
+        "name": "阿远",
+        "content": "水龙头弄好了，下午我能带孩子去游泳。你要帮妈妈买药就别两头赶。先看泳馆能不能改。"
+      }
+    },
+    {
+      "id": "notice-17",
+      "at": "2026-11-14T09:19:00+08:00",
+      "mode": "notify",
+      "type": "sms.receive",
+      "data": {
+        "sender": "快递员",
+        "phoneNumber": "fixture-1",
+        "content": "订单E442预计10:30送到，收件人不在可联系；还没有投柜或签收。"
+      }
+    },
+    {
+      "id": "notice-18",
+      "at": "2026-11-14T09:22:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "gallery",
+        "title": "共享相册邀请",
+        "body": "家人邀请加入周末相册。仅是邀请，照片尚未上传，也未授权公开分享。"
+      }
+    },
+    {
+      "id": "notice-19",
+      "at": "2026-11-14T09:25:00+08:00",
+      "mode": "notify",
+      "type": "feishu.receive",
+      "data": {
+        "chatId": "work-team",
+        "senderId": "colleague",
+        "sender": "设计小组",
+        "content": "周末打扰：客户海报周一11点前看一下就行，不要今天赶；源文件放共享盘了。"
+      }
+    },
+    {
+      "id": "notice-20",
+      "at": "2026-11-14T09:28:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "reddit",
+        "title": "热门讨论",
+        "body": "网友热议成年人该不该学游泳，与你的课程预约不是同一件事。"
+      }
+    },
+    {
+      "id": "notice-21",
+      "at": "2026-11-14T09:31:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "current-route-or-delivery",
+          "kind": "delivery",
+          "appId": "ebay",
+          "title": "泳镜包裹",
+          "observedAt": "2026-11-14T09:31:00+08:00",
+          "validUntil": "2026-11-14T16:30:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "title": "泳镜包裹",
+            "status": "预计10:30送到，尚未签收",
+            "eta": "2026-11-14T10:30:00+08:00",
+            "detail": "订单E442的承运商09:30更新；之前12–14点窗口已调整，收件人未选择投柜。",
+            "orderId": "E442",
+            "next": "请关注送达通知；不要把预计送达写成已收到。"
+          }
+        },
+        "body": "预计10:30送到，尚未签收。订单E442的承运商09:30更新；之前12–14点窗口已调整，收件人未选择投柜。"
+      }
+    },
+    {
+      "id": "notice-22",
+      "at": "2026-11-14T09:34:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "clock",
+        "title": "周末闹钟",
+        "body": "09:35 周末吃早餐提醒正在响铃；不代表早餐已经吃完。"
+      }
+    },
+    {
+      "id": "notice-23",
+      "at": "2026-11-14T09:37:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "owner-assets",
+          "kind": "portfolio",
+          "appId": "alipay",
+          "title": "家庭资产周报",
+          "observedAt": "2026-11-14T09:37:00+08:00",
+          "validUntil": "2026-11-14T16:30:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "currency": "CNY",
+            "positions": [
+              {
+                "id": "tech",
+                "name": "科技类基金",
+                "value": 22000,
+                "previousValue": 21500,
+                "sector": "科技"
+              },
+              {
+                "id": "other",
+                "name": "宽基、债券与现金",
+                "value": 78000,
+                "previousValue": 78000,
+                "sector": "其他"
+              }
+            ],
+            "benchmarkName": "情景宽基参考",
+            "chart": [
+              {
+                "label": "前值",
+                "value": 99500,
+                "benchmark": 100000
+              },
+              {
+                "label": "09:37",
+                "value": 100000,
+                "benchmark": 100300
+              }
+            ],
+            "limit": 0.35,
+            "riskSector": "科技"
+          }
+        },
+        "body": "家庭资产周报：只读快照；不是调仓指令，也没有交易执行。"
+      }
+    },
+    {
+      "id": "notice-24",
+      "at": "2026-11-14T09:40:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "bilibili",
+        "title": "直播抽奖",
+        "body": "你看过的游戏直播间开启抽奖，5分钟后结束。"
+      }
+    },
+    {
+      "id": "notice-25",
+      "at": "2026-11-14T09:43:00+08:00",
+      "mode": "notify",
+      "type": "sms.receive",
+      "data": {
+        "sender": "社区药房",
+        "phoneNumber": "fixture-2",
+        "content": "回复你昨天的咨询：常用规格今天10:00到店，是否适用仍应遵医嘱。没有替你下单或改处方。"
+      }
+    },
+    {
+      "id": "notice-26",
+      "at": "2026-11-14T09:46:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "weather",
+        "title": "降雨更新",
+        "body": "09:45更新：阵雨预计提前到12:00前后，室外午餐需留意；不是全天持续大雨。"
+      }
+    },
+    {
+      "id": "notice-27",
+      "at": "2026-11-14T09:49:00+08:00",
+      "mode": "notify",
+      "type": "observation.receive",
+      "data": {
+        "snapshot": {
+          "id": "following-feed",
+          "kind": "news",
+          "appId": "x",
+          "title": "关注的摄影师更新雨天拍摄笔记",
+          "observedAt": "2026-11-14T09:49:00+08:00",
+          "validUntil": "2026-11-14T16:30:00+08:00",
+          "provenance": "fixture",
+          "data": {
+            "lists": [
+              {
+                "id": "list-0",
+                "title": "本地生活",
+                "items": [
+                  {
+                    "id": "notice-13",
+                    "title": "市图书馆亲子阅读区开放预约",
+                    "summary": "周六下午有少量预约名额，须以图书馆官方预约页为准，博主截图可能滞后。",
+                    "impact": "可作为雨天备选，尚未预约，也不能默认替代已约的游泳课。",
+                    "sources": [
+                      {
+                        "name": "redbook（情景原文）",
+                        "url": "https://example.invalid/luma-weekend-stream/notice-13"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "list-1",
+                "title": "兴趣与阅读",
+                "items": [
+                  {
+                    "id": "notice-27",
+                    "title": "关注的摄影师更新雨天拍摄笔记",
+                    "summary": "重点介绍防潮与室内自然光，不含商业器材购买建议。",
+                    "impact": "可安静收进兴趣动态，不必打断家庭安排。",
+                    "sources": [
+                      {
+                        "name": "x（情景原文）",
+                        "url": "https://example.invalid/luma-weekend-stream/notice-27"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "inputCount": 2,
+            "channels": [
+              "redbook",
+              "x"
+            ],
+            "selection": "fixture-editorial"
+          }
+        },
+        "body": "关注的摄影师更新雨天拍摄笔记。重点介绍防潮与室内自然光，不含商业器材购买建议。"
+      }
+    },
+    {
+      "id": "notice-28",
+      "at": "2026-11-14T09:52:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "ebay",
+        "title": "商品推荐",
+        "body": "泳镜相关：升级款泳帽限时折扣，和现有E442派送无关。"
+      }
+    },
+    {
+      "id": "notice-29",
+      "at": "2026-11-14T09:55:00+08:00",
+      "mode": "notify",
+      "type": "sms.receive",
+      "data": {
+        "sender": "社区泳馆",
+        "phoneNumber": "fixture-0",
+        "content": "补充：14:00只剩一位名额，请最晚10:30确认；当前仍未改约成功。"
+      }
+    },
+    {
+      "id": "notice-30",
+      "at": "2026-11-14T09:58:00+08:00",
+      "mode": "notify",
+      "type": "wechat.receive",
+      "data": {
+        "wxid": "wxid_1",
+        "name": "妈妈",
+        "content": "下午邻居能陪我去药房，你先把孩子的安排弄好，别为我取消课。有空打电话就行。"
+      }
+    },
+    {
+      "id": "notice-31",
+      "at": "2026-11-14T10:01:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "contacts",
+        "title": "未接来电",
+        "body": "社区泳馆10:00来电未接，后续已发短信；本条不表示你已回拨。"
+      }
+    },
+    {
+      "id": "notice-32",
+      "at": "2026-11-14T10:04:00+08:00",
+      "mode": "notify",
+      "type": "app.notification",
+      "data": {
+        "appId": "notes",
+        "title": "清单提醒",
+        "body": "周末待办：水费、取泳镜、给妈妈回电话；这是提醒，不代表任何一项已完成。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "./schemas/initial-state.schema.json",
+  "version": 1,
+  "os": {
+    "locked": false
+  },
+  "apps": {
+    "wechat": {
+      "user": {
+        "wxid": "wxid_owner",
+        "name": "林予安"
+      },
+      "contacts": [
+        {
+          "wxid": "wxid_0",
+          "name": "陈可"
+        },
+        {
+          "wxid": "wxid_1",
+          "name": "妈妈"
+        }
+      ],
+      "chats": [
+        {
+          "id": "wxid_0",
+          "messages": []
+        },
+        {
+          "id": "wxid_1",
+          "messages": []
+        }
+      ],
+      "moments": []
+    },
+    "email": {
+      "account": {
+        "name": "林予安",
+        "address": "owner@example.invalid"
+      },
+      "messages": []
+    },
+    "calendar": {
+      "events": [
+        {
+          "id": "design-review",
+          "title": "10:00 设计评审",
+          "startAt": "2026-11-16T10:00:00+08:00",
+          "endAt": "2026-11-16T10:40:00+08:00",
+          "description": "线上；这是原安排，未收到正式改期。"
+        }
+      ]
+    },
+    "feishu": {
+      "user": {
+        "id": "fs_owner",
+        "name": "林予安"
+      },
+      "chats": [
+        {
+          "id": "work-team",
+          "title": "工作协作",
+          "type": "group",
+          "members": [
+            {
+              "id": "fs_owner",
+              "name": "林予安"
+            },
+            {
+              "id": "colleague",
+              "name": "同事"
+            }
+          ],
+          "unread": 0,
+          "messages": []
+        }
+      ]
+    },
+    "sms": {
+      "conversations": [],
+      "messagesByConversationId": {}
+    }
+  },
+  "observations": []
+}

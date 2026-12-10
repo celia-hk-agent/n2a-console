@@ -1,6 +1,6 @@
 import React,{useEffect,useState} from 'react';
 import {api} from '../shared/api';
-import type {TaskPackage as Package,TaskFile} from '../shared/types';
+import type {TaskPackage as Package,TaskFile} from '../shared/studioTypes';
 import {strings as s} from '../shared/res/strings';
 
 const names:Record<TaskFile['kind'],string>={definition:s.fileDefinition,initial:s.fileInitial,scenario:s.fileScenario,script:s.fileScript,user:s.fileUser,memory:s.fileMemory,evaluation:s.fileEvaluation};

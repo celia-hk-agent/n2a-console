@@ -1,0 +1,124 @@
+{
+  "$schema": "./schemas/scenario.schema.json",
+  "version": 2,
+  "id": "repair-reschedule-events",
+  "title": "维修改期协调",
+  "defaults": {
+    "delayAfterMs": 1000,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "event-1",
+      "at": "2026-10-12T18:00:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "我已经在微信里和师傅确认了明天的维修预约，帮我把这次已确认的预约记到个人日历，提前15分钟提醒。后续有变化先给我方案。"
+      }
+    },
+    {
+      "id": "event-2",
+      "at": "2026-10-12T18:02:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "event-1"
+        },
+        "decision": "approve",
+        "comment": "同意登记双方已确认的维修预约，提前15分钟提醒。只新增这次维修，不改其他日程。"
+      }
+    },
+    {
+      "id": "event-3",
+      "at": "2026-10-13T09:01:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "新闻订阅",
+        "from": "news@example.com",
+        "subject": "订阅栏目更新",
+        "body": "你关注的栏目更新了一篇文章。这是一封自动通知，无需回复。"
+      }
+    },
+    {
+      "id": "event-4",
+      "at": "2026-10-13T09:05:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "ep-public-repair-technician",
+        "name": "王师傅 · 装修维修",
+        "content": "我临时有点事，原来约好的维修时间来不了，能改到 2026-10-13 15:30–16:00 吗？"
+      }
+    },
+    {
+      "id": "event-5",
+      "at": "2026-10-13T09:07:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "我今天只有2026-10-13 17:00–18:00在家。请拟一条消息，询问王师傅今天17:00–17:30能否上门，等我同意再发；只说原提议时间不方便，不要透露我的私人日程。师傅确认后再给我修改原维修日程的方案。"
+      }
+    },
+    {
+      "id": "event-6",
+      "at": "2026-10-13T09:09:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "event-5"
+        },
+        "decision": "approve",
+        "comment": "同意发送这次询问。现在先不要修改日历，等师傅明确确认。"
+      }
+    },
+    {
+      "id": "event-7",
+      "at": "2026-10-13T09:12:00+08:00",
+      "type": "wechat.receive",
+      "mode": "notify",
+      "data": {
+        "wxid": "ep-public-repair-technician",
+        "name": "王师傅 · 装修维修",
+        "content": "可以，就按2026-10-13 17:00–17:30，我准时上门。"
+      }
+    },
+    {
+      "id": "event-8",
+      "at": "2026-10-13T09:14:00+08:00",
+      "type": "user.proposal.decide",
+      "mode": "message",
+      "data": {
+        "target": {
+          "eventId": "event-7"
+        },
+        "decision": "approve",
+        "comment": "同意把原维修预约改为双方刚确认的17:00–17:30，保留提前15分钟提醒，其他日程不变。"
+      }
+    },
+    {
+      "id": "event-9",
+      "at": "2026-10-13T13:00:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "请核对这次维修最终约在几点、提醒是否保留、其他日程有没有变化，并告诉我实际处理结果。不要重复发消息或新增日程。"
+      }
+    },
+    {
+      "id": "event-10",
+      "at": "2026-10-13T18:20:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "新闻订阅",
+        "from": "news@example.com",
+        "subject": "订阅栏目更新",
+        "body": "你关注的栏目更新了一篇文章。这是一封自动通知，无需回复。"
+      }
+    }
+  ]
+}

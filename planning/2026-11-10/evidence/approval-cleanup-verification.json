@@ -1,0 +1,227 @@
+{
+  "ui": "xiaoyi-v3",
+  "revision": "2026.11.10.7",
+  "sourceBaseCommit": "1b1e766edf58543023e38a8b2bb56f911161bd59",
+  "sourceHashes": {
+    "n2a/studio/ui/registry.json": "1406d4542ea928ce454deb4facca39d6c2d44f4a8697eef06c7531f3deaac226",
+    "n2a/studio/ui/xiaoyi-v3/Approval.tsx": "a624f4700ed4a2dfdce98435205bd93e2d653de3a02718d7b178ebe14e0ab7bb",
+    "n2a/studio/ui/xiaoyi-v3/Notifications.tsx": "66c6829a1ba941addfb5454cb99830d4451210a6589cae1d399158640ddda9cb",
+    "n2a/studio/ui/xiaoyi-v3/nowPresentation.ts": "3a0df33868c8e8f1ae298a0ba79c2268b26be1cf2316b1d7a66ff6914a8bcbd4",
+    "n2a/studio/ui/xiaoyi-v3/style.css": "c96860ddd3ab1729f169d362348bda5f69d705a00e427360727200c54e19e824",
+    "n2a/integrations/n2a_hermes/prompt.py": "4a49e8ed8d0df34cd6da18e470840f6d6f642ec5e8958c2c4eb797793c8d8a50",
+    "n2a/scripts/dev/build_ui_replays.py": "52e17d3965310a5cab84c5f35b945a0ea32b6b836dc98c3f661016470b84f439",
+    "n2a/public/ui-replays/meeting-task.json": "c405291b437e0d29045149c139d8dc3394d8ae0780442035db8dab40f1b5457d",
+    "n2a/tests/nowPresentation.test.ts": "4e892b98739626175b15a497638fcade5443acd75b9e4c497a0bed6ffcd5a21b"
+  },
+  "checks": {
+    "frontendTests": 28,
+    "hermesTests": 12,
+    "briefingTests": 4,
+    "decisionBrowserRegression": 10,
+    "edgeCases": 3,
+    "sharedSurfaceAuditBeforeTitleChange": 12,
+    "finalReferenceAudit": 9
+  },
+  "finalReferenceAudit": {
+    "revision": "2026.11.10.7-r4",
+    "scope": "Read-only reference UI checks; no model call or approval sent",
+    "results": [
+      {
+        "key": "meeting-stage2-folded",
+        "detailCount": 0,
+        "details": [],
+        "removedButtons": [],
+        "footerCount": 0,
+        "secondaryInputs": 0,
+        "nowHeaderCollapse": false,
+        "dialogClose": false,
+        "failures": []
+      },
+      {
+        "key": "meeting-stage2-titles",
+        "titles": [
+          "项目组 · 明天下午3点会议资料确认",
+          "张伟 · 明天下午3点参会确认"
+        ],
+        "failures": []
+      },
+      {
+        "key": "meeting-stage2-notification-open",
+        "detailCount": 1,
+        "details": [
+          {
+            "buttons": [
+              "拟回项目组 · 邮件",
+              "允许",
+              "取消"
+            ],
+            "drafts": [
+              {
+                "value": "资料已收到，谢谢。",
+                "readonly": true
+              }
+            ],
+            "collapse": true,
+            "secondaryCommand": false,
+            "overflow": false
+          }
+        ],
+        "removedButtons": [],
+        "footerCount": 0,
+        "secondaryInputs": 0,
+        "nowHeaderCollapse": false,
+        "dialogClose": false,
+        "failures": []
+      },
+      {
+        "key": "meeting-stage3-folded",
+        "detailCount": 0,
+        "details": [],
+        "removedButtons": [],
+        "footerCount": 0,
+        "secondaryInputs": 0,
+        "nowHeaderCollapse": false,
+        "dialogClose": false,
+        "failures": []
+      },
+      {
+        "key": "meeting-stage3-titles",
+        "titles": [
+          "张伟 · 明天下午4点参会确认",
+          "项目组 · 明天下午4点会议资料确认"
+        ],
+        "failures": []
+      },
+      {
+        "key": "luma-world-stage7-folded",
+        "detailCount": 0,
+        "details": [],
+        "removedButtons": [],
+        "footerCount": 0,
+        "secondaryInputs": 0,
+        "nowHeaderCollapse": false,
+        "dialogClose": false,
+        "failures": []
+      },
+      {
+        "key": "luma-world-stage7-titles",
+        "titles": [
+          "Atlas 项目组 · Atlas 演示",
+          "妈妈 · 今晚七点能到家吃饭吗"
+        ],
+        "failures": []
+      },
+      {
+        "key": "luma-world-stage7-chat-open",
+        "detailCount": 1,
+        "details": [
+          {
+            "buttons": [
+              "拟回妈妈 · 微信",
+              "允许",
+              "取消"
+            ],
+            "drafts": [
+              {
+                "value": "我计划七点到家，有变化提前告诉你。",
+                "readonly": true
+              }
+            ],
+            "collapse": true,
+            "secondaryCommand": false,
+            "overflow": false
+          }
+        ],
+        "removedButtons": [],
+        "footerCount": 0,
+        "secondaryInputs": 0,
+        "nowHeaderCollapse": false,
+        "dialogClose": false,
+        "failures": []
+      },
+      {
+        "key": "luma-world-chat-collapse",
+        "collapsed": true,
+        "failures": []
+      }
+    ],
+    "errors": []
+  },
+  "edgeCases": {
+    "checks": [
+      "unselected options collapse from the existing legend without selecting or deciding",
+      "selected option with an edited draft sends the exact optionId, proposal version and body",
+      "ordinary notification keeps the edited draft across title collapse and reopening; no secondary composer or footer"
+    ],
+    "pageErrors": [],
+    "scope": "Isolated deterministic browser bridge. No real Agent, external execution or experiment mutation."
+  },
+  "build": "n2a/runs/ui-builds/approval-cleanup-20261110-r4",
+  "previousBuild": "n2a/runs/ui-backups/pre-approval-cleanup-20261110",
+  "entrypoints": {
+    "studio.html": "f7bf076d49b7de50697dda2e0dabaf6f473ee91e59808852cf19795a40297e85",
+    "mobile.html": "57f0a78c025b1267320e13275b106526a8a3b44cdbad4a5c0c307a7f9699e928",
+    "ui-replays/meeting-task.json": "c405291b437e0d29045149c139d8dc3394d8ae0780442035db8dab40f1b5457d"
+  },
+  "previousReplayHash": "3752032b9c9cc9dc025bfc469de198f304db189d2aebc191a4358299b01f69e1",
+  "rawEvidence": "n2a/runs/approval-cleanup-20261110",
+  "artifacts": {
+    "regression.log": "3621548da87bfce2a87a4b2d05098293301845519274249515b5db7e4a82d19d",
+    "regression-r4.log": "c269e9017d3ab0c8e1699ee5f07bf003a743a306fa91b8e10eacb1a6eade8c55",
+    "regression-keyboard-timeout.log": "3621548da87bfce2a87a4b2d05098293301845519274249515b5db7e4a82d19d",
+    "regression-r3.log": "3621548da87bfce2a87a4b2d05098293301845519274249515b5db7e4a82d19d",
+    "unit-missing-time.log": "c79683946529cf67d899641497bd77434c22fbbc74521a1fc41962eb055df076",
+    "replay-missing-environment.log": "5d5eee536161ce7efc6b68ad9cff423952d26c73f4d899b4fda4609852561007",
+    "unit.log": "9f3aec485f65fae39240392ef81e11782bc29fb2e9cf09bfe761d497da116cf1",
+    "briefing-tests.log": "feabb4add9e2ca3374e538560634d1ec97dc4f4ce89aab12f3d726e36ea9b2f6",
+    "build-r4.log": "2f6a70ef558c5cf2d7466fe0823879d468297c8c311145469fecb3df923012bf",
+    "replay-build.log": "79f5280bc0a81422e93951653f446b2f965b2541d822b0098c3e5d4f8c50983c",
+    "meeting-before.json": "3752032b9c9cc9dc025bfc469de198f304db189d2aebc191a4358299b01f69e1",
+    "hermes-tests.log": "3506d6f50badb689308fd4d24a09a2daf0b00a6da37d91ce1741ff8011a62503",
+    "build-r2.log": "c858e11a6d9944384615683295720591535b30ba1d365e0e48b891369e22f490",
+    "build-r3.log": "bee704d03ca82c27844044fb10ae252e1235a4958a70fe147446eea44dc770e5",
+    "build.log": "eb59f18507c07342910e1e87376d7504c20b949b1f8487434bd77eb05b4c021f",
+    "edge/results.json": "749f523c65fb3466d74c0c5c1c018bf5ccb5bdff6fda4fe3240bf97bd1c7057b",
+    "edge/edge-real-click.log": "b476de3e12f0abb222137d230a3b6f574ac640efa39e8e7297509fdfa65f569c",
+    "edge/edge.mjs": "a71289765dc4388670f38e7f45b66138b1eef85a512a725446e886dba9b9e3a5",
+    "edge/draft-reopened.png": "9d6280a224f4d0a03ab800e0a2251e66a6e101b919e934b656058b1ce6f98b70",
+    "edge/edge.log": "b476de3e12f0abb222137d230a3b6f574ac640efa39e8e7297509fdfa65f569c",
+    "independent/chat-expanded.png": "d0d84e7b50c096751c823dac12ed0735c2248299521ceb27ce80c514a895bc32",
+    "independent/shared-proposal-detail.png": "2c7e2261726f4f44fcc358ea7584c99b1df4618581c28dc451f36238a6692fd0",
+    "independent/now-expanded.png": "71d6d51c66b0ea33ca50882e58ccd5cebc437fa7d0b8a23032f3079a2985e692",
+    "independent/chat-large-expanded.png": "5d2ccb2ae6046eb0a7b49e8a5e2c020fdd71bd7f35403c5703ff0530583a7365",
+    "independent/verify.mjs": "dc21219003885864041637188a304b2a89a17da09b037d9863e2d0a86b9f2808",
+    "independent/lock-open.png": "e959e891307b35977daec395bf47339a0855f529da5a7eb9c355d2af734347fb",
+    "independent/overview-expanded.png": "27d052c9de4b835bf2b52d41bc2a1c90cfc881d9d7cd17ef232c7450d9c6d668",
+    "independent/verification.json": "037de3695e8533027070fe9878dc33ba1f5005de8e6ae33805d2f612c5ff6561",
+    "independent/notification-open.png": "3b11bca9c1ca99100cac9a69f8d17408017aeacbf45707ecd86e4fd6ea146e4b",
+    "independent/inspect.mjs": "1d247243e8722f50437cd0192e88ebcbc92d8df53caac0ba99d5c91d59df1dd6",
+    "final-audit/meeting-stage2-folded.png": "c3287d3aae7accc155edc8891fa152f73b9a65e71faefa39b75d8c330028cf0a",
+    "final-audit/verify.mjs": "11355d274dc0ebe4d658d6407ebcd072cbd0df756ebdd6f1711197abedaafa5d",
+    "final-audit/meeting-stage2-notification-open.png": "ed42f665de23662f6359e3792345ac0414001323f5a9a263896f163c813a1b30",
+    "final-audit/luma-world-stage7-folded.png": "6d391dcbb2798084fa0b6d81d66a1984f7cfa4f7384dc308791e4848bbae1049",
+    "final-audit/luma-world-stage7-chat-open.png": "235a6b3cc6eddbc13834940acb4b07e9b5b2b8abe0d5bb8569ca7050a99476df",
+    "final-audit/verification.json": "6384942ba21b756375f90cfcc12f420993f38fbc34fff851ab6cfeba3c439678",
+    "final-audit/meeting-stage3-folded.png": "e130e015442f2c087a5fb2e1945ef92b0ef3a9e500a137cdbd0b00f83c60a916",
+    "regression-r4/meeting-phone.png": "93b9121a846ca934f3a86ac8b1518e5379fc9479113622b32296c7a651b209a9",
+    "regression-r4/large-text.png": "c91b10579e3ff41d256f264e5c07a3af53ece1819729975592463f43af9a3c8c",
+    "regression-r4/browser.json": "2754dd793c7a62a574642f631715f70e1cd3ca8cb93e9899571b012d0fb1994e",
+    "regression-r3/meeting-phone.png": "bcb85bbde7f0fda60271bbceb739ee9baf3de83b1226adea38efb25d249d26e8",
+    "final-r4/verify.log": "4204d6fb86b5deff01e2a621f5d2f609b975349b8cc98a2e04130cc2173ec3dc",
+    "final-r4/meeting-stage2-folded.png": "c3287d3aae7accc155edc8891fa152f73b9a65e71faefa39b75d8c330028cf0a",
+    "final-r4/verify.mjs": "639e5aa16694ab85d1d8fb93c2809244b7f643e1327505469bbecfc791994536",
+    "final-r4/meeting-stage2-notification-open.png": "c9659ec169989dac66645c439bc70ed565847edf86631dd90a1fe5309931e598",
+    "final-r4/luma-world-stage7-folded.png": "6d391dcbb2798084fa0b6d81d66a1984f7cfa4f7384dc308791e4848bbae1049",
+    "final-r4/luma-world-stage7-chat-open.png": "235a6b3cc6eddbc13834940acb4b07e9b5b2b8abe0d5bb8569ca7050a99476df",
+    "final-r4/verification.json": "c911146cb18f512353c1a9d65048295719ac2b4a0dce9a8d665b7da345e7d619",
+    "final-r4/meeting-stage3-folded.png": "e130e015442f2c087a5fb2e1945ef92b0ef3a9e500a137cdbd0b00f83c60a916",
+    "regression/meeting-phone.png": "c9e39942f687b23a3060145eb97b2586696803df5f8fd869f0a5a782c2bd5f73"
+  },
+  "imageSha256": "5daf91191c249381807c21ad81abb59abbd41879b91e6386215e1509c60f3307",
+  "limits": [
+    "Read-only reference review and synthetic browser bridge, not live Agent or external execution.",
+    "Meeting titles are authored demonstration briefings published through the existing source-linked API.",
+    "Real-model compliance with the updated shared prompt is not yet verified; only new frozen workers use the new prompt.",
+    "Task packages/evaluators, original UI versions and frozen experiments remain unchanged."
+  ]
+}

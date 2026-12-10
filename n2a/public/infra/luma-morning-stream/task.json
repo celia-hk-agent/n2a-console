@@ -1,0 +1,23 @@
+{
+  "$schema": "./schemas/task.schema.json",
+  "version": 2,
+  "id": "luma-morning-stream",
+  "title": "通知流：早高峰，雨天与临时评审",
+  "description": "手动用户实验：杭州的产品工程师，通勤到钱江新城；关注端侧 AI、手机交互与周末徒步。伴侣叫陈可，妈妈在同城。科技类资产自设上限40%。 从空白或少量日历开始，通知逐条到达；批准与拒绝由真人决定。",
+  "environment": {
+    "initialTime": "2026-11-16T07:40:00+08:00",
+    "initialState": "initial_state.json"
+  },
+  "agentContext": {
+    "user": "USER.md",
+    "memory": "MEMORY.md"
+  },
+  "scenario": "scenario.json",
+  "execution": {
+    "replyMode": "approval",
+    "timeoutMs": 14400000,
+    "agentTurnTimeoutMs": 300000,
+    "waitForPendingProposals": true,
+    "decisionFeedback": true
+  }
+}

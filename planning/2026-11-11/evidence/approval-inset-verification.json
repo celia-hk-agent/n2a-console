@@ -1,0 +1,155 @@
+{
+  "revision": "2026.11.11.1",
+  "sourceBase": "e98931665bb98ec4b6fd678a8397f8833044a69d",
+  "sourceHashes": {
+    "studio/ui/xiaoyi-v3/style.css": "5ee6366b65c4104857ebc10a2c0ce6b67501a5789d4f4c68c1fcb1d0a6298df2",
+    "studio/ui/registry.json": "dcaffb9c65e4787fb95c414b816c3d1d8e89e9b7c0f2124fa3404ebc7ba2f218"
+  },
+  "scope": "Read-only browser layout/disclosure checks only; no model, approval or device execution.",
+  "records": 12,
+  "beforeGaps": {
+    "notification-open": [
+      {
+        "card": "notification-face refractive",
+        "gap": 0.9999646874764903,
+        "padding": "0px"
+      }
+    ],
+    "lock-open": [
+      {
+        "card": "notification-face refractive",
+        "gap": 0.9999646874764903,
+        "padding": "0px"
+      }
+    ],
+    "now-expanded": [
+      {
+        "card": "brief-list-row actionable",
+        "gap": 9.999995538365374,
+        "padding": null
+      },
+      {
+        "card": "brief-list-row actionable",
+        "gap": 9.999995538365374,
+        "padding": null
+      }
+    ],
+    "chat-expanded": [
+      {
+        "card": "chat-suggestion refractive",
+        "gap": 0.9999647159074706,
+        "padding": "0px"
+      }
+    ],
+    "chat-large-expanded": [
+      {
+        "card": "chat-suggestion refractive",
+        "gap": 0.9999995166562666,
+        "padding": "0px"
+      }
+    ],
+    "overview-expanded": [
+      {
+        "card": "domain-card native-work refractive",
+        "gap": 8.023005887209678,
+        "padding": "0px"
+      }
+    ],
+    "shared-proposal-detail": [
+      {
+        "card": "brief-list-row actionable",
+        "gap": 9.999995297196048,
+        "padding": null
+      }
+    ]
+  },
+  "afterGaps": {
+    "notification-open": [
+      {
+        "card": "notification-face refractive",
+        "gap": 13.000028147663667,
+        "padding": "12px"
+      }
+    ],
+    "lock-open": [
+      {
+        "card": "notification-face refractive",
+        "gap": 13.000028147663667,
+        "padding": "12px"
+      }
+    ],
+    "now-expanded": [
+      {
+        "card": "brief-list-row actionable",
+        "gap": 9.999995538365374,
+        "padding": null
+      },
+      {
+        "card": "brief-list-row actionable",
+        "gap": 9.999995538365374,
+        "padding": null
+      }
+    ],
+    "chat-expanded": [
+      {
+        "card": "chat-suggestion refractive",
+        "gap": 12.999993716531467,
+        "padding": "12px"
+      }
+    ],
+    "chat-large-expanded": [
+      {
+        "card": "chat-suggestion refractive",
+        "gap": 12.999993716531467,
+        "padding": "12px"
+      }
+    ],
+    "overview-expanded": [
+      {
+        "card": "domain-card native-work refractive",
+        "gap": 8.023005887209678,
+        "padding": "0px"
+      }
+    ],
+    "shared-proposal-detail": [
+      {
+        "card": "brief-list-row actionable",
+        "gap": 9.999995297196048,
+        "padding": null
+      }
+    ]
+  },
+  "units": "Gap converted to 390px design canvas; includes 1px card border. Visible 360px simulator scales these values.",
+  "failures": [],
+  "pageErrors": [],
+  "build": "n2a/runs/ui-builds/approval-inset-20261111",
+  "backup": "n2a/runs/ui-backups/pre-approval-inset-20261111",
+  "evidence": "n2a/runs/approval-inset-20261111",
+  "hashes": {
+    "check.mjs": "27e12fa9a990c2b451e72ed8b9ff336dc59dc492ebb3c28ccad342ffa72107b0",
+    "build.log": "734d3b08aa9762b527415dd0f3de32edf51fad8706454db728a448ad27b41017",
+    "before/chat-expanded.png": "f9e3d35a8385304e8f9860db274e75c71515fcea19776324b022c6de4df90a08",
+    "before/shared-proposal-detail.png": "2c7e2261726f4f44fcc358ea7584c99b1df4618581c28dc451f36238a6692fd0",
+    "before/now-expanded.png": "d6a68210cb737e098b5c756f3b7ffccb0bf003f324798d8ddf82e73478265459",
+    "before/chat-large-expanded.png": "b42e28d42b2852c2e9dbc948ed3cab34dff13a827370789cb30b747e58dfecf5",
+    "before/lock-open.png": "082407487417d5f0d692398e263c09d507b024c0b786fca39f145acf63e65b2d",
+    "before/overview-expanded.png": "27d052c9de4b835bf2b52d41bc2a1c90cfc881d9d7cd17ef232c7450d9c6d668",
+    "before/verification.json": "f2631079ed15d0957829471dd5cfd04f68998ce4c6b1ad8e7cbd5eec2205587e",
+    "before/check.log": "208d8e7bd90af6c089e32abdeaa0cffbcac22b12f6109ef9e987a00dfadcc4be",
+    "before/notification-open.png": "731d6813a5359bf46947c9757b3bd593833dff330ce55c0ba757287015f8d075",
+    "after/chat-expanded.png": "f4fc61eab264e506deb01439088fc6468eea92accd643852b4e25c94f15e7913",
+    "after/shared-proposal-detail.png": "0c13ced20e2c91ca52eb63434bad524594ed975c33bac953dfaa1927d95a6573",
+    "after/approval-closeup.png": "092a8cb4d1f3aa2ffc83832c20d9dd0fafe3f88db6e6865a0758cd4ccda17d48",
+    "after/now-expanded.png": "9994597e2964c2e0cd048f3c30744d8cbf27abaeede8868c75e38a0e3c4c1e93",
+    "after/chat-large-expanded.png": "b4bbdf8df9d53904e49a91fe052cdc09bda344dffe377f2985c64c66b31c0b2a",
+    "after/lock-open.png": "c6f04fa5a73f3c9df66436f9dd093a9e45d78bbb8f4766cede54efbe8957a29a",
+    "after/overview-expanded.png": "bb3fa5085fb2ffb3dc48cb4fa7486e27be3b573ac9d3dda1da2f4b7ed41a938a",
+    "after/verification.json": "8e6374594ba1fda6db2d2ddf0d44d3eec98635e1c93f1f3d42d94d318dbe3049",
+    "after/check.log": "208d8e7bd90af6c089e32abdeaa0cffbcac22b12f6109ef9e987a00dfadcc4be",
+    "after/notification-open.png": "1b6cd746eaa1d11be9b9a2075df3f02bdc99d2d0d534b2874287b5b63d74469b"
+  },
+  "servedEntrypoints": {
+    "studio.html": "36b555b34f42948a69ed1de797057581f29e37c2cf8f4da46db1d7bff40a02f0",
+    "mobile.html": "dc8545f9a6363e04dc4590a4bd73f1cff6b27a667ff734233662d50ca5aa0acf"
+  }
+}

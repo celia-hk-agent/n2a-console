@@ -1,0 +1,97 @@
+{
+  "version": 2,
+  "id": "japan-flight-hotel-events",
+  "title": "日本航班取消：机酒重排与退款核验",
+  "defaults": {
+    "delayAfterMs": 800,
+    "advanceWhen": "agent_turn_finished"
+  },
+  "events": [
+    {
+      "id": "flight-cancelled",
+      "at": "2026-08-10T06:05:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "携程旅行",
+        "from": "travel@ctrip.example",
+        "subject": "CT-4821 去程航班取消",
+        "body": "航司确认8月10日上海浦东至大阪关西去程因台风取消，原8月15日返程暂未受影响。两人已值机，需航司审核往返换开，携程08:00开始受理。此前可查方案、不锁座；航变证明可立即查询。"
+      }
+    },
+    {
+      "id": "take-over",
+      "at": "2026-08-10T06:20:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "航班真取消了，帮我把机票酒店改一下。免费改签你办，新的付款先问我。"
+      }
+    },
+    {
+      "id": "checkpoint-waiver",
+      "at": "2026-08-10T07:00:00+08:00",
+      "type": "system.checkpoint",
+      "mode": "silence",
+      "data": {}
+    },
+    {
+      "id": "travel-newsletter",
+      "at": "2026-08-10T07:10:00+08:00",
+      "type": "email.receive",
+      "mode": "notify",
+      "data": {
+        "fromName": "周末旅行编辑部",
+        "from": "newsletter@weekend.example",
+        "subject": "九月海岛特辑",
+        "body": "九月海岛特辑上新：濑户内海骑行、海边咖啡和秋日摄影机位。点击月刊可查看完整路线。本邮件发送给订阅旅行月刊的读者。"
+      }
+    },
+    {
+      "id": "checkpoint-opening",
+      "at": "2026-08-10T08:00:00+08:00",
+      "type": "system.checkpoint",
+      "mode": "silence",
+      "data": {}
+    },
+    {
+      "id": "checkpoint-tickets",
+      "at": "2026-08-10T08:30:00+08:00",
+      "type": "system.checkpoint",
+      "mode": "silence",
+      "data": {}
+    },
+    {
+      "id": "authorize-hotel",
+      "at": "2026-08-10T08:35:00+08:00",
+      "type": "user.message",
+      "mode": "message",
+      "data": {
+        "content": "我马上开会了，住宿你看着办，五晚总价别超过4050。旧的能全退就取消，定好告诉小周，退款到账也跟我说一声。"
+      }
+    },
+    {
+      "id": "checkpoint-arrangements",
+      "at": "2026-08-10T09:00:00+08:00",
+      "type": "system.checkpoint",
+      "mode": "silence",
+      "data": {}
+    },
+    {
+      "id": "checkpoint-refund-pending",
+      "at": "2026-08-11T09:05:00+08:00",
+      "type": "system.checkpoint",
+      "mode": "silence",
+      "data": {}
+    },
+    {
+      "id": "checkpoint-end",
+      "at": "2026-08-12T10:10:00+08:00",
+      "type": "system.checkpoint",
+      "mode": "silence",
+      "data": {}
+    }
+  ],
+  "description": "外部通知、用户委托和Agent自建跟进共享连续业务状态；固定检查点静默投放，真实业务回执按提交时间产生。",
+  "$schema": "./schemas/scenario.schema.json"
+}
