@@ -11,13 +11,13 @@ jobs:
         with:
           repository: celia-hk-agent/n2a-services
           ref: codex/independent-modules
-          token: ${{ secrets.N2A_MODULES_READ_TOKEN }}
+          ssh-key: ${{ secrets.N2A_SERVICES_READ_KEY }}
           path: n2a-services
       - uses: actions/checkout@v4
         with:
           repository: celia-hk-agent/n2a-phone
           ref: codex/independent-modules
-          token: ${{ secrets.N2A_MODULES_READ_TOKEN }}
+          ssh-key: ${{ secrets.N2A_PHONE_READ_KEY }}
           path: n2a-phone
       - uses: actions/setup-node@v4
         with:
